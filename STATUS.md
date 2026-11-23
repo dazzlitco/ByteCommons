@@ -1,0 +1,42 @@
+# OpenAlternative Clone — STATUS
+
+Last updated: 2026-11-23
+
+## Current state (2026-11-23)
+- FINAL NAME LOCKED: **AltSift** — domain **altsift.com PURCHASED** by the user (confirmed 2026-11-23).
+- Site rebranded (Altora → AltSift) and rebuilt locally, verified: 205 pages, 0 placeholder traces, 0 dead links (R-028).
+- GitHub repo provided by user: https://github.com/dazzlitco/AltSift — initial push in progress (R-029), with STATUS.md + RECORD_REGISTER.md mirrored at repo root.
+- PENDING: Cloudflare Pages deploy + custom domain (altsift.com) attach after the push verifies.
+- STILL OPEN: the 22-tool OSSAlt draft decision (apply all 22 / apply with flagged exclusions — Outline, Continue, Highlight.io).
+
+## What this is
+A fork/rebrand launch of a directory like openalternative.co — a community-driven directory of open source alternatives to proprietary software, monetised by site-wide ads and paid submissions.
+
+## Decision made
+- 2026-11-22: User chose "Fork it and rebrand it for launch" over a clean rebuild or a scope-only plan.
+- Monetisation model reviewed (from OpenAlternative's live pages): ads Silver $147/mo, Gold $297/mo, Platinum $597/mo (claimed 220k monthly visitors); paid submissions Standard $97 one-time, Premium $137, Ultimate $197/mo.
+
+## Blocker discovered 2026-11-22 (changes the fork plan)
+- The upstream GitHub repo `piotrkulpinski/openalternative` no longer contains the Next.js platform code. Its README (read as plain text) states the repo has been repurposed as a curated awesome-list, and the original directory boilerplate is now sold as Dirstarter.
+- Current repo content: an awesome-list — 865 projects, 85 categories, CC0 license for the list. That list is usable as seed data.
+- The full clone pulled locally failed an execution-risk check. No code was run, built, installed, or executed from it, and no git commands will be run inside it without the user's explicit plain-words approval.
+- Therefore "fork + rebrand" cannot proceed from that repo as originally assumed.
+
+## Route decision — LOCKED 2026-11-22
+User chose route 3: **build clean from scratch using the list data.** No Dirstarter purchase, no Mkdirs boilerplate.
+
+## Build plan (v1 MVP) — BUILT + VERIFIED LOCALLY 2026-11-22 (R-007)
+- DONE: Clean static-generated directory site built from scratch in ~/workspace/openalternative-site/ (builder build.py + config.json + data/tools.json; generated deploy root is ~/workspace/openalternative-site/site/). Cloudflare Pages pattern.
+- DONE: Brand held in a single config (~/workspace/openalternative-site/config.json, placeholder "Altora" / https://example.com) — one-place rename, documented in that project's README.md.
+- DONE: Pages — homepage with search + category/license filters and tool grid, 93 tool detail pages, categories index + 26 category pages, alternatives index + 80 alternative pages, submit page, advertise page (ads $147/$297/$597/mo, submissions $97/$137/$197/mo), about page, sitemap.xml, robots.txt, favicon.svg. 205 HTML pages total. (Newsletter signup from the original plan was not included in v1; submit form uses FORM_ENDPOINT="" with a mailto fallback.)
+- DONE: Seed data — 93 real open source projects sourced from public web pages (openalternative.co public pages), data date 2026-11-22; descriptions are short original summaries; star counts omitted where not verified rather than invented. The locally cloned repos were NOT used (see blocker above).
+- DONE: Verification — builder ran clean; sampled pages all returned HTTP 200 locally; internal-link check found 0 dead links; homepage search JS confirmed present.
+- Push to GitHub (dazzlitco/AltSift) in progress 2026-11-23 (R-029); deployment (Cloudflare Pages + custom domain) is the next step after the push verifies.
+- v2 (later, not v1): database/auth, live GitHub sync, Stripe checkout for paid submissions/ads, newsletter signup.
+
+## Also awaiting user
+- The 22-tool OSSAlt draft decision (apply all / apply with flagged exclusions).
+- Niche is general open-source alternatives by default (matches the list data); user can narrow later
+
+## Next step
+Verify the GitHub push, then deploy to Cloudflare Pages and attach the altsift.com custom domain.

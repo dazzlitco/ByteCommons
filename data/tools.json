@@ -1,0 +1,1168 @@
+{
+ "data_date": "2026-11-22",
+ "tools": [
+  {
+   "name": "Ollama",
+   "slug": "ollama",
+   "category": "AI & Machine Learning",
+   "license": "MIT",
+   "repository": "https://github.com/ollama/ollama",
+   "website": "https://ollama.com",
+   "alternative_to": [
+    "ChatGPT"
+   ],
+   "description": "Run large language models locally on your own machine with a simple command-line and API."
+  },
+  {
+   "name": "Open WebUI",
+   "slug": "open-webui",
+   "category": "AI & Machine Learning",
+   "license": "BSD-3-Clause",
+   "repository": "https://github.com/open-webui/open-webui",
+   "website": "https://openwebui.com",
+   "alternative_to": [
+    "ChatGPT"
+   ],
+   "description": "A self-hosted chat interface for local and cloud language models, with user accounts and plugins."
+  },
+  {
+   "name": "Langflow",
+   "slug": "langflow",
+   "category": "AI & Machine Learning",
+   "license": "MIT",
+   "repository": "https://github.com/langflow-ai/langflow",
+   "website": "https://www.langflow.org",
+   "alternative_to": [
+    "ChatGPT"
+   ],
+   "description": "Visual builder for AI agents and retrieval pipelines, backed by Python and a drag-and-drop canvas."
+  },
+  {
+   "name": "Dify",
+   "slug": "dify",
+   "category": "AI & Machine Learning",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/langgenius/dify",
+   "website": "https://dify.ai",
+   "alternative_to": [
+    "ChatGPT"
+   ],
+   "description": "Platform for building and running LLM applications visually, with RAG, agents and observability built in."
+  },
+  {
+   "name": "Flowise",
+   "slug": "flowise",
+   "category": "AI & Machine Learning",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/FlowiseAI/Flowise",
+   "website": "https://flowiseai.com",
+   "alternative_to": [
+    "ChatGPT"
+   ],
+   "description": "Drag-and-drop tool for building LangChain-based chatbots and LLM flows without heavy coding."
+  },
+  {
+   "name": "LibreChat",
+   "slug": "librechat",
+   "category": "AI & Machine Learning",
+   "license": "MIT",
+   "repository": "https://github.com/danny-avila/LibreChat",
+   "website": "https://www.librechat.ai",
+   "alternative_to": [
+    "ChatGPT"
+   ],
+   "description": "A ChatGPT-style interface that can talk to many model providers, with conversations you host yourself."
+  },
+  {
+   "name": "AnythingLLM",
+   "slug": "anythingllm",
+   "category": "AI & Machine Learning",
+   "license": "MIT",
+   "repository": "https://github.com/Mintplex-Labs/anything-llm",
+   "website": "https://anythingllm.com",
+   "alternative_to": [
+    "ChatGPT"
+   ],
+   "description": "Chat with your documents using local or cloud models, in a private self-hosted workspace."
+  },
+  {
+   "name": "LocalAI",
+   "slug": "localai",
+   "category": "AI & Machine Learning",
+   "license": "MIT",
+   "repository": "https://github.com/mudler/LocalAI",
+   "website": "https://localai.io",
+   "alternative_to": [
+    "ChatGPT"
+   ],
+   "description": "A drop-in local AI API that runs models on consumer hardware without a GPU requirement."
+  },
+  {
+   "name": "Plausible",
+   "slug": "plausible",
+   "category": "Web & Product Analytics",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/plausible/analytics",
+   "website": "https://plausible.io",
+   "alternative_to": [
+    "Google Analytics"
+   ],
+   "description": "Lightweight, privacy-friendly web analytics with no cookies and a simple one-page dashboard."
+  },
+  {
+   "name": "Umami",
+   "slug": "umami",
+   "category": "Web & Product Analytics",
+   "license": "MIT",
+   "repository": "https://github.com/umami-software/umami",
+   "website": "https://umami.is",
+   "alternative_to": [
+    "Google Analytics"
+   ],
+   "description": "Simple, fast, privacy-focused website analytics you can self-host in minutes."
+  },
+  {
+   "name": "Matomo",
+   "slug": "matomo",
+   "category": "Web & Product Analytics",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/matomo-org/matomo",
+   "website": "https://matomo.org",
+   "alternative_to": [
+    "Google Analytics"
+   ],
+   "description": "A full-featured analytics platform that gives you complete ownership of your visitor data."
+  },
+  {
+   "name": "PostHog",
+   "slug": "posthog",
+   "category": "Web & Product Analytics",
+   "license": "MIT",
+   "repository": "https://github.com/PostHog/posthog",
+   "website": "https://posthog.com",
+   "alternative_to": [
+    "Google Analytics",
+    "Mixpanel"
+   ],
+   "description": "Product analytics, session replay, feature flags and experiments in one self-hostable platform."
+  },
+  {
+   "name": "OpenPanel",
+   "slug": "openpanel",
+   "category": "Web & Product Analytics",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/Openpanel-dev/openpanel",
+   "website": "https://openpanel.dev",
+   "alternative_to": [
+    "Google Analytics",
+    "Mixpanel"
+   ],
+   "description": "Cookie-free web and product analytics covering events, funnels and retention, with self-hosting."
+  },
+  {
+   "name": "Twenty",
+   "slug": "twenty",
+   "category": "CRM & Sales",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/twentyhq/twenty",
+   "website": "https://twenty.com",
+   "alternative_to": [
+    "Salesforce",
+    "HubSpot"
+   ],
+   "description": "A modern CRM with a clean interface, custom objects and workflows, built to be self-hosted."
+  },
+  {
+   "name": "Monica",
+   "slug": "monica",
+   "category": "CRM & Sales",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/monicahq/monica",
+   "website": "https://www.monicahq.com",
+   "alternative_to": [
+    "Salesforce"
+   ],
+   "description": "A personal CRM for remembering details about friends, family and professional contacts."
+  },
+  {
+   "name": "Krayin",
+   "slug": "krayin",
+   "category": "CRM & Sales",
+   "license": "MIT",
+   "repository": "https://github.com/krayin/laravel-crm",
+   "website": "https://krayincrm.com",
+   "alternative_to": [
+    "Salesforce",
+    "HubSpot"
+   ],
+   "description": "A Laravel-based CRM for managing leads, pipelines and quotes for small and mid-sized teams."
+  },
+  {
+   "name": "Plane",
+   "slug": "plane",
+   "category": "Project & Work Management",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/makeplane/plane",
+   "website": "https://plane.so",
+   "alternative_to": [
+    "Linear",
+    "Jira",
+    "Asana"
+   ],
+   "description": "Issue tracking, cycles and roadmaps for product teams, in a fast modern interface."
+  },
+  {
+   "name": "OpenProject",
+   "slug": "openproject",
+   "category": "Project & Work Management",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/opf/openproject",
+   "website": "https://www.openproject.org",
+   "alternative_to": [
+    "Jira",
+    "Asana",
+    "Microsoft Project"
+   ],
+   "description": "Project planning with Gantt charts, boards, time tracking and team collaboration."
+  },
+  {
+   "name": "Focalboard",
+   "slug": "focalboard",
+   "category": "Project & Work Management",
+   "license": "MIT",
+   "repository": "https://github.com/mattermost/focalboard",
+   "website": "https://www.focalboard.com",
+   "alternative_to": [
+    "Trello",
+    "Asana",
+    "Notion"
+   ],
+   "description": "Kanban boards and task cards for teams and personal projects, as a desktop or server app."
+  },
+  {
+   "name": "Vikunja",
+   "slug": "vikunja",
+   "category": "Project & Work Management",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/go-vikunja/vikunja",
+   "website": "https://vikunja.io",
+   "alternative_to": [
+    "Trello",
+    "Asana",
+    "Todoist"
+   ],
+   "description": "A to-do and project app with lists, Kanban, Gantt and calendar views, made to self-host."
+  },
+  {
+   "name": "Taiga",
+   "slug": "taiga",
+   "category": "Project & Work Management",
+   "license": "MPL-2.0",
+   "repository": "https://github.com/taigaio/taiga",
+   "website": "https://taiga.io",
+   "alternative_to": [
+    "Jira",
+    "Asana"
+   ],
+   "description": "Agile project management with Scrum and Kanban, issue tracking and a wiki for teams."
+  },
+  {
+   "name": "Mattermost",
+   "slug": "mattermost",
+   "category": "Collaboration & Communication",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/mattermost/mattermost",
+   "website": "https://mattermost.com",
+   "alternative_to": [
+    "Slack",
+    "Microsoft Teams"
+   ],
+   "description": "Secure team messaging with channels, threads and file sharing, run on your own servers."
+  },
+  {
+   "name": "Rocket.Chat",
+   "slug": "rocketchat",
+   "category": "Collaboration & Communication",
+   "license": "MIT",
+   "repository": "https://github.com/RocketChat/Rocket.Chat",
+   "website": "https://www.rocket.chat",
+   "alternative_to": [
+    "Slack",
+    "Microsoft Teams"
+   ],
+   "description": "Team chat with channels, video calls and omnichannel customer messaging, self-hosted."
+  },
+  {
+   "name": "Zulip",
+   "slug": "zulip",
+   "category": "Collaboration & Communication",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/zulip/zulip",
+   "website": "https://zulip.com",
+   "alternative_to": [
+    "Slack"
+   ],
+   "description": "Team chat organised by topic threads, designed for distributed teams across time zones."
+  },
+  {
+   "name": "Element",
+   "slug": "element",
+   "category": "Collaboration & Communication",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/element-hq/element-web",
+   "website": "https://element.io",
+   "alternative_to": [
+    "Slack",
+    "WhatsApp"
+   ],
+   "description": "A secure messenger built on the Matrix protocol, with end-to-end encryption and federation."
+  },
+  {
+   "name": "Jitsi Meet",
+   "slug": "jitsi-meet",
+   "category": "Collaboration & Communication",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/jitsi/jitsi-meet",
+   "website": "https://jitsi.org",
+   "alternative_to": [
+    "Zoom",
+    "Google Meet"
+   ],
+   "description": "Video conferencing that runs in the browser, with no account needed for participants."
+  },
+  {
+   "name": "BigBlueButton",
+   "slug": "bigbluebutton",
+   "category": "Collaboration & Communication",
+   "license": "LGPL-3.0",
+   "repository": "https://github.com/bigbluebutton/bigbluebutton",
+   "website": "https://bigbluebutton.org",
+   "alternative_to": [
+    "Zoom"
+   ],
+   "description": "Virtual classroom and conferencing with whiteboard, breakout rooms and recording."
+  },
+  {
+   "name": "Discourse",
+   "slug": "discourse",
+   "category": "Community & Social",
+   "license": "GPL-2.0",
+   "repository": "https://github.com/discourse/discourse",
+   "website": "https://www.discourse.org",
+   "alternative_to": [
+    "Reddit"
+   ],
+   "description": "Modern forum software for community discussion, with moderation and trust levels built in."
+  },
+  {
+   "name": "WordPress",
+   "slug": "wordpress",
+   "category": "Content Management Systems (CMS)",
+   "license": "GPL-2.0",
+   "repository": "https://github.com/WordPress/WordPress",
+   "website": "https://wordpress.org",
+   "alternative_to": [
+    "Wix",
+    "Squarespace"
+   ],
+   "description": "The widely used publishing platform for blogs and websites, with a huge theme and plugin ecosystem."
+  },
+  {
+   "name": "Ghost",
+   "slug": "ghost",
+   "category": "Content Management Systems (CMS)",
+   "license": "MIT",
+   "repository": "https://github.com/TryGhost/Ghost",
+   "website": "https://ghost.org",
+   "alternative_to": [
+    "Substack",
+    "Medium"
+   ],
+   "description": "A publishing platform for blogs and newsletters, with memberships and paid subscriptions built in."
+  },
+  {
+   "name": "Strapi",
+   "slug": "strapi",
+   "category": "Content Management Systems (CMS)",
+   "license": "MIT",
+   "repository": "https://github.com/strapi/strapi",
+   "website": "https://strapi.io",
+   "alternative_to": [
+    "Contentful"
+   ],
+   "description": "A headless CMS that lets you manage content and deliver it through APIs to any frontend."
+  },
+  {
+   "name": "Directus",
+   "slug": "directus",
+   "category": "Content Management Systems (CMS)",
+   "license": "BSL-1.1",
+   "repository": "https://github.com/directus/directus",
+   "website": "https://directus.io",
+   "alternative_to": [
+    "Contentful"
+   ],
+   "description": "Turns any SQL database into a headless CMS with an admin app and instant APIs."
+  },
+  {
+   "name": "Payload",
+   "slug": "payload",
+   "category": "Content Management Systems (CMS)",
+   "license": "MIT",
+   "repository": "https://github.com/payloadcms/payload",
+   "website": "https://payloadcms.com",
+   "alternative_to": [
+    "Contentful"
+   ],
+   "description": "A Next.js-native headless CMS and app framework with an admin panel in your own codebase."
+  },
+  {
+   "name": "Penpot",
+   "slug": "penpot",
+   "category": "Design & Prototyping",
+   "license": "MPL-2.0",
+   "repository": "https://github.com/penpot/penpot",
+   "website": "https://penpot.app",
+   "alternative_to": [
+    "Figma"
+   ],
+   "description": "Design and prototyping for product teams, with vector editing and developer handoff in the browser."
+  },
+  {
+   "name": "Excalidraw",
+   "slug": "excalidraw",
+   "category": "Design & Prototyping",
+   "license": "MIT",
+   "repository": "https://github.com/excalidraw/excalidraw",
+   "website": "https://excalidraw.com",
+   "alternative_to": [
+    "Miro"
+   ],
+   "description": "A virtual whiteboard with a hand-drawn look, for sketching diagrams and wireframes collaboratively."
+  },
+  {
+   "name": "GIMP",
+   "slug": "gimp",
+   "category": "Photo & Video Editors",
+   "license": "GPL-3.0",
+   "repository": "https://gitlab.gnome.org/GNOME/gimp",
+   "website": "https://www.gimp.org",
+   "alternative_to": [
+    "Adobe Photoshop"
+   ],
+   "description": "A full image editor for retouching, composition and graphics work on desktop."
+  },
+  {
+   "name": "Inkscape",
+   "slug": "inkscape",
+   "category": "Design & Prototyping",
+   "license": "GPL-3.0",
+   "repository": "https://gitlab.com/inkscape/inkscape",
+   "website": "https://inkscape.org",
+   "alternative_to": [
+    "Adobe Illustrator"
+   ],
+   "description": "A vector graphics editor for logos, illustrations and diagrams using the SVG format."
+  },
+  {
+   "name": "Krita",
+   "slug": "krita",
+   "category": "Photo & Video Editors",
+   "license": "GPL-3.0",
+   "repository": "https://invent.kde.org/graphics/krita",
+   "website": "https://krita.org",
+   "alternative_to": [
+    "Adobe Photoshop"
+   ],
+   "description": "Digital painting software made for illustrators and concept artists, with brush engines and animation."
+  },
+  {
+   "name": "Blender",
+   "slug": "blender",
+   "category": "Design & Prototyping",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/blender/blender",
+   "website": "https://www.blender.org",
+   "alternative_to": [
+    "Autodesk Maya"
+   ],
+   "description": "A complete 3D creation suite for modelling, animation, rendering and video editing."
+  },
+  {
+   "name": "VSCodium",
+   "slug": "vscodium",
+   "category": "Developer Tools",
+   "license": "MIT",
+   "repository": "https://github.com/VSCodium/vscodium",
+   "website": "https://vscodium.com",
+   "alternative_to": [
+    "Visual Studio Code"
+   ],
+   "description": "A community build of VS Code made from open source, without Microsoft's telemetry and branding."
+  },
+  {
+   "name": "GitLab",
+   "slug": "gitlab",
+   "category": "Developer Tools",
+   "license": "MIT",
+   "repository": "https://gitlab.com/gitlab-org/gitlab",
+   "website": "https://about.gitlab.com",
+   "alternative_to": [
+    "GitHub"
+   ],
+   "description": "A complete DevOps platform with git hosting, CI/CD and issue tracking in one application."
+  },
+  {
+   "name": "Gitea",
+   "slug": "gitea",
+   "category": "Developer Tools",
+   "license": "MIT",
+   "repository": "https://github.com/go-gitea/gitea",
+   "website": "https://gitea.com",
+   "alternative_to": [
+    "GitHub"
+   ],
+   "description": "A lightweight self-hosted git service with pull requests, issues and package registries."
+  },
+  {
+   "name": "Hoppscotch",
+   "slug": "hoppscotch",
+   "category": "Developer Tools",
+   "license": "MIT",
+   "repository": "https://github.com/hoppscotch/hoppscotch",
+   "website": "https://hoppscotch.io",
+   "alternative_to": [
+    "Postman"
+   ],
+   "description": "An API development tool for building and testing requests, in the browser or self-hosted."
+  },
+  {
+   "name": "code-server",
+   "slug": "code-server",
+   "category": "Developer Tools",
+   "license": "MIT",
+   "repository": "https://github.com/coder/code-server",
+   "website": "https://coder.com",
+   "alternative_to": [
+    "Visual Studio Code"
+   ],
+   "description": "Run VS Code on a remote server and use it from any browser or device."
+  },
+  {
+   "name": "Coolify",
+   "slug": "coolify",
+   "category": "Infrastructure & Operations",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/coollabsio/coolify",
+   "website": "https://coolify.io",
+   "alternative_to": [
+    "Heroku",
+    "Netlify"
+   ],
+   "description": "Self-host applications, databases and services on your own servers with a simple dashboard."
+  },
+  {
+   "name": "Portainer",
+   "slug": "portainer",
+   "category": "Infrastructure & Operations",
+   "license": "Zlib",
+   "repository": "https://github.com/portainer/portainer",
+   "website": "https://www.portainer.io",
+   "alternative_to": [
+    "Docker Desktop"
+   ],
+   "description": "A web interface for managing Docker, Swarm and Kubernetes containers and stacks."
+  },
+  {
+   "name": "Dokku",
+   "slug": "dokku",
+   "category": "Infrastructure & Operations",
+   "license": "MIT",
+   "repository": "https://github.com/dokku/dokku",
+   "website": "https://dokku.com",
+   "alternative_to": [
+    "Heroku"
+   ],
+   "description": "A tiny PaaS you run yourself: push code with git and Dokku builds and runs it."
+  },
+  {
+   "name": "Prometheus",
+   "slug": "prometheus",
+   "category": "Infrastructure & Operations",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/prometheus/prometheus",
+   "website": "https://prometheus.io",
+   "alternative_to": [
+    "Datadog",
+    "New Relic"
+   ],
+   "description": "Monitoring and alerting that collects metrics from services and stores them as time series."
+  },
+  {
+   "name": "Grafana",
+   "slug": "grafana",
+   "category": "Infrastructure & Operations",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/grafana/grafana",
+   "website": "https://grafana.com",
+   "alternative_to": [
+    "Datadog",
+    "Tableau"
+   ],
+   "description": "Dashboards and visualisation for metrics, logs and traces from many data sources."
+  },
+  {
+   "name": "Supabase",
+   "slug": "supabase",
+   "category": "Databases",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/supabase/supabase",
+   "website": "https://supabase.com",
+   "alternative_to": [
+    "Firebase"
+   ],
+   "description": "A Postgres-based backend platform with auth, storage, realtime and APIs out of the box."
+  },
+  {
+   "name": "Appwrite",
+   "slug": "appwrite",
+   "category": "Databases",
+   "license": "BSD-3-Clause",
+   "repository": "https://github.com/appwrite/appwrite",
+   "website": "https://appwrite.io",
+   "alternative_to": [
+    "Firebase"
+   ],
+   "description": "A self-hosted backend server with databases, auth, storage and functions for apps."
+  },
+  {
+   "name": "PocketBase",
+   "slug": "pocketbase",
+   "category": "Databases",
+   "license": "MIT",
+   "repository": "https://github.com/pocketbase/pocketbase",
+   "website": "https://pocketbase.io",
+   "alternative_to": [
+    "Firebase"
+   ],
+   "description": "A backend in a single file, with a realtime database, auth and an admin dashboard."
+  },
+  {
+   "name": "NocoDB",
+   "slug": "nocodb",
+   "category": "Databases",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/nocodb/nocodb",
+   "website": "https://nocodb.com",
+   "alternative_to": [
+    "Airtable"
+   ],
+   "description": "Turns databases into spreadsheet-style smart tables, with views, forms and APIs."
+  },
+  {
+   "name": "Baserow",
+   "slug": "baserow",
+   "category": "Databases",
+   "license": "MIT",
+   "repository": "https://gitlab.com/baserow/baserow",
+   "website": "https://baserow.io",
+   "alternative_to": [
+    "Airtable"
+   ],
+   "description": "A no-code database and app builder you can self-host, with spreadsheet-style tables."
+  },
+  {
+   "name": "ERPNext",
+   "slug": "erpnext",
+   "category": "Finance & Accounting",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/frappe/erpnext",
+   "website": "https://erpnext.com",
+   "alternative_to": [
+    "SAP",
+    "NetSuite",
+    "Salesforce"
+   ],
+   "description": "A complete ERP covering accounting, inventory, HR, CRM and manufacturing for businesses."
+  },
+  {
+   "name": "Firefly III",
+   "slug": "firefly-iii",
+   "category": "Finance & Accounting",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/firefly-iii/firefly-iii",
+   "website": "https://www.firefly-iii.org",
+   "alternative_to": [
+    "Mint",
+    "YNAB"
+   ],
+   "description": "A personal finance manager for tracking budgets, expenses and accounts, self-hosted."
+  },
+  {
+   "name": "Actual Budget",
+   "slug": "actual-budget",
+   "category": "Finance & Accounting",
+   "license": "MIT",
+   "repository": "https://github.com/actualbudget/actual",
+   "website": "https://actualbudget.org",
+   "alternative_to": [
+    "YNAB",
+    "Mint"
+   ],
+   "description": "A fast, local-first budgeting app based on envelope budgeting, with optional sync."
+  },
+  {
+   "name": "Akaunting",
+   "slug": "akaunting",
+   "category": "Finance & Accounting",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/akaunting/akaunting",
+   "website": "https://akaunting.com",
+   "alternative_to": [
+    "QuickBooks",
+    "Xero"
+   ],
+   "description": "Accounting software for small businesses, with invoicing, expenses and reporting."
+  },
+  {
+   "name": "Invoice Ninja",
+   "slug": "invoice-ninja",
+   "category": "Finance & Accounting",
+   "license": "Elastic-2.0",
+   "repository": "https://github.com/invoiceninja/invoiceninja",
+   "website": "https://invoiceninja.com",
+   "alternative_to": [
+    "QuickBooks",
+    "FreshBooks"
+   ],
+   "description": "Invoicing, payments, expenses and time tracking for freelancers and small businesses."
+  },
+  {
+   "name": "Mautic",
+   "slug": "mautic",
+   "category": "Marketing & Customer Engagement",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/mautic/mautic",
+   "website": "https://mautic.org",
+   "alternative_to": [
+    "HubSpot",
+    "Mailchimp"
+   ],
+   "description": "Marketing automation with email campaigns, landing pages, forms and lead scoring."
+  },
+  {
+   "name": "listmonk",
+   "slug": "listmonk",
+   "category": "Marketing & Customer Engagement",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/knadh/listmonk",
+   "website": "https://listmonk.app",
+   "alternative_to": [
+    "Mailchimp"
+   ],
+   "description": "A fast, self-hosted newsletter and mailing list manager that runs as a single binary."
+  },
+  {
+   "name": "Postiz",
+   "slug": "postiz",
+   "category": "Marketing & Customer Engagement",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/gitroomhq/postiz-app",
+   "website": "https://postiz.com",
+   "alternative_to": [
+    "Buffer",
+    "Hootsuite"
+   ],
+   "description": "Schedule and publish social media posts across many networks from one self-hosted tool."
+  },
+  {
+   "name": "Jellyfin",
+   "slug": "jellyfin",
+   "category": "Media & Streaming",
+   "license": "GPL-2.0",
+   "repository": "https://github.com/jellyfin/jellyfin",
+   "website": "https://jellyfin.org",
+   "alternative_to": [
+    "Plex",
+    "Netflix"
+   ],
+   "description": "A media server that streams your movies, shows and music to apps on every platform."
+  },
+  {
+   "name": "Navidrome",
+   "slug": "navidrome",
+   "category": "Media & Streaming",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/navidrome/navidrome",
+   "website": "https://www.navidrome.org",
+   "alternative_to": [
+    "Spotify"
+   ],
+   "description": "A personal music server and streamer, compatible with Subsonic clients."
+  },
+  {
+   "name": "OBS Studio",
+   "slug": "obs-studio",
+   "category": "Media & Streaming",
+   "license": "GPL-2.0",
+   "repository": "https://github.com/obsproject/obs-studio",
+   "website": "https://obsproject.com",
+   "alternative_to": [
+    "Streamlabs"
+   ],
+   "description": "Live streaming and screen recording software used by creators on every platform."
+  },
+  {
+   "name": "Audacity",
+   "slug": "audacity",
+   "category": "Media & Streaming",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/audacity/audacity",
+   "website": "https://www.audacityteam.org",
+   "alternative_to": [
+    "Adobe Audition"
+   ],
+   "description": "A multi-track audio editor and recorder for podcasts, music and sound work."
+  },
+  {
+   "name": "PeerTube",
+   "slug": "peertube",
+   "category": "Media & Streaming",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/Chocobozzz/PeerTube",
+   "website": "https://joinpeertube.org",
+   "alternative_to": [
+    "YouTube",
+    "Vimeo"
+   ],
+   "description": "A decentralised video platform where instances host and federate their own videos."
+  },
+  {
+   "name": "Kdenlive",
+   "slug": "kdenlive",
+   "category": "Photo & Video Editors",
+   "license": "GPL-3.0",
+   "repository": "https://invent.kde.org/multimedia/kdenlive",
+   "website": "https://kdenlive.org",
+   "alternative_to": [
+    "Adobe Premiere Pro"
+   ],
+   "description": "A non-linear video editor with multi-track editing, effects and titles."
+  },
+  {
+   "name": "AppFlowy",
+   "slug": "appflowy",
+   "category": "Note Taking & Knowledge Management",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/AppFlowy-IO/AppFlowy",
+   "website": "https://appflowy.io",
+   "alternative_to": [
+    "Notion"
+   ],
+   "description": "A workspace app for notes, tasks and wikis, designed as a private Notion alternative."
+  },
+  {
+   "name": "Joplin",
+   "slug": "joplin",
+   "category": "Note Taking & Knowledge Management",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/laurent22/joplin",
+   "website": "https://joplinapp.org",
+   "alternative_to": [
+    "Evernote",
+    "Notion"
+   ],
+   "description": "Note-taking with end-to-end encrypted sync, notebooks, tags and web clipping."
+  },
+  {
+   "name": "Logseq",
+   "slug": "logseq",
+   "category": "Note Taking & Knowledge Management",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/logseq/logseq",
+   "website": "https://logseq.com",
+   "alternative_to": [
+    "Notion",
+    "Roam Research"
+   ],
+   "description": "A local-first outliner for notes and knowledge, built around daily journals and links."
+  },
+  {
+   "name": "Trilium",
+   "slug": "trilium",
+   "category": "Note Taking & Knowledge Management",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/TriliumNext/Trilium",
+   "website": "https://triliumnext.github.io",
+   "alternative_to": [
+    "Evernote"
+   ],
+   "description": "A hierarchical note app for large personal knowledge bases, with encryption and scripting."
+  },
+  {
+   "name": "LibreOffice",
+   "slug": "libreoffice",
+   "category": "Office Suites",
+   "license": "MPL-2.0",
+   "repository": "https://github.com/LibreOffice/core",
+   "website": "https://www.libreoffice.org",
+   "alternative_to": [
+    "Microsoft Office",
+    "Google Docs"
+   ],
+   "description": "A complete office suite with documents, spreadsheets, presentations and drawings."
+  },
+  {
+   "name": "ONLYOFFICE",
+   "slug": "onlyoffice",
+   "category": "Office Suites",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/ONLYOFFICE/DocumentServer",
+   "website": "https://www.onlyoffice.com",
+   "alternative_to": [
+    "Microsoft Office",
+    "Google Docs"
+   ],
+   "description": "Online document editors for text, spreadsheets and presentations, for teams to self-host."
+  },
+  {
+   "name": "Nextcloud",
+   "slug": "nextcloud",
+   "category": "File Management & Sync",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/nextcloud/server",
+   "website": "https://nextcloud.com",
+   "alternative_to": [
+    "Google Drive",
+    "Dropbox",
+    "Microsoft Office"
+   ],
+   "description": "Self-hosted file storage and collaboration, with calendar, contacts, docs and apps."
+  },
+  {
+   "name": "Immich",
+   "slug": "immich",
+   "category": "Photo & Video Editors",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/immich-app/immich",
+   "website": "https://immich.app",
+   "alternative_to": [
+    "Google Photos"
+   ],
+   "description": "Self-hosted photo and video backup with a fast mobile app, search and sharing."
+  },
+  {
+   "name": "PhotoPrism",
+   "slug": "photoprism",
+   "category": "Photo & Video Editors",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/photoprism/photoprism",
+   "website": "https://www.photoprism.app",
+   "alternative_to": [
+    "Google Photos"
+   ],
+   "description": "A photo library app that organises and browses your collection with AI tagging, self-hosted."
+  },
+  {
+   "name": "Bitwarden",
+   "slug": "bitwarden",
+   "category": "Password & Secret Management",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/bitwarden/server",
+   "website": "https://bitwarden.com",
+   "alternative_to": [
+    "LastPass",
+    "1Password"
+   ],
+   "description": "A password manager for individuals and teams, with apps everywhere and self-hosting."
+  },
+  {
+   "name": "KeePassXC",
+   "slug": "keepassxc",
+   "category": "Password & Secret Management",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/keepassxreboot/keepassxc",
+   "website": "https://keepassxc.org",
+   "alternative_to": [
+    "LastPass",
+    "1Password"
+   ],
+   "description": "An offline password manager that stores your vault in an encrypted local file."
+  },
+  {
+   "name": "Pi-hole",
+   "slug": "pi-hole",
+   "category": "Security & Privacy",
+   "license": "EUPL-1.2",
+   "repository": "https://github.com/pi-hole/pi-hole",
+   "website": "https://pi-hole.net",
+   "alternative_to": [
+    "Google DNS"
+   ],
+   "description": "Network-wide ad and tracker blocking that runs on your own hardware as a DNS server."
+  },
+  {
+   "name": "Chatwoot",
+   "slug": "chatwoot",
+   "category": "Customer Support & Success",
+   "license": "MIT",
+   "repository": "https://github.com/chatwoot/chatwoot",
+   "website": "https://www.chatwoot.com",
+   "alternative_to": [
+    "Intercom",
+    "Zendesk"
+   ],
+   "description": "Customer support with a shared inbox for website chat, email and social channels."
+  },
+  {
+   "name": "Zammad",
+   "slug": "zammad",
+   "category": "Customer Support & Success",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/zammad/zammad",
+   "website": "https://zammad.org",
+   "alternative_to": [
+    "Zendesk",
+    "Freshdesk"
+   ],
+   "description": "A helpdesk and ticketing system for support teams, with automation and reporting."
+  },
+  {
+   "name": "Fider",
+   "slug": "fider",
+   "category": "Customer Support & Success",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/getfider/fider",
+   "website": "https://fider.io",
+   "alternative_to": [
+    "Canny",
+    "UserVoice"
+   ],
+   "description": "Collect and prioritise customer feedback and feature requests on a self-hosted board."
+  },
+  {
+   "name": "n8n",
+   "slug": "n8n",
+   "category": "Automation",
+   "license": "Other",
+   "repository": "https://github.com/n8n-io/n8n",
+   "website": "https://n8n.io",
+   "alternative_to": [
+    "Zapier",
+    "Make"
+   ],
+   "description": "Workflow automation connecting hundreds of apps, with a visual editor and self-hosting."
+  },
+  {
+   "name": "Activepieces",
+   "slug": "activepieces",
+   "category": "Automation",
+   "license": "MIT",
+   "repository": "https://github.com/activepieces/activepieces",
+   "website": "https://www.activepieces.com",
+   "alternative_to": [
+    "Zapier",
+    "Make"
+   ],
+   "description": "No-code automation for connecting apps and moving data between them, self-hostable."
+  },
+  {
+   "name": "Windmill",
+   "slug": "windmill",
+   "category": "Automation",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/windmill-labs/windmill",
+   "website": "https://www.windmill.dev",
+   "alternative_to": [
+    "Zapier",
+    "Retool"
+   ],
+   "description": "Turn scripts into workflows, internal tools and scheduled jobs for engineering teams."
+  },
+  {
+   "name": "Node-RED",
+   "slug": "node-red",
+   "category": "Automation",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/node-red/node-red",
+   "website": "https://nodered.org",
+   "alternative_to": [
+    "Zapier"
+   ],
+   "description": "Flow-based automation wiring together devices, APIs and online services."
+  },
+  {
+   "name": "Cal.com",
+   "slug": "cal-com",
+   "category": "Scheduling & Event Management",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/calcom/cal.com",
+   "website": "https://cal.com",
+   "alternative_to": [
+    "Calendly"
+   ],
+   "description": "Scheduling links and booking pages for individuals and teams, with calendar sync."
+  },
+  {
+   "name": "Formbricks",
+   "slug": "formbricks",
+   "category": "Forms & Surveys",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/formbricks/formbricks",
+   "website": "https://formbricks.com",
+   "alternative_to": [
+    "Typeform",
+    "SurveyMonkey"
+   ],
+   "description": "In-app and website surveys for product and customer experience feedback, self-hosted."
+  },
+  {
+   "name": "Documenso",
+   "slug": "documenso",
+   "category": "Document Management & E-Signatures",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/documenso/documenso",
+   "website": "https://documenso.com",
+   "alternative_to": [
+    "DocuSign"
+   ],
+   "description": "Send and sign documents electronically, on a platform you can host yourself."
+  },
+  {
+   "name": "Medusa",
+   "slug": "medusa",
+   "category": "E-commerce Platforms",
+   "license": "MIT",
+   "repository": "https://github.com/medusajs/medusa",
+   "website": "https://medusajs.com",
+   "alternative_to": [
+    "Shopify"
+   ],
+   "description": "A headless commerce platform for building custom online stores with your own frontend."
+  },
+  {
+   "name": "WooCommerce",
+   "slug": "woocommerce",
+   "category": "E-commerce Platforms",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/woocommerce/woocommerce",
+   "website": "https://woocommerce.com",
+   "alternative_to": [
+    "Shopify"
+   ],
+   "description": "An e-commerce plugin that turns a WordPress site into a full online store."
+  },
+  {
+   "name": "Saleor",
+   "slug": "saleor",
+   "category": "E-commerce Platforms",
+   "license": "BSD-3-Clause",
+   "repository": "https://github.com/saleor/saleor",
+   "website": "https://saleor.io",
+   "alternative_to": [
+    "Shopify"
+   ],
+   "description": "A GraphQL-first headless commerce platform for fast, custom storefronts."
+  }
+ ]
+}
