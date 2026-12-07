@@ -3,7 +3,7 @@
 Last updated: 2026-12-06
 
 ## Current state (2026-12-06)
-- CATALOGUE IMPORT stage 1 DONE (R-055): 862 tools / 33 categories / 981 pages, built from the upstream CC0 list + licence index data; pushed to GitHub and live on Pages after redeploy. Stage 2 (alternative-to mappings for imported tools) still to do.
+- CATALOGUE IMPORT COMPLETE (R-055 + R-056 + R-057): 862 tools / 33 categories / **1,888 pages**; 754 of 769 imported tools carry "alternative to" mappings (15 had none on their source pages); distinct proprietary products 80 → **987**. All pushed to GitHub and verified live on bytecommons.pages.dev.
 - IMPORTED LINK FIX DONE (R-056): all 769 imported tools now carry their real project website + repository URLs (extracted from the source pages; utm params stripped; 25 affiliate-redirect cases use the repository URL). Rebuilt, pushed and verified live.
 - FINAL NAME LOCKED: **ByteCommons** — bytecommons.com (locked by user 2026-12-06, R-048; AltSift was reopened and dropped the same day, R-033). Brand kit built and delivered (R-048); homepage design approved (R-050).
 - Site rebranded (AltSift → ByteCommons) and rebuilt, verified: 205 pages, 0 old-brand traces, 0 dead links (3,568 checked), screenshot QA passed (R-051).
