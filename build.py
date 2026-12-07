@@ -39,7 +39,7 @@ CATS = sorted({t["category"] for t in TOOLS})
 CAT_SLUG = {c: slugify(c) for c in CATS}
 ALTS = sorted({a for t in TOOLS for a in t["alternative_to"]})
 ALT_SLUG = {a: slugify(a) for a in ALTS}
-LICENSES = sorted({t["license"] for t in TOOLS})
+LICENSES = sorted({t["license"] for t in TOOLS if t["license"]})
 
 CSS = """
 :root{--ink:#0A1F1A;--muted:#5F7169;--accent:#0C7A5C;--lime:#BFF747;--bg:#F6F2E9;--card:#fff;--mint:#DCEEE7;--radius:14px}
@@ -135,7 +135,7 @@ def card(t):
     alts = "".join(f'<span class="tag">Alt to {esc(a)}</span>' for a in t["alternative_to"])
     return f"""<article class="card" data-name="{esc(t['name'].lower())}" data-cat="{esc(t['cat_slug'])}" data-license="{esc(t['license'])}" data-alt="{esc(' '.join(t['alternative_to']).lower())}">
 <h3><a href="/{esc(t['slug'])}/">{esc(t['name'])}</a></h3><p>{esc(t['description'])}</p>
-<div class="meta">{stars}<span>License: {esc(t['license'])}</span><span>{esc(t['category'])}</span></div>
+<div class="meta">{stars}{f"<span>License: {esc(t['license'])}</span>" if t['license'] else ""}<span>{esc(t['category'])}</span></div>
 <div>{alts}</div></article>"""
 
 def write(rel, content):
@@ -175,13 +175,14 @@ q.addEventListener('input',apply);fc.addEventListener('change',apply);fl.addEven
         sim = "".join(f'<li><a href="/{s["slug"]}/">{esc(s["name"])}</a> — {esc(s["description"])}</li>' for s in similar)
         stars = f"<p><strong>GitHub stars:</strong> {t['stars']:,} (as listed on {esc(DATA_DATE)})</p>" if t.get("stars") else ""
         alts = ", ".join(f'<a href="/alternatives/{ALT_SLUG[a]}/">{esc(a)}</a>' for a in t["alternative_to"])
-        body = head(f"{t['name']}: Open Source Alternative to {', '.join(t['alternative_to'])}", t["description"], f"/{t['slug']}/") + header() + f"""
+        title = f"{t['name']}: Open Source Alternative to {', '.join(t['alternative_to'])}" if t["alternative_to"] else f"{t['name']}: Open Source Software"
+        body = head(title, t["description"], f"/{t['slug']}/") + header() + f"""
 <h2 class="sec">{esc(t['name'])}</h2><p class="sub">{esc(t['description'])}</p>
 <p><strong>Category:</strong> <a href="/categories/{t['cat_slug']}/">{esc(t['category'])}</a></p>
-<p><strong>License:</strong> {esc(t['license'])}</p>{stars}
-<p><strong>Alternative to:</strong> {alts}</p>
+{f"<p><strong>License:</strong> {esc(t['license'])}</p>" if t['license'] else ""}{stars}
+{f"<p><strong>Alternative to:</strong> {alts}</p>" if t["alternative_to"] else ""}
 <p><a class="btn" href="{esc(t['website'])}" rel="noopener">Visit website</a>
-<a class="btn alt" href="{esc(t['repository'])}" rel="noopener">View source repository</a></p>
+{f"<a class='btn alt' href='{esc(t['repository'])}' rel='noopener'>View source repository</a>" if t['repository'] else ""}</p>
 <h2 class="sec">Similar open source projects</h2><ul>{sim}</ul>
 <p>See more in <a href="/categories/{t['cat_slug']}/">{esc(t['category'])}</a>.</p>""" + footer()
         pages.append(write(f"{t['slug']}/index.html", body))
