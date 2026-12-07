@@ -1,12 +1,12 @@
 # OpenAlternative Clone — STATUS
 
-Last updated: 2026-11-23
+Last updated: 2026-12-06
 
-## Current state (2026-11-23)
-- FINAL NAME LOCKED: **AltSift** — domain **altsift.com PURCHASED** by the user (confirmed 2026-11-23).
-- Site rebranded (Altora → AltSift) and rebuilt locally, verified: 205 pages, 0 placeholder traces, 0 dead links (R-028).
-- GitHub repo provided by user: https://github.com/dazzlitco/AltSift — initial push in progress (R-029), with STATUS.md + RECORD_REGISTER.md mirrored at repo root.
-- PENDING: Cloudflare Pages deploy + custom domain (altsift.com) attach after the push verifies.
+## Current state (2026-12-06)
+- FINAL NAME LOCKED: **ByteCommons** — bytecommons.com (locked by user 2026-12-06, R-048; AltSift was reopened and dropped the same day, R-033). Brand kit built and delivered (R-048); homepage design approved (R-050).
+- Site rebranded (AltSift → ByteCommons) and rebuilt, verified: 205 pages, 0 old-brand traces, 0 dead links (3,568 checked), screenshot QA passed (R-051).
+- GitHub repo renamed by user to https://github.com/dazzlitco/ByteCommons; rebrand PUSHED and read-back verified 2026-12-06 (R-053): main head 9dc90c7dde2703db108bfd55e105890b2265edde. STATUS.md + RECORD_REGISTER.md mirrored at repo root.
+- PENDING: user registers bytecommons.com on Spaceship; then Cloudflare Pages deploy (build output dir `site`) + custom domain attach + live verification.
 - STILL OPEN: the 22-tool OSSAlt draft decision (apply all 22 / apply with flagged exclusions — Outline, Continue, Highlight.io).
 
 ## What this is
@@ -31,7 +31,7 @@ User chose route 3: **build clean from scratch using the list data.** No Dirstar
 - DONE: Pages — homepage with search + category/license filters and tool grid, 93 tool detail pages, categories index + 26 category pages, alternatives index + 80 alternative pages, submit page, advertise page (ads $147/$297/$597/mo, submissions $97/$137/$197/mo), about page, sitemap.xml, robots.txt, favicon.svg. 205 HTML pages total. (Newsletter signup from the original plan was not included in v1; submit form uses FORM_ENDPOINT="" with a mailto fallback.)
 - DONE: Seed data — 93 real open source projects sourced from public web pages (openalternative.co public pages), data date 2026-11-22; descriptions are short original summaries; star counts omitted where not verified rather than invented. The locally cloned repos were NOT used (see blocker above).
 - DONE: Verification — builder ran clean; sampled pages all returned HTTP 200 locally; internal-link check found 0 dead links; homepage search JS confirmed present.
-- Push to GitHub (dazzlitco/AltSift) in progress 2026-11-23 (R-029); deployment (Cloudflare Pages + custom domain) is the next step after the push verifies.
+- Push to GitHub: initial AltSift push 2026-11-23 (R-029); ByteCommons rebrand pushed 2026-12-06 (R-053). Deployment (Cloudflare Pages + bytecommons.com) is the next step once the domain is registered.
 - v2 (later, not v1): database/auth, live GitHub sync, Stripe checkout for paid submissions/ads, newsletter signup.
 
 ## Also awaiting user
@@ -39,4 +39,4 @@ User chose route 3: **build clean from scratch using the list data.** No Dirstar
 - Niche is general open-source alternatives by default (matches the list data); user can narrow later
 
 ## Next step
-Verify the GitHub push, then deploy to Cloudflare Pages and attach the altsift.com custom domain.
+User registers bytecommons.com on Spaceship → deploy the ByteCommons repo to Cloudflare Pages (output dir `site`) → attach bytecommons.com → verify live end-to-end.
