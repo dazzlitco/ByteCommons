@@ -169,6 +169,7 @@ header.site{background:var(--bg);border-bottom:3px solid var(--ink);position:sti
 .mrow .dots{flex:1;border-bottom:2px dotted #cfc9b8;transform:translateY(-3px)}
 .mrow b{color:var(--ink);font-weight:700}
 .mrow .unk{color:#a7b3ac}
+.altrow{border-top:1px dashed #d8d2c2;padding-top:9px;margin-top:auto}
 .hoverbox{display:none;border-top:1px dashed #d8d2c2;padding-top:9px}
 .card:hover .mrows{display:none}
 .card:hover .hoverbox{display:block}
@@ -273,6 +274,16 @@ def logo_box(t, cls="logo-box"):
     img = f'<img src="{esc(t["icon_url"])}" alt="" loading="lazy" onerror="this.remove()">' if t.get("icon_url") else ""
     return f'<span class="{cls}"><span class="lf">{esc(t["name"][:1].upper())}</span>{img}</span>'
 
+# Designed monogram tiles for proprietary products (no scraped logos):
+# each product gets a stable colour from its name.
+PTILE_COLORS = ["#0C7A5C", "#0A1F1A", "#0E6B7A", "#5C3A7A", "#A34A24", "#274156", "#5F6B1E", "#7A2E4D"]
+def ptile(name, size=None):
+    c = PTILE_COLORS[sum(name.encode("utf-8")) % len(PTILE_COLORS)]
+    style = f"background:{c};color:#fff"
+    if size:
+        style += f";width:{size}px;height:{size}px;font-size:{max(11, size // 2)}px;border-radius:{max(5, size // 4)}px"
+    return f'<span class="ptile" style="{style}">{esc(name[:1].upper())}</span>'
+
 def card(t):
     tick = f'<span title="Verified listing — website, repository and licence checked by {esc(NAME)}">{TICK_SVG}</span>' if t["verified"] else ""
     stars_row = (f'<div class="mrow"><span class="ic">{STAR_IC}</span>Stars<span class="dots"></span><b>{fmt_stars(t["stars"])}</b></div>'
@@ -285,16 +296,16 @@ def card(t):
                if t.get("license") else
                '<div class="mrow"><span class="ic">' + LIC_IC + '</span>License<span class="dots"></span><span class="unk">Unknown</span></div>')
     shown = t["alternative_to"][:4]
-    chips = "".join(f'<a class="altchip" href="/alternatives/{ALT_SLUG[a]}/"><span class="ptile">{esc(a[:1].upper())}</span>{esc(a)}</a>' for a in shown)
+    chips = "".join(f'<a class="altchip" href="/alternatives/{ALT_SLUG[a]}/">{ptile(a)}{esc(a)}</a>' for a in shown)
     more = f'<span class="altmore">+{len(t["alternative_to"]) - len(shown)} more</span>' if len(t["alternative_to"]) > len(shown) else ""
-    hover = (f'<div class="hoverbox"><p class="intro">{esc(t["description"])}</p>'
-             f'<div class="altlabel">Alternative to</div><div class="altchips">{chips}{more}</div></div>') if t["alternative_to"] else \
-            f'<div class="hoverbox"><p class="intro">{esc(t["description"])}</p></div>'
+    altrow = (f'<div class="altrow"><div class="altlabel">Alternative to</div><div class="altchips">{chips}{more}</div></div>') if t["alternative_to"] else ""
+    hover = f'<div class="hoverbox"><p class="intro">{esc(t["description"])}</p></div>'
     return f"""<article class="card" data-name="{esc(t['name'].lower())}" data-cat="{esc(t['cat_slug'])}" data-license="{esc(t['license'])}" data-alt="{esc(' '.join(t['alternative_to']).lower())}" data-stars="{t['stars'] if t.get('stars') is not None else -1}" data-commit="{esc(t['pushed_at'] or '')}">
 <div class="card-head">{logo_box(t)}<h3><a href="/{esc(t['slug'])}/">{esc(t['name'])}</a>{tick}</h3></div>
 <span class="catpill">{cat_icon(t['category'])}<span>{esc(t['category'])}</span></span>
 <p class="desc">{esc(t['description'])}</p>
 <div class="mrows">{stars_row}{commit_row}{lic_row}</div>
+{altrow}
 {hover}</article>"""
 
 def write(rel, content):
@@ -318,7 +329,7 @@ def main():
     alt_cards = ""
     for a in top_alts:
         cnt = ALT_COUNT[a]
-        alt_cards += (f'<a class="mini-card" href="/alternatives/{ALT_SLUG[a]}/"><h3><span class="ptile" style="width:30px;height:30px;font-size:14px;border-radius:8px">{esc(a[:1].upper())}</span>{esc(a)}</h3>'
+        alt_cards += (f'<a class="mini-card" href="/alternatives/{ALT_SLUG[a]}/"><h3>{ptile(a, 30)}{esc(a)}</h3>'
                       f'<span class="cnt">{cnt} open source alternative{"s" if cnt != 1 else ""}</span></a>')
     # Category highlights — biggest categories, with their top-starred tools' logos
     top_cats = sorted(CATS, key=lambda c: -CAT_COUNT[c])[:6]
