@@ -1,4 +1,4 @@
-# Altora — OpenAlternative-style directory (clean build)
+# ByteCommons — open source alternatives directory (clean build)
 
 A static-generated directory of open source alternatives to proprietary
 software, built from scratch for this project. It does **not** use the
@@ -10,9 +10,9 @@ All brand values live in **`config.json`** in this folder:
 
 | Key | Meaning |
 |---|---|
-| `SITE_NAME` | Site name (placeholder: `Altora`) |
+| `SITE_NAME` | Site name (`ByteCommons`) |
 | `TAGLINE` | Tagline shown in the hero and footer |
-| `SITE_URL` | Canonical base URL (placeholder: `https://example.com`) |
+| `SITE_URL` | Canonical base URL (`https://bytecommons.com`) |
 | `SITE_EMAIL` | Contact / form-fallback email |
 | `FORM_ENDPOINT` | Form endpoint for `/submit/`. Empty = the form falls back to a `mailto:` action to `SITE_EMAIL` (same placeholder pattern as the Leadexon site). Paste a Web3Forms / Formspree endpoint here to go live. |
 | `DESCRIPTION` | Default meta / hero description |
@@ -51,6 +51,8 @@ per tool, a categories index + one page per category, an alternatives
 index + one page per proprietary product, `/submit/`, `/advertise/`,
 `/about/`, plus `sitemap.xml`, `robots.txt` and `favicon.svg`.
 
-## Not done yet (needs the owner)
+## Status
 
-Final brand name, domain, GitHub repo, form endpoint, deployment.
+Brand locked: **ByteCommons** (2026-12-06), design approved and applied
+site-wide. Remaining owner steps: register bytecommons.com, set a form
+endpoint, deploy to Cloudflare Pages and attach the custom domain.

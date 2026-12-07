@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Altora directory builder (placeholder brand -- see config.json).
+ByteCommons directory builder (brand config -- see config.json).
 
 BRAND CONFIG: everything brand-related lives in ONE place: config.json
 in this folder (SITE_NAME, TAGLINE, SITE_URL, SITE_EMAIL, FORM_ENDPOINT).
@@ -42,39 +42,66 @@ ALT_SLUG = {a: slugify(a) for a in ALTS}
 LICENSES = sorted({t["license"] for t in TOOLS})
 
 CSS = """
-:root{--ink:#17203a;--muted:#5b6478;--accent:#4f46e5;--accent2:#0ea5a4;--bg:#f7f8fc;--card:#fff;--line:#e5e8f2;--radius:14px}
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+:root{--ink:#0A1F1A;--muted:#5F7169;--accent:#0C7A5C;--lime:#BFF747;--bg:#F6F2E9;--card:#fff;--mint:#DCEEE7;--radius:14px}
+*{box-sizing:border-box}body{margin:0;font-family:'Space Grotesk',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
 a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
-header.site{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+header.site{background:var(--bg);border-bottom:3px solid var(--ink);position:sticky;top:0;z-index:10}
 .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
 .nav{display:flex;align-items:center;gap:26px;padding:14px 0;flex-wrap:wrap}
-.logo{font-size:22px;font-weight:800;color:var(--ink)}.logo span{color:var(--accent)}
-.nav nav{display:flex;gap:18px;flex-wrap:wrap}.nav nav a{color:var(--muted);font-weight:600}
-.btn{display:inline-block;background:var(--accent);color:#fff!important;padding:9px 18px;border-radius:9px;font-weight:700;text-decoration:none!important}
-.btn.alt{background:#fff;color:var(--accent)!important;border:1px solid var(--accent)}
-.hero{padding:52px 0 26px;text-align:center}.hero h1{font-size:40px;margin:0 0 10px;line-height:1.15}
-.hero p{color:var(--muted);font-size:18px;max-width:680px;margin:0 auto 22px}
-.searchbox{max-width:620px;margin:0 auto;display:flex;gap:8px}.searchbox input{flex:1;padding:13px 16px;border:1px solid var(--line);border-radius:10px;font-size:16px}
-.filters{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:18px 0 4px}
-.filters select{padding:9px 12px;border:1px solid var(--line);border-radius:9px;background:#fff;font-size:14px}
-.chip{display:inline-block;background:#eef0ff;color:var(--accent);border-radius:999px;padding:5px 13px;font-size:13px;font-weight:600;margin:3px}
+.logo{font-family:'Archivo Black',sans-serif;font-size:24px;color:var(--ink);display:flex;align-items:center;gap:11px}
+.nav nav{display:flex;gap:18px;flex-wrap:wrap}.nav nav a{color:var(--ink);font-weight:600}
+.btn{display:inline-block;background:var(--lime);color:var(--ink)!important;padding:9px 18px;border-radius:11px;font-weight:700;text-decoration:none!important;border:2px solid var(--ink)}
+.btn.alt{background:#fff;color:var(--accent)!important;border:2px solid var(--accent)}
+.hero{padding:52px 0 8px}.hero h1{font-family:'Archivo Black',sans-serif;font-size:52px;margin:0 0 12px;line-height:1.05}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p{color:#3d4f47;font-size:18px;max-width:680px;margin:0 0 22px}
+.searchbox{max-width:640px;display:flex;background:#fff;border:3px solid var(--ink);border-radius:14px;overflow:hidden}
+.searchbox input{flex:1;padding:14px 16px;border:0;font-size:16px;font-family:inherit;outline:none}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 4px}
+.filters select{padding:9px 12px;border:2px solid var(--ink);border-radius:9px;background:#fff;font-size:14px;font-family:inherit}
+.stats{display:flex;gap:42px;margin:24px 0 10px;flex-wrap:wrap}
+.stat b{font-family:'Archivo Black',sans-serif;font-size:30px;display:block;line-height:1.1}
+.stat span{color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.12em}
+.chip{display:inline-block;background:#fff;color:var(--ink);border:2px solid var(--ink);border-radius:999px;padding:5px 13px;font-size:13px;font-weight:600;margin:3px}
+.chip:hover{background:var(--mint);text-decoration:none}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;padding:22px 0 40px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;display:flex;flex-direction:column;gap:8px}
+.card{background:var(--card);border:2px solid var(--ink);border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:8px}
 .card h3{margin:0;font-size:19px}.card h3 a{color:var(--ink)}
-.card p{margin:0;color:var(--muted);font-size:14.5px;flex:1}
+.card p{margin:0;color:#3d4f47;font-size:14.5px;flex:1}
 .meta{font-size:13px;color:var(--muted);display:flex;gap:12px;flex-wrap:wrap}
-.tag{background:#f0fdfa;color:#0f766e;border-radius:6px;padding:2px 8px;font-size:12px;font-weight:600}
-h2.sec{font-size:26px;margin:34px 0 6px}.sub{color:var(--muted);margin:0 0 8px}
-.list{columns:2;column-gap:28px;padding:10px 0 36px}.list a{display:block;padding:7px 0;border-bottom:1px solid var(--line)}
-table.price{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;margin:16px 0 30px}
-table.price td,table.price th{padding:14px 16px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
-form.sub{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;display:grid;gap:12px;max-width:640px;margin:18px 0 36px}
-form.sub label{font-weight:600;font-size:14px}form.sub input,form.sub select{width:100%;padding:11px;border:1px solid var(--line);border-radius:9px;font-size:15px;margin-top:4px}
-footer.site{background:#101736;color:#c6cbdd;margin-top:30px}footer.site a{color:#a5b4fc}
+.tag{background:var(--mint);color:var(--accent);border-radius:6px;padding:2px 8px;font-size:12px;font-weight:600}
+h2.sec{font-family:'Archivo Black',sans-serif;font-size:29px;margin:34px 0 6px}.sub{color:var(--muted);margin:0 0 8px}
+.list{columns:2;column-gap:28px;padding:10px 0 36px}.list a{display:block;padding:7px 0;border-bottom:1px solid #d8d2c2}
+table.price{width:100%;border-collapse:collapse;background:#fff;border:2px solid var(--ink);border-radius:var(--radius);overflow:hidden;margin:16px 0 30px}
+table.price td,table.price th{padding:14px 16px;border-bottom:1px solid #d8d2c2;text-align:left;vertical-align:top}
+form.sub{background:#fff;border:2px solid var(--ink);border-radius:var(--radius);padding:22px;display:grid;gap:12px;max-width:640px;margin:18px 0 36px}
+form.sub label{font-weight:600;font-size:14px}form.sub input,form.sub select{width:100%;padding:11px;border:2px solid var(--ink);border-radius:9px;font-size:15px;margin-top:4px;font-family:inherit}
+footer.site{background:var(--ink);color:#d8e4de;margin-top:30px}footer.site a{color:var(--lime)}
+footer.site .flogo{font-family:'Archivo Black',sans-serif;font-size:20px;color:#F6F2E9;display:flex;align-items:center;gap:10px}
 .foot{display:flex;gap:30px;flex-wrap:wrap;padding:30px 0;font-size:14px}
 .note{background:#fffbeb;border:1px solid #fde68a;border-radius:10px;padding:12px 16px;font-size:14px;margin:14px 0}
-@media(max-width:640px){.hero h1{font-size:30px}.list{columns:1}}
+@media(max-width:640px){.hero h1{font-size:34px}.list{columns:1}}
 """
+
+MARK_GRID = [[1,1,1,0],[1,0,0,1],[1,1,2,0],[1,0,0,1],[1,1,1,0]]
+
+def mark_svg(height=34, main="#0C7A5C", accent="#BFF747", tile=None):
+    cell, gap = 9, 2.4
+    w = 4 * cell + 3 * gap; h = 5 * cell + 4 * gap
+    rects = []
+    if tile:
+        rects.append(f'<rect width="64" height="64" rx="14" fill="{tile}"/>')
+        ox, oy, sc = 10.4, 4.7, 1.0
+    else:
+        ox = oy = 0; sc = 1
+    for ri, row in enumerate(MARK_GRID):
+        for ci, v in enumerate(row):
+            if v:
+                fill = accent if v == 2 else main
+                rects.append(f'<rect x="{ox + ci * (cell + gap):.1f}" y="{oy + ri * (cell + gap):.1f}" width="{cell}" height="{cell}" rx="2.2" fill="{fill}"/>')
+    vb = "0 0 64 64" if tile else f"0 0 {w:.0f} {h:.0f}"
+    hh = 64 if tile else height
+    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{vb}" height="{hh}" aria-hidden="true">' + "".join(rects) + "</svg>"
 
 def head(title, description, path=""):
     return f"""<!DOCTYPE html>
@@ -84,18 +111,20 @@ def head(title, description, path=""):
 <meta name="description" content="{esc(description)}">
 <link rel="canonical" href="{esc(URL)}{esc(path)}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
 <style>{CSS}</style></head><body>"""
 
 def header():
     return f"""<header class="site"><div class="wrap nav">
-<a class="logo" href="/">{esc(NAME)}<span>.</span></a>
+<a class="logo" href="/">{mark_svg(36)}{esc(NAME)}</a>
 <nav><a href="/categories/">Categories</a><a href="/alternatives/">Alternatives</a>
 <a href="/advertise/">Advertise</a><a href="/about/">About</a></nav>
 <a class="btn" href="/submit/">Submit a tool</a></div></header><main class="wrap">"""
 
 def footer():
     return f"""</main><footer class="site"><div class="wrap foot">
-<div><strong>{esc(NAME)}</strong><br>{esc(TAGLINE)}.</div>
+<div><span class="flogo">{mark_svg(30, main="#F6F2E9")}{esc(NAME)}</span><br>{esc(TAGLINE)}.</div>
 <div><a href="/categories/">Categories</a><br><a href="/alternatives/">Alternatives</a><br><a href="/submit/">Submit</a></div>
 <div><a href="/advertise/">Advertise</a><br><a href="/about/">About</a><br><a href="mailto:{esc(EMAIL)}">{esc(EMAIL)}</a></div>
 <div>Listing data collected {esc(DATA_DATE)}. Star counts, where shown, are as listed publicly on that date.</div>
@@ -117,9 +146,7 @@ def main():
     if OUT.exists(): shutil.rmtree(OUT)
     OUT.mkdir(parents=True)
     pages = []
-    (OUT / "favicon.svg").write_text(
-        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#4f46e5"/><text x="32" y="44" font-size="36" font-family="sans-serif" font-weight="bold" fill="#fff" text-anchor="middle">{esc(NAME[0])}</text></svg>',
-        encoding="utf-8")
+    (OUT / "favicon.svg").write_text(mark_svg(tile="#0A1F1A", main="#F6F2E9"), encoding="utf-8")
 
     # ---------- Homepage ----------
     chips = "".join(f'<a class="chip" href="/categories/{CAT_SLUG[c]}/">{esc(c)} ({sum(1 for t in TOOLS if t["category"]==c)})</a>' for c in CATS)
@@ -132,8 +159,9 @@ function apply(){const s=q.value.toLowerCase();let v=0;cards.forEach(c=>{const o
 q.addEventListener('input',apply);fc.addEventListener('change',apply);fl.addEventListener('change',apply);
 </script>"""
     home = head(NAME + " — " + TAGLINE, DESC, "/") + header() + f"""
-<section class="hero"><h1>{esc(TAGLINE)}</h1><p>{esc(DESC)} Browse {len(TOOLS)} tools across {len(CATS)} categories, or search for a replacement for the software you already use.</p>
+<section class="hero"><h1>Find your <em>open</em> alternative.</h1><p>{esc(DESC)} Browse {len(TOOLS)} tools across {len(CATS)} categories, or search for a replacement for the software you already use.</p>
 <div class="searchbox"><input id="q" type="search" placeholder="Search tools, or a product to replace (e.g. Notion)…" aria-label="Search tools"></div>
+<div class="stats"><div class="stat"><b>{len(TOOLS)}</b><span>Open source tools</span></div><div class="stat"><b>{len(CATS)}</b><span>Categories</span></div><div class="stat"><b>{len(ALTS)}</b><span>Proprietary alternatives</span></div></div>
 <div class="filters"><select id="fc" aria-label="Filter by category"><option value="">All categories</option>{cat_opts}</select>
 <select id="fl" aria-label="Filter by license"><option value="">All licenses</option>{lic_opts}</select></div>
 <div>{chips}</div></section>
@@ -221,7 +249,7 @@ q.addEventListener('input',apply);fc.addEventListener('change',apply);fl.addEven
     about = head("About", f"What {NAME} is and how it works.", "/about/") + header() + f"""
 <h2 class="sec">About {esc(NAME)}</h2>
 <p>{esc(NAME)} is a community-driven list of <strong>open source alternatives to proprietary software</strong> and applications. Our goal is to be a useful first stop when you are looking for an open source service to replace a tool you already pay for.</p>
-<p>This site is a new project built with a placeholder brand — the name, story and team details will be filled in by its owner before launch. We do not publish invented history, testimonials or traffic numbers.</p>
+<p>ByteCommons is a new directory, built in the open. We do not publish invented history, testimonials or traffic numbers — the listings and the data behind them are the whole story.</p>
 <h2 class="sec">How rankings work</h2>
 <p>Listings are ordered using a simple health view of each project: how widely it is used and recognised (for example repository stars, where shown) and how recently it has been actively maintained (recent commits and releases). Paid featured placements, where offered, are always labelled and sit outside the standard ranking description on the <a href="/submit/">submit page</a>.</p>
 <h2 class="sec">Which repositories are supported?</h2>

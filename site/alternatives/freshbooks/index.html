@@ -1,53 +1,62 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Open Source Alternatives to FreshBooks | AltSift</title>
+<title>Open Source Alternatives to FreshBooks | ByteCommons</title>
 <meta name="description" content="The best open source alternatives to FreshBooks.">
-<link rel="canonical" href="https://altsift.com/alternatives/freshbooks/">
+<link rel="canonical" href="https://bytecommons.com/alternatives/freshbooks/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#17203a;--muted:#5b6478;--accent:#4f46e5;--accent2:#0ea5a4;--bg:#f7f8fc;--card:#fff;--line:#e5e8f2;--radius:14px}
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+:root{--ink:#0A1F1A;--muted:#5F7169;--accent:#0C7A5C;--lime:#BFF747;--bg:#F6F2E9;--card:#fff;--mint:#DCEEE7;--radius:14px}
+*{box-sizing:border-box}body{margin:0;font-family:'Space Grotesk',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
 a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
-header.site{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+header.site{background:var(--bg);border-bottom:3px solid var(--ink);position:sticky;top:0;z-index:10}
 .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
 .nav{display:flex;align-items:center;gap:26px;padding:14px 0;flex-wrap:wrap}
-.logo{font-size:22px;font-weight:800;color:var(--ink)}.logo span{color:var(--accent)}
-.nav nav{display:flex;gap:18px;flex-wrap:wrap}.nav nav a{color:var(--muted);font-weight:600}
-.btn{display:inline-block;background:var(--accent);color:#fff!important;padding:9px 18px;border-radius:9px;font-weight:700;text-decoration:none!important}
-.btn.alt{background:#fff;color:var(--accent)!important;border:1px solid var(--accent)}
-.hero{padding:52px 0 26px;text-align:center}.hero h1{font-size:40px;margin:0 0 10px;line-height:1.15}
-.hero p{color:var(--muted);font-size:18px;max-width:680px;margin:0 auto 22px}
-.searchbox{max-width:620px;margin:0 auto;display:flex;gap:8px}.searchbox input{flex:1;padding:13px 16px;border:1px solid var(--line);border-radius:10px;font-size:16px}
-.filters{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:18px 0 4px}
-.filters select{padding:9px 12px;border:1px solid var(--line);border-radius:9px;background:#fff;font-size:14px}
-.chip{display:inline-block;background:#eef0ff;color:var(--accent);border-radius:999px;padding:5px 13px;font-size:13px;font-weight:600;margin:3px}
+.logo{font-family:'Archivo Black',sans-serif;font-size:24px;color:var(--ink);display:flex;align-items:center;gap:11px}
+.nav nav{display:flex;gap:18px;flex-wrap:wrap}.nav nav a{color:var(--ink);font-weight:600}
+.btn{display:inline-block;background:var(--lime);color:var(--ink)!important;padding:9px 18px;border-radius:11px;font-weight:700;text-decoration:none!important;border:2px solid var(--ink)}
+.btn.alt{background:#fff;color:var(--accent)!important;border:2px solid var(--accent)}
+.hero{padding:52px 0 8px}.hero h1{font-family:'Archivo Black',sans-serif;font-size:52px;margin:0 0 12px;line-height:1.05}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p{color:#3d4f47;font-size:18px;max-width:680px;margin:0 0 22px}
+.searchbox{max-width:640px;display:flex;background:#fff;border:3px solid var(--ink);border-radius:14px;overflow:hidden}
+.searchbox input{flex:1;padding:14px 16px;border:0;font-size:16px;font-family:inherit;outline:none}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 4px}
+.filters select{padding:9px 12px;border:2px solid var(--ink);border-radius:9px;background:#fff;font-size:14px;font-family:inherit}
+.stats{display:flex;gap:42px;margin:24px 0 10px;flex-wrap:wrap}
+.stat b{font-family:'Archivo Black',sans-serif;font-size:30px;display:block;line-height:1.1}
+.stat span{color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.12em}
+.chip{display:inline-block;background:#fff;color:var(--ink);border:2px solid var(--ink);border-radius:999px;padding:5px 13px;font-size:13px;font-weight:600;margin:3px}
+.chip:hover{background:var(--mint);text-decoration:none}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;padding:22px 0 40px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;display:flex;flex-direction:column;gap:8px}
+.card{background:var(--card);border:2px solid var(--ink);border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:8px}
 .card h3{margin:0;font-size:19px}.card h3 a{color:var(--ink)}
-.card p{margin:0;color:var(--muted);font-size:14.5px;flex:1}
+.card p{margin:0;color:#3d4f47;font-size:14.5px;flex:1}
 .meta{font-size:13px;color:var(--muted);display:flex;gap:12px;flex-wrap:wrap}
-.tag{background:#f0fdfa;color:#0f766e;border-radius:6px;padding:2px 8px;font-size:12px;font-weight:600}
-h2.sec{font-size:26px;margin:34px 0 6px}.sub{color:var(--muted);margin:0 0 8px}
-.list{columns:2;column-gap:28px;padding:10px 0 36px}.list a{display:block;padding:7px 0;border-bottom:1px solid var(--line)}
-table.price{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;margin:16px 0 30px}
-table.price td,table.price th{padding:14px 16px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
-form.sub{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;display:grid;gap:12px;max-width:640px;margin:18px 0 36px}
-form.sub label{font-weight:600;font-size:14px}form.sub input,form.sub select{width:100%;padding:11px;border:1px solid var(--line);border-radius:9px;font-size:15px;margin-top:4px}
-footer.site{background:#101736;color:#c6cbdd;margin-top:30px}footer.site a{color:#a5b4fc}
+.tag{background:var(--mint);color:var(--accent);border-radius:6px;padding:2px 8px;font-size:12px;font-weight:600}
+h2.sec{font-family:'Archivo Black',sans-serif;font-size:29px;margin:34px 0 6px}.sub{color:var(--muted);margin:0 0 8px}
+.list{columns:2;column-gap:28px;padding:10px 0 36px}.list a{display:block;padding:7px 0;border-bottom:1px solid #d8d2c2}
+table.price{width:100%;border-collapse:collapse;background:#fff;border:2px solid var(--ink);border-radius:var(--radius);overflow:hidden;margin:16px 0 30px}
+table.price td,table.price th{padding:14px 16px;border-bottom:1px solid #d8d2c2;text-align:left;vertical-align:top}
+form.sub{background:#fff;border:2px solid var(--ink);border-radius:var(--radius);padding:22px;display:grid;gap:12px;max-width:640px;margin:18px 0 36px}
+form.sub label{font-weight:600;font-size:14px}form.sub input,form.sub select{width:100%;padding:11px;border:2px solid var(--ink);border-radius:9px;font-size:15px;margin-top:4px;font-family:inherit}
+footer.site{background:var(--ink);color:#d8e4de;margin-top:30px}footer.site a{color:var(--lime)}
+footer.site .flogo{font-family:'Archivo Black',sans-serif;font-size:20px;color:#F6F2E9;display:flex;align-items:center;gap:10px}
 .foot{display:flex;gap:30px;flex-wrap:wrap;padding:30px 0;font-size:14px}
 .note{background:#fffbeb;border:1px solid #fde68a;border-radius:10px;padding:12px 16px;font-size:14px;margin:14px 0}
-@media(max-width:640px){.hero h1{font-size:30px}.list{columns:1}}
+@media(max-width:640px){.hero h1{font-size:34px}.list{columns:1}}
 </style></head><body><header class="site"><div class="wrap nav">
-<a class="logo" href="/">AltSift<span>.</span></a>
+<a class="logo" href="/"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 43 55" height="36" aria-hidden="true"><rect x="0.0" y="0.0" width="9" height="9" rx="2.2" fill="#0C7A5C"/><rect x="11.4" y="0.0" width="9" height="9" rx="2.2" fill="#0C7A5C"/><rect x="22.8" y="0.0" width="9" height="9" rx="2.2" fill="#0C7A5C"/><rect x="0.0" y="11.4" width="9" height="9" rx="2.2" fill="#0C7A5C"/><rect x="34.2" y="11.4" width="9" height="9" rx="2.2" fill="#0C7A5C"/><rect x="0.0" y="22.8" width="9" height="9" rx="2.2" fill="#0C7A5C"/><rect x="11.4" y="22.8" width="9" height="9" rx="2.2" fill="#0C7A5C"/><rect x="22.8" y="22.8" width="9" height="9" rx="2.2" fill="#BFF747"/><rect x="0.0" y="34.2" width="9" height="9" rx="2.2" fill="#0C7A5C"/><rect x="34.2" y="34.2" width="9" height="9" rx="2.2" fill="#0C7A5C"/><rect x="0.0" y="45.6" width="9" height="9" rx="2.2" fill="#0C7A5C"/><rect x="11.4" y="45.6" width="9" height="9" rx="2.2" fill="#0C7A5C"/><rect x="22.8" y="45.6" width="9" height="9" rx="2.2" fill="#0C7A5C"/></svg>ByteCommons</a>
 <nav><a href="/categories/">Categories</a><a href="/alternatives/">Alternatives</a>
 <a href="/advertise/">Advertise</a><a href="/about/">About</a></nav>
 <a class="btn" href="/submit/">Submit a tool</a></div></header><main class="wrap"><h2 class="sec">Open source alternatives to FreshBooks</h2><p class="sub">1 open source alternative to FreshBooks.</p><section class="grid"><article class="card" data-name="invoice ninja" data-cat="finance-accounting" data-license="Elastic-2.0" data-alt="quickbooks freshbooks">
 <h3><a href="/invoice-ninja/">Invoice Ninja</a></h3><p>Invoicing, payments, expenses and time tracking for freelancers and small businesses.</p>
 <div class="meta"><span>License: Elastic-2.0</span><span>Finance &amp; Accounting</span></div>
 <div><span class="tag">Alt to QuickBooks</span><span class="tag">Alt to FreshBooks</span></div></article></section></main><footer class="site"><div class="wrap foot">
-<div><strong>AltSift</strong><br>Open Source Alternatives to Popular Software.</div>
+<div><span class="flogo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 43 55" height="30" aria-hidden="true"><rect x="0.0" y="0.0" width="9" height="9" rx="2.2" fill="#F6F2E9"/><rect x="11.4" y="0.0" width="9" height="9" rx="2.2" fill="#F6F2E9"/><rect x="22.8" y="0.0" width="9" height="9" rx="2.2" fill="#F6F2E9"/><rect x="0.0" y="11.4" width="9" height="9" rx="2.2" fill="#F6F2E9"/><rect x="34.2" y="11.4" width="9" height="9" rx="2.2" fill="#F6F2E9"/><rect x="0.0" y="22.8" width="9" height="9" rx="2.2" fill="#F6F2E9"/><rect x="11.4" y="22.8" width="9" height="9" rx="2.2" fill="#F6F2E9"/><rect x="22.8" y="22.8" width="9" height="9" rx="2.2" fill="#BFF747"/><rect x="0.0" y="34.2" width="9" height="9" rx="2.2" fill="#F6F2E9"/><rect x="34.2" y="34.2" width="9" height="9" rx="2.2" fill="#F6F2E9"/><rect x="0.0" y="45.6" width="9" height="9" rx="2.2" fill="#F6F2E9"/><rect x="11.4" y="45.6" width="9" height="9" rx="2.2" fill="#F6F2E9"/><rect x="22.8" y="45.6" width="9" height="9" rx="2.2" fill="#F6F2E9"/></svg>ByteCommons</span><br>Open Source Alternatives to Popular Software.</div>
 <div><a href="/categories/">Categories</a><br><a href="/alternatives/">Alternatives</a><br><a href="/submit/">Submit</a></div>
-<div><a href="/advertise/">Advertise</a><br><a href="/about/">About</a><br><a href="mailto:hello@altsift.com">hello@altsift.com</a></div>
+<div><a href="/advertise/">Advertise</a><br><a href="/about/">About</a><br><a href="mailto:hello@bytecommons.com">hello@bytecommons.com</a></div>
 <div>Listing data collected 2026-11-22. Star counts, where shown, are as listed publicly on that date.</div>
 </div></footer></body></html>
