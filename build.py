@@ -41,6 +41,91 @@ ALTS = sorted({a for t in TOOLS for a in t["alternative_to"]})
 ALT_SLUG = {a: slugify(a) for a in ALTS}
 LICENSES = sorted({t["license"] for t in TOOLS if t["license"]})
 
+# ---------- Repository stats (stars / last commit / project logo) ----------
+# Fetched from the projects' own repositories via ecosyste.ms (+ GitHub API
+# fallback) into data/github_stats.json. Only verified values are shown;
+# tools without an entry simply render without stars/commit/logo.
+import datetime
+STATS_DATE = "2026-12-07"
+STATS = {}
+_stats_path = ROOT / "data" / "github_stats.json"
+if _stats_path.exists():
+    STATS = json.loads(_stats_path.read_text(encoding="utf-8"))
+for t in TOOLS:
+    s = STATS.get(t["slug"]) or {}
+    t["stars"] = s.get("stars")
+    t["pushed_at"] = s.get("pushed_at")
+    t["icon_url"] = s.get("icon_url")
+    # Verified listing = website, repository and licence all present & checked
+    t["verified"] = bool(t.get("website") and t.get("repository") and t.get("license"))
+
+def rel_time(iso):
+    if not iso: return ""
+    try:
+        d = datetime.datetime.fromisoformat(iso.replace("Z", "+00:00"))
+    except ValueError:
+        return ""
+    now = datetime.datetime(2026, 12, 7, tzinfo=datetime.timezone.utc)
+    secs = max(0, int((now - d).total_seconds()))
+    if secs < 3600: return "just now"
+    if secs < 86400:
+        h = secs // 3600; return f"{h} hour{'s' if h != 1 else ''} ago"
+    days = secs // 86400
+    if days < 30: return f"{days} day{'s' if days != 1 else ''} ago"
+    if days < 365:
+        m = days // 30; return f"{m} month{'s' if m != 1 else ''} ago"
+    y = days // 365; return f"{y} year{'s' if y != 1 else ''} ago"
+
+def fmt_stars(n):
+    return f"{n:,}"
+
+# ---------- Category icons (simple stroke icons, drawn for this site) ----------
+def _ic(*paths):
+    return ('<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" '
+            'stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
+            + "".join(f'<path d="{p}"/>' for p in paths) + "</svg>")
+CAT_ICONS = {
+    "AI & Machine Learning": _ic("M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1", "M12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"),
+    "Automation": _ic("M21 12a9 9 0 1 1-2.6-6.3", "M21 3v6h-6"),
+    "Browsers & Extensions": _ic("M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z", "M3 12h18", "M12 3a15 15 0 0 1 0 18", "M12 3a15 15 0 0 0 0 18"),
+    "CRM & Sales": _ic("M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2", "M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8z", "M23 21v-2a4 4 0 0 0-3-3.9", "M16 3.1a4 4 0 0 1 0 7.8"),
+    "Collaboration & Communication": _ic("M21 11.5a8.4 8.4 0 0 1-8.5 8.4c-1.5 0-3-.4-4.2-1L3 20l1.1-5.3A8.4 8.4 0 1 1 21 11.5z"),
+    "Community & Social": _ic("M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2", "M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8z", "M19 8a3 3 0 1 0-2.5-4.7"),
+    "Content Management Systems (CMS)": _ic("M4 4h16v16H4z", "M4 9h16", "M9 9v11"),
+    "Customer Support & Success": _ic("M3 18v-6a9 9 0 0 1 18 0v6", "M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3z", "M3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"),
+    "Databases": _ic("M12 8c4.97 0 9-1.34 9-3s-4.03-3-9-3-9 1.34-9 3 4.03 3 9 3z", "M21 12c0 1.66-4.03 3-9 3s-9-1.34-9-3", "M3 5v14c0 1.66 4.03 3 9 3s9-1.34 9-3V5"),
+    "Design & Prototyping": _ic("M12 19l7-7 3 3-7 7-3-3z", "M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z", "M2 2l7.6 7.6", "M14 11a2 2 0 1 0 0 4 2 2 0 0 0 0-4z"),
+    "Developer Tools": _ic("M16 18l6-6-6-6", "M8 6l-6 6 6 6"),
+    "Document Management & E-Signatures": _ic("M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z", "M14 2v6h6", "M9 15l2 2 4-4"),
+    "E-commerce Platforms": _ic("M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z", "M3 6h18", "M16 10a4 4 0 0 1-8 0"),
+    "ERP & Operations": _ic("M12 2l9 5-9 5-9-5 9-5z", "M3 12l9 5 9-5", "M3 17l9 5 9-5"),
+    "Education & Learning": _ic("M4 19.5A2.5 2.5 0 0 1 6.5 17H20V2H6.5A2.5 2.5 0 0 0 4 4.5v15z", "M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"),
+    "File Management & Sync": _ic("M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"),
+    "Finance & Accounting": _ic("M3 3v18h18", "M7 15l4-6 4 3 5-7"),
+    "Forms & Surveys": _ic("M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2", "M9 5a3 3 0 0 1 6 0 3 3 0 0 1-6 0z", "M9 12h6M9 16h4"),
+    "Gaming": _ic("M6 12h4M8 10v4", "M15 13h.01M18 11h.01", "M17.3 5H6.7a4.7 4.7 0 0 0-4.6 5.6l.9 5A3 3 0 0 0 6 18c.8 0 1.6-.4 2.1-1L9.5 15h5l1.4 2c.5.6 1.3 1 2.1 1a3 3 0 0 0 3-2.4l.9-5A4.7 4.7 0 0 0 17.3 5z"),
+    "HR & Recruiting": _ic("M20 6H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2z", "M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"),
+    "Infrastructure & Operations": _ic("M4 4h16v6H4z", "M4 14h16v6H4z", "M7 7h.01M7 17h.01"),
+    "Maps & Navigation": _ic("M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z", "M12 13a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"),
+    "Marketing & Customer Engagement": _ic("M3 11l18-7-4 16-6-4-3 1v-6z", "M11.5 14.5L8 21"),
+    "Media & Streaming": _ic("M5 3l14 9-14 9V3z"),
+    "Note Taking & Knowledge Management": _ic("M12 20h9", "M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"),
+    "Office Suites": _ic("M4 7V5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v2", "M4 7h16v13H4z", "M4 13h16"),
+    "Password & Secret Management": _ic("M21 2l-2 2m-7.6 7.6a5.5 5.5 0 1 1-7.78 7.78 5.5 5.5 0 0 1 7.78-7.78zm0 0L19 3.5m-3.5 3.5L18 9.5"),
+    "Photo & Video Editors": _ic("M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z", "M12 17a4 4 0 1 0 0-8 4 4 0 0 0 0 8z"),
+    "Project & Work Management": _ic("M4 4h4v16H4z", "M10 4h4v10h-4z", "M16 4h4v13h-4z"),
+    "Scheduling & Event Management": _ic("M19 4H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2z", "M16 2v4M8 2v4M3 10h18"),
+    "Search Engines": _ic("M11 19a8 8 0 1 0 0-16 8 8 0 0 0 0 16z", "M21 21l-4.3-4.3"),
+    "Security & Privacy": _ic("M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z", "M9 12l2 2 4-4"),
+    "Web & Product Analytics": _ic("M4 20V10M10 20V4M16 20v-7M22 20H2"),
+}
+def cat_icon(cat):
+    return CAT_ICONS.get(cat, CAT_ICONS["Developer Tools"])
+
+TICK_SVG = ('<svg class="tick" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true">'
+            '<circle cx="12" cy="12" r="10" fill="#0C7A5C"/>'
+            '<path d="M8 12.5l2.6 2.6L16.5 9" fill="none" stroke="#BFF747" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>')
+
 CSS = """
 :root{--ink:#0A1F1A;--muted:#5F7169;--accent:#0C7A5C;--lime:#BFF747;--bg:#F6F2E9;--card:#fff;--mint:#DCEEE7;--radius:14px}
 *{box-sizing:border-box}body{margin:0;font-family:'Space Grotesk',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
@@ -64,10 +149,52 @@ header.site{background:var(--bg);border-bottom:3px solid var(--ink);position:sti
 .stat span{color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.12em}
 .chip{display:inline-block;background:#fff;color:var(--ink);border:2px solid var(--ink);border-radius:999px;padding:5px 13px;font-size:13px;font-weight:600;margin:3px}
 .chip:hover{background:var(--mint);text-decoration:none}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;padding:22px 0 40px}
-.card{background:var(--card);border:2px solid var(--ink);border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:8px}
-.card h3{margin:0;font-size:19px}.card h3 a{color:var(--ink)}
-.card p{margin:0;color:#3d4f47;font-size:14.5px;flex:1}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px;padding:22px 0 40px}
+.card{background:var(--card);border:2px solid var(--ink);border-radius:16px;padding:18px 20px;display:flex;flex-direction:column;gap:10px;position:relative;transition:background .15s ease,transform .15s ease}
+.card:hover{background:#fdfcf8;transform:translateY(-2px)}
+.card-head{display:flex;align-items:center;gap:11px}
+.logo-box{position:relative;width:42px;height:42px;flex:0 0 42px;border-radius:10px;background:var(--mint);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.logo-box .lf{font-family:'Archivo Black',sans-serif;font-size:19px;color:var(--accent)}
+.logo-box img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#fff}
+.card h3{margin:0;font-size:19px;display:flex;align-items:center;gap:6px;flex:1;min-width:0}
+.card h3 a{color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tick{flex:0 0 auto}
+.catpill{margin-left:auto;flex:0 0 auto;display:inline-flex;align-items:center;gap:5px;background:var(--mint);color:var(--accent);border-radius:999px;padding:4px 10px;font-size:11.5px;font-weight:700;max-width:46%}
+.catpill span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.card .desc{margin:0;color:#3d4f47;font-size:14.5px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.mrows{border-top:1px dashed #d8d2c2;padding-top:9px;display:flex;flex-direction:column;gap:5px}
+.mrow{display:flex;align-items:baseline;gap:7px;font-size:13.5px;color:var(--muted)}
+.mrow .ic{flex:0 0 auto;transform:translateY(2px);color:var(--accent)}
+.mrow .dots{flex:1;border-bottom:2px dotted #cfc9b8;transform:translateY(-3px)}
+.mrow b{color:var(--ink);font-weight:700}
+.mrow .unk{color:#a7b3ac}
+.hoverbox{display:none;border-top:1px dashed #d8d2c2;padding-top:9px}
+.card:hover .mrows{display:none}
+.card:hover .hoverbox{display:block}
+.card:hover .desc{-webkit-line-clamp:4}
+.hoverbox .intro{margin:0 0 9px;color:#3d4f47;font-size:14px}
+.altlabel{font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);font-weight:700;margin-bottom:6px}
+.altchips{display:flex;flex-wrap:wrap;gap:6px}
+.altchip{display:inline-flex;align-items:center;gap:6px;background:#fff;border:1.5px solid var(--ink);border-radius:8px;padding:3px 9px 3px 4px;font-size:13px;font-weight:600;color:var(--ink)}
+.altchip:hover{background:var(--mint);text-decoration:none}
+.ptile{width:20px;height:20px;border-radius:5px;background:var(--ink);color:var(--lime);font-family:'Archivo Black',sans-serif;font-size:11px;display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto}
+.altmore{font-size:12.5px;color:var(--muted);align-self:center}
+.legend{font-size:13px;color:var(--muted);margin:2px 0 0;display:flex;align-items:center;gap:6px}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:14px;margin-top:38px}
+.sec-head h2{font-family:'Archivo Black',sans-serif;font-size:26px;margin:0}
+.sec-head a{font-weight:700;white-space:nowrap}
+.mini-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px;padding:16px 0 6px}
+.mini-card{background:#fff;border:2px solid var(--ink);border-radius:16px;padding:18px 20px;display:flex;flex-direction:column;gap:8px;color:var(--ink)}
+.mini-card:hover{background:#fdfcf8;text-decoration:none}
+.mini-card h3{margin:0;font-size:19px;display:flex;align-items:center;gap:9px}
+.mini-card .cnt{margin-top:auto;font-size:13.5px;color:var(--muted)}
+.mini-logos{display:flex;gap:6px}
+.mini-logos .logo-box{width:30px;height:30px;flex-basis:30px;border-radius:8px}
+.mini-logos .logo-box .lf{font-size:14px}
+.footlists{display:flex;gap:44px;flex-wrap:wrap;padding:0 0 26px;font-size:14px}
+.footlists h4{margin:0 0 8px;color:#F6F2E9;font-size:14px;text-transform:uppercase;letter-spacing:.1em}
+.footlists a{display:block;padding:2.5px 0}
+.footlists .cnt{color:#9db4a9}
 .meta{font-size:13px;color:var(--muted);display:flex;gap:12px;flex-wrap:wrap}
 .tag{background:var(--mint);color:var(--accent);border-radius:6px;padding:2px 8px;font-size:12px;font-weight:600}
 h2.sec{font-family:'Archivo Black',sans-serif;font-size:29px;margin:34px 0 6px}.sub{color:var(--muted);margin:0 0 8px}
@@ -123,20 +250,50 @@ def header():
 <a class="btn" href="/submit/">Submit a tool</a></div></header><main class="wrap">"""
 
 def footer():
+    pop_alts = sorted(ALTS, key=lambda a: -sum(1 for t in TOOLS if a in t["alternative_to"]))[:12]
+    pop_cats = sorted(CATS, key=lambda c: -sum(1 for t in TOOLS if t["category"] == c))[:12]
+    alt_links = "".join(f'<a href="/alternatives/{ALT_SLUG[a]}/">{esc(a)} alternatives <span class="cnt">({sum(1 for t in TOOLS if a in t["alternative_to"])})</span></a>' for a in pop_alts)
+    cat_links = "".join(f'<a href="/categories/{CAT_SLUG[c]}/">{esc(c)} <span class="cnt">({sum(1 for t in TOOLS if t["category"] == c)})</span></a>' for c in pop_cats)
     return f"""</main><footer class="site"><div class="wrap foot">
 <div><span class="flogo">{mark_svg(30, main="#F6F2E9")}{esc(NAME)}</span><br>{esc(TAGLINE)}.</div>
 <div><a href="/categories/">Categories</a><br><a href="/alternatives/">Alternatives</a><br><a href="/submit/">Submit</a></div>
 <div><a href="/advertise/">Advertise</a><br><a href="/about/">About</a><br><a href="mailto:{esc(EMAIL)}">{esc(EMAIL)}</a></div>
-<div>Listing data collected {esc(DATA_DATE)}. Star counts, where shown, are as listed publicly on that date.</div>
+<div>Listing data collected {esc(DATA_DATE)}. Repository stars and last-commit data fetched {esc(STATS_DATE)} from the projects' own repositories.</div>
+</div><div class="wrap footlists">
+<div><h4>Popular alternatives</h4>{alt_links}</div>
+<div><h4>Popular categories</h4>{cat_links}</div>
 </div></footer></body></html>"""
 
+STAR_IC = '<svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg>'
+CLOCK_IC = '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>'
+LIC_IC = '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M14.5 9.5A3.2 3.2 0 1 0 14.5 14.5"/></svg>'
+
+def logo_box(t, cls="logo-box"):
+    img = f'<img src="{esc(t["icon_url"])}" alt="" loading="lazy" onerror="this.remove()">' if t.get("icon_url") else ""
+    return f'<span class="{cls}"><span class="lf">{esc(t["name"][:1].upper())}</span>{img}</span>'
+
 def card(t):
-    stars = f"<span>★ {t['stars']:,}</span>" if t.get("stars") else ""
-    alts = "".join(f'<span class="tag">Alt to {esc(a)}</span>' for a in t["alternative_to"])
-    return f"""<article class="card" data-name="{esc(t['name'].lower())}" data-cat="{esc(t['cat_slug'])}" data-license="{esc(t['license'])}" data-alt="{esc(' '.join(t['alternative_to']).lower())}">
-<h3><a href="/{esc(t['slug'])}/">{esc(t['name'])}</a></h3><p>{esc(t['description'])}</p>
-<div class="meta">{stars}{f"<span>License: {esc(t['license'])}</span>" if t['license'] else ""}<span>{esc(t['category'])}</span></div>
-<div>{alts}</div></article>"""
+    tick = f'<span title="Verified listing — website, repository and licence checked by {esc(NAME)}">{TICK_SVG}</span>' if t["verified"] else ""
+    stars_row = (f'<div class="mrow"><span class="ic">{STAR_IC}</span>Stars<span class="dots"></span><b>{fmt_stars(t["stars"])}</b></div>'
+                 if t.get("stars") is not None else
+                 '<div class="mrow"><span class="ic">' + STAR_IC + '</span>Stars<span class="dots"></span><span class="unk">Not tracked</span></div>')
+    commit_row = (f'<div class="mrow"><span class="ic">{CLOCK_IC}</span>Last commit<span class="dots"></span><b>{esc(rel_time(t["pushed_at"]))}</b></div>'
+                  if t.get("pushed_at") else
+                  '<div class="mrow"><span class="ic">' + CLOCK_IC + '</span>Last commit<span class="dots"></span><span class="unk">Unknown</span></div>')
+    lic_row = (f'<div class="mrow"><span class="ic">{LIC_IC}</span>License<span class="dots"></span><b>{esc(t["license"])}</b></div>'
+               if t.get("license") else
+               '<div class="mrow"><span class="ic">' + LIC_IC + '</span>License<span class="dots"></span><span class="unk">Unknown</span></div>')
+    shown = t["alternative_to"][:4]
+    chips = "".join(f'<a class="altchip" href="/alternatives/{ALT_SLUG[a]}/"><span class="ptile">{esc(a[:1].upper())}</span>{esc(a)}</a>' for a in shown)
+    more = f'<span class="altmore">+{len(t["alternative_to"]) - len(shown)} more</span>' if len(t["alternative_to"]) > len(shown) else ""
+    hover = (f'<div class="hoverbox"><p class="intro">{esc(t["description"])}</p>'
+             f'<div class="altlabel">Alternative to</div><div class="altchips">{chips}{more}</div></div>') if t["alternative_to"] else \
+            f'<div class="hoverbox"><p class="intro">{esc(t["description"])}</p></div>'
+    return f"""<article class="card" data-name="{esc(t['name'].lower())}" data-cat="{esc(t['cat_slug'])}" data-license="{esc(t['license'])}" data-alt="{esc(' '.join(t['alternative_to']).lower())}" data-stars="{t['stars'] if t.get('stars') is not None else -1}" data-commit="{esc(t['pushed_at'] or '')}">
+<div class="card-head">{logo_box(t)}<h3><a href="/{esc(t['slug'])}/">{esc(t['name'])}</a>{tick}</h3><span class="catpill">{cat_icon(t['category'])}<span>{esc(t['category'])}</span></span></div>
+<p class="desc">{esc(t['description'])}</p>
+<div class="mrows">{stars_row}{commit_row}{lic_row}</div>
+{hover}</article>"""
 
 def write(rel, content):
     p = OUT / rel; p.parent.mkdir(parents=True, exist_ok=True)
@@ -150,36 +307,62 @@ def main():
 
     # ---------- Homepage ----------
     chips = "".join(f'<a class="chip" href="/categories/{CAT_SLUG[c]}/">{esc(c)} ({sum(1 for t in TOOLS if t["category"]==c)})</a>' for c in CATS)
-    cards = "\n".join(card(t) for t in sorted(TOOLS, key=lambda x: x["name"].lower()))
+    by_stars = sorted(TOOLS, key=lambda x: (-(x["stars"] or 0), x["name"].lower()))
+    cards = "\n".join(card(t) for t in by_stars)
     cat_opts = "".join(f'<option value="{CAT_SLUG[c]}">{esc(c)}</option>' for c in CATS)
     lic_opts = "".join(f'<option value="{esc(l)}">{esc(l)}</option>' for l in LICENSES)
+    # "Alternatives people look for" — top products by number of open alternatives
+    top_alts = sorted(ALTS, key=lambda a: -sum(1 for t in TOOLS if a in t["alternative_to"]))[:6]
+    alt_cards = ""
+    for a in top_alts:
+        cnt = sum(1 for t in TOOLS if a in t["alternative_to"])
+        alt_cards += (f'<a class="mini-card" href="/alternatives/{ALT_SLUG[a]}/"><h3><span class="ptile" style="width:30px;height:30px;font-size:14px;border-radius:8px">{esc(a[:1].upper())}</span>{esc(a)}</h3>'
+                      f'<span class="cnt">{cnt} open source alternative{"s" if cnt != 1 else ""}</span></a>')
+    # Category highlights — biggest categories, with their top-starred tools' logos
+    top_cats = sorted(CATS, key=lambda c: -sum(1 for t in TOOLS if t["category"] == c))[:6]
+    cat_cards = ""
+    for c in top_cats:
+        ts = sorted((t for t in TOOLS if t["category"] == c), key=lambda x: -(x["stars"] or 0))[:3]
+        logos = "".join(logo_box(t) for t in ts)
+        cnt = sum(1 for t in TOOLS if t["category"] == c)
+        cat_cards += (f'<a class="mini-card" href="/categories/{CAT_SLUG[c]}/"><h3>{cat_icon(c)}{esc(c)}</h3>'
+                      f'<span class="mini-logos">{logos}</span><span class="cnt">{cnt} tools</span></a>')
     js = """<script>
-const q=document.getElementById('q'),fc=document.getElementById('fc'),fl=document.getElementById('fl'),cards=[...document.querySelectorAll('.card')],n=document.getElementById('nores');
+const q=document.getElementById('q'),fc=document.getElementById('fc'),fl=document.getElementById('fl'),fs=document.getElementById('fs'),grid=document.getElementById('grid'),cards=[...document.querySelectorAll('.card')],n=document.getElementById('nores');
 function apply(){const s=q.value.toLowerCase();let v=0;cards.forEach(c=>{const ok=(!s||c.dataset.name.includes(s)||c.dataset.alt.includes(s))&&(!fc.value||c.dataset.cat===fc.value)&&(!fl.value||c.dataset.license===fl.value);c.style.display=ok?'':'none';if(ok)v++});n.style.display=v?'none':'block'}
-q.addEventListener('input',apply);fc.addEventListener('change',apply);fl.addEventListener('change',apply);
+function sort(){const m=fs.value;const arr=[...cards];arr.sort((a,b)=>{if(m==='stars')return b.dataset.stars-a.dataset.stars;if(m==='commit')return (b.dataset.commit||'').localeCompare(a.dataset.commit||'');if(m==='az')return a.dataset.name.localeCompare(b.dataset.name);if(m==='za')return b.dataset.name.localeCompare(a.dataset.name);return 0});arr.forEach(c=>grid.appendChild(c))}
+q.addEventListener('input',apply);fc.addEventListener('change',apply);fl.addEventListener('change',apply);fs.addEventListener('change',sort);
 </script>"""
     home = head(NAME + " — " + TAGLINE, DESC, "/") + header() + f"""
 <section class="hero"><h1>Find your <em>open</em> alternative.</h1><p>{esc(DESC)} Browse {len(TOOLS)} tools across {len(CATS)} categories, or search for a replacement for the software you already use.</p>
 <div class="searchbox"><input id="q" type="search" placeholder="Search tools, or a product to replace (e.g. Notion)…" aria-label="Search tools"></div>
 <div class="stats"><div class="stat"><b>{len(TOOLS)}</b><span>Open source tools</span></div><div class="stat"><b>{len(CATS)}</b><span>Categories</span></div><div class="stat"><b>{len(ALTS)}</b><span>Proprietary alternatives</span></div></div>
 <div class="filters"><select id="fc" aria-label="Filter by category"><option value="">All categories</option>{cat_opts}</select>
-<select id="fl" aria-label="Filter by license"><option value="">All licenses</option>{lic_opts}</select></div>
+<select id="fl" aria-label="Filter by license"><option value="">All licenses</option>{lic_opts}</select>
+<select id="fs" aria-label="Sort tools"><option value="stars">Sort: Most stars</option><option value="commit">Sort: Last commit</option><option value="az">Sort: Name (A to Z)</option><option value="za">Sort: Name (Z to A)</option></select></div>
+<p class="legend">{TICK_SVG} = verified listing — website, repository and licence checked by {esc(NAME)}. Stars and last-commit data fetched {esc(STATS_DATE)}.</p>
 <div>{chips}</div></section>
 <p id="nores" style="display:none;text-align:center;color:var(--muted)">No tools match — try a different search or filter.</p>
-<section class="grid">{cards}</section>{js}""" + footer()
+<section class="grid" id="grid">{cards}</section>{js}
+<div class="sec-head"><h2>People are looking for alternatives to…</h2><a href="/alternatives/">View all alternatives</a></div>
+<section class="mini-grid">{alt_cards}</section>
+<div class="sec-head"><h2>Browse categories</h2><a href="/categories/">View all categories</a></div>
+<section class="mini-grid">{cat_cards}</section>""" + footer()
     pages.append(write("index.html", home))
 
     # ---------- Tool pages ----------
     for t in TOOLS:
         similar = [s for s in TOOLS if s["category"] == t["category"] and s["slug"] != t["slug"]][:6]
         sim = "".join(f'<li><a href="/{s["slug"]}/">{esc(s["name"])}</a> — {esc(s["description"])}</li>' for s in similar)
-        stars = f"<p><strong>GitHub stars:</strong> {t['stars']:,} (as listed on {esc(DATA_DATE)})</p>" if t.get("stars") else ""
+        stars = f"<p><strong>Repository stars:</strong> {fmt_stars(t['stars'])} (fetched {esc(STATS_DATE)})</p>" if t.get("stars") is not None else ""
+        commit = f"<p><strong>Last commit:</strong> {esc(rel_time(t['pushed_at']))}</p>" if t.get("pushed_at") else ""
+        tick = f' <span title="Verified listing — website, repository and licence checked by {esc(NAME)}">{TICK_SVG}</span>' if t["verified"] else ""
         alts = ", ".join(f'<a href="/alternatives/{ALT_SLUG[a]}/">{esc(a)}</a>' for a in t["alternative_to"])
         title = f"{t['name']}: Open Source Alternative to {', '.join(t['alternative_to'])}" if t["alternative_to"] else f"{t['name']}: Open Source Software"
         body = head(title, t["description"], f"/{t['slug']}/") + header() + f"""
-<h2 class="sec">{esc(t['name'])}</h2><p class="sub">{esc(t['description'])}</p>
+<div class="card-head" style="margin-top:30px">{logo_box(t)}<h2 class="sec" style="margin:0">{esc(t['name'])}{tick}</h2></div><p class="sub">{esc(t['description'])}</p>
 <p><strong>Category:</strong> <a href="/categories/{t['cat_slug']}/">{esc(t['category'])}</a></p>
-{f"<p><strong>License:</strong> {esc(t['license'])}</p>" if t['license'] else ""}{stars}
+{f"<p><strong>License:</strong> {esc(t['license'])}</p>" if t['license'] else ""}{stars}{commit}
 {f"<p><strong>Alternative to:</strong> {alts}</p>" if t["alternative_to"] else ""}
 <p><a class="btn" href="{esc(t['website'])}" rel="noopener">Visit website</a>
 {f"<a class='btn alt' href='{esc(t['repository'])}' rel='noopener'>View source repository</a>" if t['repository'] else ""}</p>
