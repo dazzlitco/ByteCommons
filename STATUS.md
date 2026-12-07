@@ -4,6 +4,7 @@ Last updated: 2026-12-06
 
 ## Current state (2026-12-06)
 - CATALOGUE IMPORT stage 1 DONE (R-055): 862 tools / 33 categories / 981 pages, built from the upstream CC0 list + licence index data; pushed to GitHub and live on Pages after redeploy. Stage 2 (alternative-to mappings for imported tools) still to do.
+- IMPORTED LINK FIX DONE (R-056): all 769 imported tools now carry their real project website + repository URLs (extracted from the source pages; utm params stripped; 25 affiliate-redirect cases use the repository URL). Rebuilt, pushed and verified live.
 - FINAL NAME LOCKED: **ByteCommons** — bytecommons.com (locked by user 2026-12-06, R-048; AltSift was reopened and dropped the same day, R-033). Brand kit built and delivered (R-048); homepage design approved (R-050).
 - Site rebranded (AltSift → ByteCommons) and rebuilt, verified: 205 pages, 0 old-brand traces, 0 dead links (3,568 checked), screenshot QA passed (R-051).
 - GitHub repo renamed by user to https://github.com/dazzlitco/ByteCommons; rebrand PUSHED and read-back verified 2026-12-06 (R-053): main head 9dc90c7dde2703db108bfd55e105890b2265edde. STATUS.md + RECORD_REGISTER.md mirrored at repo root.
