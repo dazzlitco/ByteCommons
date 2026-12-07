@@ -40,6 +40,8 @@ CAT_SLUG = {c: slugify(c) for c in CATS}
 ALTS = sorted({a for t in TOOLS for a in t["alternative_to"]})
 ALT_SLUG = {a: slugify(a) for a in ALTS}
 LICENSES = sorted({t["license"] for t in TOOLS if t["license"]})
+ALT_COUNT = {a: sum(1 for t in TOOLS if a in t["alternative_to"]) for a in ALTS}
+CAT_COUNT = {c: sum(1 for t in TOOLS if t["category"] == c) for c in CATS}
 
 # ---------- Repository stats (stars / last commit / project logo) ----------
 # Fetched from the projects' own repositories via ecosyste.ms (+ GitHub API
@@ -157,10 +159,9 @@ header.site{background:var(--bg);border-bottom:3px solid var(--ink);position:sti
 .logo-box .lf{font-family:'Archivo Black',sans-serif;font-size:19px;color:var(--accent)}
 .logo-box img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#fff}
 .card h3{margin:0;font-size:19px;display:flex;align-items:center;gap:6px;flex:1;min-width:0}
-.card h3 a{color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.card h3 a{color:var(--ink)}
 .tick{flex:0 0 auto}
-.catpill{margin-left:auto;flex:0 0 auto;display:inline-flex;align-items:center;gap:5px;background:var(--mint);color:var(--accent);border-radius:999px;padding:4px 10px;font-size:11.5px;font-weight:700;max-width:46%}
-.catpill span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.catpill{align-self:flex-start;display:inline-flex;align-items:center;gap:5px;background:var(--mint);color:var(--accent);border-radius:999px;padding:4px 10px;font-size:11.5px;font-weight:700}
 .card .desc{margin:0;color:#3d4f47;font-size:14.5px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .mrows{border-top:1px dashed #d8d2c2;padding-top:9px;display:flex;flex-direction:column;gap:5px}
 .mrow{display:flex;align-items:baseline;gap:7px;font-size:13.5px;color:var(--muted)}
@@ -171,7 +172,7 @@ header.site{background:var(--bg);border-bottom:3px solid var(--ink);position:sti
 .hoverbox{display:none;border-top:1px dashed #d8d2c2;padding-top:9px}
 .card:hover .mrows{display:none}
 .card:hover .hoverbox{display:block}
-.card:hover .desc{-webkit-line-clamp:4}
+.card:hover .desc{display:none}
 .hoverbox .intro{margin:0 0 9px;color:#3d4f47;font-size:14px}
 .altlabel{font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);font-weight:700;margin-bottom:6px}
 .altchips{display:flex;flex-wrap:wrap;gap:6px}
@@ -250,10 +251,10 @@ def header():
 <a class="btn" href="/submit/">Submit a tool</a></div></header><main class="wrap">"""
 
 def footer():
-    pop_alts = sorted(ALTS, key=lambda a: -sum(1 for t in TOOLS if a in t["alternative_to"]))[:12]
-    pop_cats = sorted(CATS, key=lambda c: -sum(1 for t in TOOLS if t["category"] == c))[:12]
-    alt_links = "".join(f'<a href="/alternatives/{ALT_SLUG[a]}/">{esc(a)} alternatives <span class="cnt">({sum(1 for t in TOOLS if a in t["alternative_to"])})</span></a>' for a in pop_alts)
-    cat_links = "".join(f'<a href="/categories/{CAT_SLUG[c]}/">{esc(c)} <span class="cnt">({sum(1 for t in TOOLS if t["category"] == c)})</span></a>' for c in pop_cats)
+    pop_alts = sorted(ALTS, key=lambda a: -ALT_COUNT[a])[:12]
+    pop_cats = sorted(CATS, key=lambda c: -CAT_COUNT[c])[:12]
+    alt_links = "".join(f'<a href="/alternatives/{ALT_SLUG[a]}/">{esc(a)} alternatives <span class="cnt">({ALT_COUNT[a]})</span></a>' for a in pop_alts)
+    cat_links = "".join(f'<a href="/categories/{CAT_SLUG[c]}/">{esc(c)} <span class="cnt">({CAT_COUNT[c]})</span></a>' for c in pop_cats)
     return f"""</main><footer class="site"><div class="wrap foot">
 <div><span class="flogo">{mark_svg(30, main="#F6F2E9")}{esc(NAME)}</span><br>{esc(TAGLINE)}.</div>
 <div><a href="/categories/">Categories</a><br><a href="/alternatives/">Alternatives</a><br><a href="/submit/">Submit</a></div>
@@ -290,7 +291,8 @@ def card(t):
              f'<div class="altlabel">Alternative to</div><div class="altchips">{chips}{more}</div></div>') if t["alternative_to"] else \
             f'<div class="hoverbox"><p class="intro">{esc(t["description"])}</p></div>'
     return f"""<article class="card" data-name="{esc(t['name'].lower())}" data-cat="{esc(t['cat_slug'])}" data-license="{esc(t['license'])}" data-alt="{esc(' '.join(t['alternative_to']).lower())}" data-stars="{t['stars'] if t.get('stars') is not None else -1}" data-commit="{esc(t['pushed_at'] or '')}">
-<div class="card-head">{logo_box(t)}<h3><a href="/{esc(t['slug'])}/">{esc(t['name'])}</a>{tick}</h3><span class="catpill">{cat_icon(t['category'])}<span>{esc(t['category'])}</span></span></div>
+<div class="card-head">{logo_box(t)}<h3><a href="/{esc(t['slug'])}/">{esc(t['name'])}</a>{tick}</h3></div>
+<span class="catpill">{cat_icon(t['category'])}<span>{esc(t['category'])}</span></span>
 <p class="desc">{esc(t['description'])}</p>
 <div class="mrows">{stars_row}{commit_row}{lic_row}</div>
 {hover}</article>"""
@@ -312,19 +314,19 @@ def main():
     cat_opts = "".join(f'<option value="{CAT_SLUG[c]}">{esc(c)}</option>' for c in CATS)
     lic_opts = "".join(f'<option value="{esc(l)}">{esc(l)}</option>' for l in LICENSES)
     # "Alternatives people look for" — top products by number of open alternatives
-    top_alts = sorted(ALTS, key=lambda a: -sum(1 for t in TOOLS if a in t["alternative_to"]))[:6]
+    top_alts = sorted(ALTS, key=lambda a: -ALT_COUNT[a])[:6]
     alt_cards = ""
     for a in top_alts:
-        cnt = sum(1 for t in TOOLS if a in t["alternative_to"])
+        cnt = ALT_COUNT[a]
         alt_cards += (f'<a class="mini-card" href="/alternatives/{ALT_SLUG[a]}/"><h3><span class="ptile" style="width:30px;height:30px;font-size:14px;border-radius:8px">{esc(a[:1].upper())}</span>{esc(a)}</h3>'
                       f'<span class="cnt">{cnt} open source alternative{"s" if cnt != 1 else ""}</span></a>')
     # Category highlights — biggest categories, with their top-starred tools' logos
-    top_cats = sorted(CATS, key=lambda c: -sum(1 for t in TOOLS if t["category"] == c))[:6]
+    top_cats = sorted(CATS, key=lambda c: -CAT_COUNT[c])[:6]
     cat_cards = ""
     for c in top_cats:
         ts = sorted((t for t in TOOLS if t["category"] == c), key=lambda x: -(x["stars"] or 0))[:3]
         logos = "".join(logo_box(t) for t in ts)
-        cnt = sum(1 for t in TOOLS if t["category"] == c)
+        cnt = CAT_COUNT[c]
         cat_cards += (f'<a class="mini-card" href="/categories/{CAT_SLUG[c]}/"><h3>{cat_icon(c)}{esc(c)}</h3>'
                       f'<span class="mini-logos">{logos}</span><span class="cnt">{cnt} tools</span></a>')
     js = """<script>
