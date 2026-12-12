@@ -9,7 +9,7 @@ Last updated: 2026-12-06
 - FINAL NAME LOCKED: **ByteCommons** — bytecommons.com (locked by user 2026-12-06, R-048; AltSift was reopened and dropped the same day, R-033). Brand kit built and delivered (R-048); homepage design approved (R-050).
 - Site rebranded (AltSift → ByteCommons) and rebuilt, verified: 205 pages, 0 old-brand traces, 0 dead links (3,568 checked), screenshot QA passed (R-051).
 - GitHub repo renamed by user to https://github.com/dazzlitco/ByteCommons; rebrand PUSHED and read-back verified 2026-12-06 (R-053): main head 9dc90c7dde2703db108bfd55e105890b2265edde. STATUS.md + RECORD_REGISTER.md mirrored at repo root.
-- DEPLOYED 2026-12-06: Cloudflare Pages live at https://bytecommons.pages.dev/ — verified by Muse (homepage, tool page, sitemap all serving the ByteCommons build, R-054).
+- LIVE ON THE REAL DOMAIN (R-061, 2026-12-12): https://bytecommons.com/ — registered and attached by the user, verified live by Muse; www/http 301 to the https apex. Cloudflare Pages deployment also at https://bytecommons.pages.dev/ (since 2026-12-06, R-054).
 - PENDING: user registers bytecommons.com on Spaceship and attaches it as the Pages custom domain (canonical URLs already point at bytecommons.com — no rebuild needed).
 - The 22-tool OSSAlt draft is largely superseded by the R-055 import (overlapping tools already imported); draft retained for the record.
 
