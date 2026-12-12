@@ -14014,6 +14014,486 @@
     "Feedzai"
    ],
    "description": "Real-time fraud detection and AML compliance engine."
+  },
+  {
+   "name": "Beekeeper Studio",
+   "slug": "beekeeper-studio",
+   "category": "Databases",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/beekeeper-studio/beekeeper-studio",
+   "website": "https://beekeeperstudio.io/",
+   "alternative_to": [
+    "DataGrip",
+    "TablePlus",
+    "Navicat",
+    "Valentina Studio"
+   ],
+   "description": "Cross-platform database GUI and SQL editor for MySQL, Postgres, SQLite, SQL Server and more."
+  },
+  {
+   "name": "ComfyUI",
+   "slug": "comfyui",
+   "category": "AI & Machine Learning",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/comfy-org/comfyui",
+   "website": "https://www.comfy.org/",
+   "alternative_to": [
+    "Grok Imagine",
+    "Adobe Firefly",
+    "Ideogram",
+    "DALL-E",
+    "Midjourney",
+    "Leonardo.Ai"
+   ],
+   "description": "Node-based interface and backend for running diffusion models locally."
+  },
+  {
+   "name": "Comp AI CRM",
+   "slug": "crm",
+   "category": "CRM & Sales",
+   "license": "MIT",
+   "repository": "https://github.com/trycompai/crm",
+   "website": "https://crm.trycomp.ai/",
+   "alternative_to": [
+    "Attio",
+    "Salesforce",
+    "HubSpot",
+    "Pipedrive",
+    "Close",
+    "Copper",
+    "Insightly"
+   ],
+   "description": "Open source CRM designed for AI agents, from the Comp AI team."
+  },
+  {
+   "name": "Firecrawl",
+   "slug": "firecrawl",
+   "category": "Developer Tools",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/firecrawl/firecrawl",
+   "website": "https://firecrawl.dev/",
+   "alternative_to": [
+    "Browserbase",
+    "Apify",
+    "Tavily",
+    "Bright Data",
+    "Jina AI",
+    "Octoparse",
+    "ScrapingBee",
+    "Context.dev"
+   ],
+   "description": "Web scraping and crawling API that turns websites into clean data for AI agents."
+  },
+  {
+   "name": "Go Feature Flag",
+   "slug": "go-feature-flag",
+   "category": "Developer Tools",
+   "license": "MIT",
+   "repository": "https://github.com/thomaspoignant/go-feature-flag",
+   "website": "https://gofeatureflag.org/",
+   "alternative_to": [
+    "LaunchDarkly",
+    "ConfigCat",
+    "Statsig"
+   ],
+   "description": "Self-hosted feature flag solution built on OpenFeature."
+  },
+  {
+   "name": "Hanko",
+   "slug": "hanko",
+   "category": "Security & Privacy",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/teamhanko/hanko",
+   "website": "https://hanko.io/",
+   "alternative_to": [
+    "Auth0",
+    "AWS Cognito",
+    "Okta",
+    "Clerk",
+    "WorkOS",
+    "Stytch",
+    "FrontEgg"
+   ],
+   "description": "Open source authentication with passkeys, SSO and user management."
+  },
+  {
+   "name": "Humla",
+   "slug": "humla",
+   "category": "AI & Machine Learning",
+   "license": "MIT",
+   "repository": "https://github.com/michaelwilhelmsen/humla",
+   "website": "https://humla.team/",
+   "alternative_to": [
+    "Jamie AI",
+    "Granola",
+    "Fireflies",
+    "Otter.ai"
+   ],
+   "description": "AI meeting notes for Mac that record and transcribe on-device, with no meeting bot."
+  },
+  {
+   "name": "LobbyStack",
+   "slug": "lobbystack",
+   "category": "AI & Machine Learning",
+   "license": "MIT",
+   "repository": "https://github.com/lobbystack/lobbystack",
+   "website": "https://lobbystack.com/",
+   "alternative_to": [
+    "Goodcall",
+    "Upfirst",
+    "Reception.ai",
+    "Frontdesk AI",
+    "Dialzara",
+    "Rosie",
+    "Smith.ai"
+   ],
+   "description": "AI receptionist for phone calls, texts and appointment booking."
+  },
+  {
+   "name": "Macro Chat",
+   "slug": "macro-chat",
+   "category": "Collaboration & Communication",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/macro-inc/macro",
+   "website": "https://macro.com/chat/",
+   "alternative_to": [
+    "Microsoft Teams",
+    "Discord",
+    "Slack",
+    "Twist",
+    "Chanty",
+    "Pumble",
+    "Zoho Cliq"
+   ],
+   "description": "Team chat inside the Macro unified workspace, linked with email, docs and tasks."
+  },
+  {
+   "name": "Macro CRM",
+   "slug": "macro-crm",
+   "category": "CRM & Sales",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/macro-inc/macro",
+   "website": "https://macro.com/crm/",
+   "alternative_to": [
+    "Attio",
+    "Salesforce",
+    "HubSpot",
+    "Pipedrive",
+    "Close",
+    "Copper",
+    "Insightly"
+   ],
+   "description": "CRM inside the Macro unified workspace, linked with email, chat and docs."
+  },
+  {
+   "name": "Macro Docs",
+   "slug": "macro-docs",
+   "category": "Note Taking & Knowledge Management",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/macro-inc/macro",
+   "website": "https://macro.com/docs/",
+   "alternative_to": [
+    "Notion",
+    "Obsidian",
+    "Confluence",
+    "Evernote",
+    "Logseq",
+    "Google Docs",
+    "Coda",
+    "Superhuman Docs"
+   ],
+   "description": "Collaborative docs inside the Macro unified workspace, linked with email, chat and tasks."
+  },
+  {
+   "name": "Macro Mail",
+   "slug": "macro-mail",
+   "category": "Collaboration & Communication",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/macro-inc/macro",
+   "website": "https://macro.com/email/",
+   "alternative_to": [
+    "Apple Mail",
+    "Gmail",
+    "Superhuman Mail",
+    "Canary Mail",
+    "Fyxer",
+    "Shortwave",
+    "Scape"
+   ],
+   "description": "Email client inside the Macro unified workspace, linked with chat, docs and tasks."
+  },
+  {
+   "name": "Macro Tasks",
+   "slug": "macro-tasks",
+   "category": "Project & Work Management",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/macro-inc/macro",
+   "website": "https://macro.com/tasks",
+   "alternative_to": [
+    "Linear",
+    "ClickUp",
+    "Asana",
+    "Todoist",
+    "Trello",
+    "Height",
+    "Plaky"
+   ],
+   "description": "Task management inside the Macro unified workspace, linked with email, chat and docs."
+  },
+  {
+   "name": "Meboki",
+   "slug": "meboki",
+   "category": "Office Suites",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/mebokihq/meboki",
+   "website": "https://meboki.com",
+   "alternative_to": [
+    "Grammarly",
+    "ProWritingAid"
+   ],
+   "description": "Private, local grammar checker for macOS powered by an on-device LLM."
+  },
+  {
+   "name": "Monoscope",
+   "slug": "monoscope",
+   "category": "Infrastructure & Operations",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/monoscope-tech/monoscope",
+   "website": "https://monoscopehq.com",
+   "alternative_to": [
+    "Datadog",
+    "BetterStack",
+    "Splunk",
+    "Axiom",
+    "New Relic",
+    "Honeycomb",
+    "Dynatrace",
+    "Grafana Cloud",
+    "Cleric",
+    "Moesif",
+    "Resolve AI",
+    "Treblle",
+    "Traversal"
+   ],
+   "description": "Observability platform for logs, traces and metrics, stored in S3-compatible buckets."
+  },
+  {
+   "name": "Novu",
+   "slug": "novu",
+   "category": "Marketing & Customer Engagement",
+   "license": "MIT",
+   "repository": "https://github.com/novuhq/novu",
+   "website": "https://novu.co",
+   "alternative_to": [
+    "Customer.io",
+    "NotificationAPI",
+    "Knock",
+    "MagicBell",
+    "Courier"
+   ],
+   "description": "Notification infrastructure for sending email, SMS, push and in-app messages."
+  },
+  {
+   "name": "Openlane",
+   "slug": "openlane",
+   "category": "Security & Privacy",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/theopenlane/core",
+   "website": "https://www.theopenlane.io",
+   "alternative_to": [
+    "Vanta",
+    "Oneleet",
+    "Drata",
+    "Secureframe",
+    "Scrut",
+    "Delve",
+    "Sprinto"
+   ],
+   "description": "Compliance automation for SOC 2, GDPR, ISO 27001 and other frameworks."
+  },
+  {
+   "name": "OpenSEO",
+   "slug": "openseo",
+   "category": "Marketing & Customer Engagement",
+   "license": "MIT",
+   "repository": "https://github.com/every-app/open-seo",
+   "website": "https://openseo.so",
+   "alternative_to": [
+    "Ahrefs",
+    "Semrush",
+    "Ubersuggest",
+    "SE Ranking"
+   ],
+   "description": "Open source SEO platform positioned as an alternative to Semrush and Ahrefs."
+  },
+  {
+   "name": "Otari",
+   "slug": "otari",
+   "category": "AI & Machine Learning",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/mozilla-ai/otari",
+   "website": "https://otari.ai",
+   "alternative_to": [
+    "OpenRouter",
+    "Cloudflare AI Gateway",
+    "Vercel AI Gateway"
+   ],
+   "description": "Self-hosted AI gateway with one endpoint for 40+ providers, virtual keys and budgets."
+  },
+  {
+   "name": "Parlant",
+   "slug": "parlant",
+   "category": "AI & Machine Learning",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/emcie-co/parlant",
+   "website": "https://www.parlant.io",
+   "alternative_to": [
+    "Voiceflow",
+    "Uchat",
+    "Rasa",
+    "Chatbase",
+    "Stream",
+    "Decagon",
+    "Sendbird"
+   ],
+   "description": "Platform for building and operating reliable customer support AI agents."
+  },
+  {
+   "name": "PhotoCraft",
+   "slug": "photocraft",
+   "category": "Photo & Video Editors",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/storytold/photocraft",
+   "website": "https://getartcraft.com/apps/photocraft",
+   "alternative_to": [
+    "Adobe Photoshop",
+    "Affinity Photo",
+    "Pixelmator Pro",
+    "Luminar Neo",
+    "Corel PaintShop Pro",
+    "Photopea"
+   ],
+   "description": "Open source photo editor written from scratch in Rust."
+  },
+  {
+   "name": "Probo",
+   "slug": "probo",
+   "category": "Security & Privacy",
+   "license": "MIT",
+   "repository": "https://github.com/getprobo/probo",
+   "website": "https://probo.com/",
+   "alternative_to": [
+    "Vanta",
+    "Oneleet",
+    "Drata",
+    "Secureframe",
+    "Scrut",
+    "Delve",
+    "Thoropass",
+    "Sprinto"
+   ],
+   "description": "Compliance automation for SOC 2, GDPR and ISO 27001."
+  },
+  {
+   "name": "Proton Lumo",
+   "slug": "proton-lumo",
+   "category": "AI & Machine Learning",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/ProtonMail/WebClients/tree/main/applications/lumo",
+   "website": "https://proton.me/lumo",
+   "alternative_to": [
+    "Claude",
+    "ChatGPT",
+    "Grok",
+    "Gemini"
+   ],
+   "description": "Proton's privacy-focused AI assistant."
+  },
+  {
+   "name": "Slype",
+   "slug": "slype",
+   "category": "Marketing & Customer Engagement",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/slypeio/slype",
+   "website": "https://slype.io",
+   "alternative_to": [
+    "Bitly",
+    "TinyURL",
+    "Short.io",
+    "Rebrandly",
+    "Cuttly",
+    "T.ly"
+   ],
+   "description": "Open source link shortener built for self-hosting."
+  },
+  {
+   "name": "Tolgee",
+   "slug": "tolgee",
+   "category": "Developer Tools",
+   "license": "Apache-2.0 (EE separate)",
+   "repository": "https://github.com/tolgee/tolgee-platform",
+   "website": "https://tolgee.io/",
+   "alternative_to": [
+    "Crowdin",
+    "Weglot",
+    "Lokalise",
+    "Taia",
+    "Phrase"
+   ],
+   "description": "Localization platform for developers and translators to manage app translations."
+  },
+  {
+   "name": "Tuff",
+   "slug": "tuff",
+   "category": "Project & Work Management",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/usetuff/tuff",
+   "website": "https://usetuff.com",
+   "alternative_to": [
+    "Linear",
+    "Monday",
+    "Jira",
+    "ClickUp",
+    "Asana",
+    "Basecamp",
+    "Trello"
+   ],
+   "description": "Self-hosted project management with tasks, docs and chat for teams and their AI agents."
+  },
+  {
+   "name": "Unicis Platform",
+   "slug": "unicis-platform",
+   "category": "Security & Privacy",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/UnicisTech/unicis-platform-ce",
+   "website": "https://www.unicis.tech",
+   "alternative_to": [
+    "Vanta",
+    "Drata",
+    "Secureframe",
+    "OneTrust",
+    "Sprinto"
+   ],
+   "description": "Governance, risk and compliance platform for privacy and security teams."
+  },
+  {
+   "name": "VoiceInk",
+   "slug": "voiceink",
+   "category": "AI & Machine Learning",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/beingpax/voiceink",
+   "website": "https://tryvoiceink.com/",
+   "alternative_to": [
+    "Wispr Flow",
+    "Aqua Voice",
+    "AudioPen",
+    "Typeless",
+    "Superwhisper",
+    "Voibe",
+    "Monologue",
+    "Willow"
+   ],
+   "description": "Voice-to-text dictation app for macOS with no subscription."
   }
  ]
 }

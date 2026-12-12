@@ -4275,5 +4275,145 @@
   "stars": 630,
   "pushed_at": "2026-12-03T16:23:27.000Z",
   "icon_url": "https://github.com/checkmarble.png"
+ },
+ "beekeeper-studio": {
+  "stars": 23981,
+  "pushed_at": "2026-12-12T18:06:36Z",
+  "icon_url": "https://avatars.githubusercontent.com/u/53234021?v=4"
+ },
+ "comfyui": {
+  "stars": 151045,
+  "pushed_at": "2026-12-12T14:47:33Z",
+  "icon_url": "https://avatars.githubusercontent.com/u/166579949?v=4"
+ },
+ "crm": {
+  "stars": 12433,
+  "pushed_at": "2026-11-01T22:51:10Z",
+  "icon_url": "https://avatars.githubusercontent.com/u/195194844?v=4"
+ },
+ "firecrawl": {
+  "stars": 219728,
+  "pushed_at": "2026-12-12T05:20:36Z",
+  "icon_url": "https://avatars.githubusercontent.com/u/135057108?v=4"
+ },
+ "go-feature-flag": {
+  "stars": 2165,
+  "pushed_at": "2026-12-12T12:02:10Z",
+  "icon_url": "https://avatars.githubusercontent.com/u/17908063?v=4"
+ },
+ "hanko": {
+  "stars": 9094,
+  "pushed_at": "2026-12-11T23:38:24Z",
+  "icon_url": "https://avatars.githubusercontent.com/u/20222142?v=4"
+ },
+ "humla": {
+  "stars": 374,
+  "pushed_at": "2026-12-12T12:21:27Z",
+  "icon_url": "https://avatars.githubusercontent.com/u/6598620?v=4"
+ },
+ "lobbystack": {
+  "stars": 88,
+  "pushed_at": "2026-12-11T22:57:54Z",
+  "icon_url": "https://avatars.githubusercontent.com/u/236289573?v=4"
+ },
+ "macro-chat": {
+  "stars": 6979,
+  "pushed_at": "2026-12-11T19:58:05Z",
+  "icon_url": "https://avatars.githubusercontent.com/u/65687018?v=4"
+ },
+ "macro-crm": {
+  "stars": 6979,
+  "pushed_at": "2026-12-11T19:58:05Z",
+  "icon_url": "https://avatars.githubusercontent.com/u/65687018?v=4"
+ },
+ "macro-docs": {
+  "stars": 6979,
+  "pushed_at": "2026-12-11T19:58:05Z",
+  "icon_url": "https://avatars.githubusercontent.com/u/65687018?v=4"
+ },
+ "macro-mail": {
+  "stars": 6979,
+  "pushed_at": "2026-12-11T19:58:05Z",
+  "icon_url": "https://avatars.githubusercontent.com/u/65687018?v=4"
+ },
+ "macro-tasks": {
+  "stars": 6979,
+  "pushed_at": "2026-12-11T19:58:05Z",
+  "icon_url": "https://avatars.githubusercontent.com/u/65687018?v=4"
+ },
+ "meboki": {
+  "stars": 71,
+  "pushed_at": "2026-12-09T13:39:06Z",
+  "icon_url": "https://avatars.githubusercontent.com/u/358845746?v=4"
+ },
+ "monoscope": {
+  "stars": 2206,
+  "pushed_at": "2026-12-12T20:21:40Z",
+  "icon_url": "https://avatars.githubusercontent.com/u/94645724?v=4"
+ },
+ "novu": {
+  "stars": 40505,
+  "pushed_at": "2026-12-12T15:16:02Z",
+  "icon_url": "https://avatars.githubusercontent.com/u/77433905?v=4"
+ },
+ "openlane": {
+  "stars": 345,
+  "pushed_at": "2026-12-12T09:47:39Z",
+  "icon_url": "https://avatars.githubusercontent.com/u/179269176?v=4"
+ },
+ "openseo": {
+  "stars": 30445,
+  "pushed_at": "2026-12-09T19:57:54Z",
+  "icon_url": "https://avatars.githubusercontent.com/u/240383020?v=4"
+ },
+ "otari": {
+  "stars": 1109,
+  "pushed_at": "2026-12-12T05:07:19Z",
+  "icon_url": "https://avatars.githubusercontent.com/u/129804596?v=4"
+ },
+ "parlant": {
+  "stars": 18411,
+  "pushed_at": "2026-11-24T13:51:27Z",
+  "icon_url": "https://avatars.githubusercontent.com/u/160175171?v=4"
+ },
+ "photocraft": {
+  "stars": 84269,
+  "pushed_at": "2026-12-12T20:19:51Z",
+  "icon_url": "https://avatars.githubusercontent.com/u/76897702?v=4"
+ },
+ "probo": {
+  "stars": 1586,
+  "pushed_at": "2026-12-12T17:10:41Z",
+  "icon_url": "https://avatars.githubusercontent.com/u/187622421?v=4"
+ },
+ "proton-lumo": {
+  "stars": 5724,
+  "pushed_at": "2026-12-12T20:17:10Z",
+  "icon_url": "https://avatars.githubusercontent.com/u/6953970?v=4"
+ },
+ "slype": {
+  "stars": 7,
+  "pushed_at": "2026-12-11T09:58:07Z",
+  "icon_url": "https://avatars.githubusercontent.com/u/361580005?v=4"
+ },
+ "tolgee": {
+  "stars": 4172,
+  "pushed_at": "2026-12-12T17:36:37Z",
+  "icon_url": "https://avatars.githubusercontent.com/u/78480209?v=4"
+ },
+ "tuff": {
+  "stars": 337,
+  "pushed_at": "2026-12-12T17:35:35Z",
+  "icon_url": "https://avatars.githubusercontent.com/u/356433747?v=4"
+ },
+ "unicis-platform": {
+  "stars": 116,
+  "pushed_at": "2026-12-06T00:54:16Z",
+  "icon_url": "https://avatars.githubusercontent.com/u/114436939?v=4"
+ },
+ "voiceink": {
+  "stars": 7346,
+  "pushed_at": "2026-12-08T14:43:13Z",
+  "icon_url": "https://avatars.githubusercontent.com/u/101010368?v=4"
  }
 }
