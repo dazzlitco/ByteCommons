@@ -464,7 +464,10 @@ q.addEventListener('input',apply);fc.addEventListener('change',apply);fl.addEven
     # Host-based no-index: bytecommons.pages.dev (incl. preview deployments)
     # must never be indexed — only bytecommons.com is. The production host
     # passes through untouched; no meta tags are added to any page.
-    (OUT / "_middleware.js").write_text('''// ByteCommons: keep the Pages deployment host out of search indexes.
+    # Written to functions/ at the repo root (canonical Pages Functions
+    # location for Git-connected projects), not the build output dir.
+    (ROOT / "functions").mkdir(exist_ok=True)
+    (ROOT / "functions" / "_middleware.js").write_text('''// ByteCommons: keep the Pages deployment host out of search indexes.
 // Only bytecommons.com should be indexed. This middleware adds
 // X-Robots-Tag: noindex, nofollow to every response on
 // bytecommons.pages.dev and its preview subdomains, and serves a
