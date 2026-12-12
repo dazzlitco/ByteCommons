@@ -232,6 +232,14 @@ def mark_svg(height=34, main="#0C7A5C", accent="#BFF747", tile=None):
     hh = 64 if tile else height
     return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{vb}" height="{hh}" aria-hidden="true">' + "".join(rects) + "</svg>"
 
+GA4_ID = CFG.get("GA4_ID", "")
+def ga4_snippet():
+    if not GA4_ID:
+        return ""
+    return (f'<script async src="https://www.googletagmanager.com/gtag/js?id={esc(GA4_ID)}"></script>'
+            f"<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}"
+            f"gtag('js',new Date());gtag('config','{esc(GA4_ID)}');</script>")
+
 def head(title, description, path=""):
     return f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
@@ -240,6 +248,7 @@ def head(title, description, path=""):
 <meta name="description" content="{esc(description)}">
 <link rel="canonical" href="{esc(URL)}{esc(path)}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+{ga4_snippet()}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
 <style>{CSS}</style></head><body>"""
