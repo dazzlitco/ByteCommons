@@ -1838,7 +1838,7 @@
    "name": "LiteLLM",
    "slug": "litellm",
    "category": "AI & Machine Learning",
-   "license": "",
+   "license": "MIT",
    "repository": "https://github.com/berriai/litellm",
    "website": "https://www.litellm.ai",
    "alternative_to": [
@@ -1926,7 +1926,7 @@
    "name": "Multica",
    "slug": "multica",
    "category": "AI & Machine Learning",
-   "license": "",
+   "license": "Apache-2.0",
    "repository": "https://github.com/multica-ai/multica",
    "website": "https://multica.ai",
    "alternative_to": [
@@ -2170,7 +2170,7 @@
    "name": "5ire",
    "slug": "5ire",
    "category": "AI & Machine Learning",
-   "license": "",
+   "license": "Apache-2.0 (modified)",
    "repository": "https://github.com/nanbingxyz/5ire",
    "website": "https://5ire.app",
    "alternative_to": [
@@ -2297,7 +2297,7 @@
    "name": "FastGPT",
    "slug": "fastgpt",
    "category": "AI & Machine Learning",
-   "license": "",
+   "license": "Apache-2.0 (modified)",
    "repository": "https://github.com/labring/fastgpt",
    "website": "https://fastgpt.in",
    "alternative_to": [
@@ -2629,7 +2629,7 @@
    "name": "Orama",
    "slug": "orama",
    "category": "AI & Machine Learning",
-   "license": "",
+   "license": "Apache-2.0",
    "repository": "https://github.com/oramasearch/orama",
    "website": "https://askorama.ai",
    "alternative_to": [
@@ -2769,7 +2769,7 @@
    "name": "Typebot",
    "slug": "typebot",
    "category": "AI & Machine Learning",
-   "license": "",
+   "license": "FSL-1.1",
    "repository": "https://github.com/baptistearno/typebot.io",
    "website": "https://typebot.io",
    "alternative_to": [
@@ -2862,7 +2862,7 @@
    "name": "Fizzy",
    "slug": "fizzy",
    "category": "Project & Work Management",
-   "license": "",
+   "license": "MIT",
    "repository": "https://github.com/basecamp/fizzy",
    "website": "https://www.fizzy.do",
    "alternative_to": [
@@ -3096,7 +3096,7 @@
    "name": "Planka",
    "slug": "planka",
    "category": "Project & Work Management",
-   "license": "",
+   "license": "Custom (Planka Community License 1.1)",
    "repository": "https://github.com/plankanban/planka",
    "website": "https://planka.app",
    "alternative_to": [
@@ -3137,7 +3137,7 @@
    "name": "Sayr",
    "slug": "sayr",
    "category": "Project & Work Management",
-   "license": "",
+   "license": "Sustainable Use License 1.0",
    "repository": "https://github.com/dorasto/sayr",
    "website": "https://sayr.io",
    "alternative_to": [
@@ -3283,7 +3283,7 @@
    "name": "Chaskiq",
    "slug": "chaskiq",
    "category": "Customer Support & Success",
-   "license": "",
+   "license": "AGPL-3.0 + Commons Clause",
    "repository": "https://github.com/chaskiq/chaskiq",
    "website": "https://chaskiq.io",
    "alternative_to": [
@@ -3593,7 +3593,7 @@
    "name": "Seafile",
    "slug": "seafile",
    "category": "Document Management & E-Signatures",
-   "license": "",
+   "license": "GPL-2.0",
    "repository": "https://github.com/haiwen/seafile",
    "website": "https://seafile.com",
    "alternative_to": [
@@ -4225,7 +4225,7 @@
    "name": "Anki",
    "slug": "anki",
    "category": "Education & Learning",
-   "license": "",
+   "license": "AGPL-3.0-or-later",
    "repository": "https://github.com/ankitects/anki",
    "website": "https://apps.ankiweb.net",
    "alternative_to": [
@@ -4279,7 +4279,7 @@
    "name": "LimeSurvey",
    "slug": "limesurvey",
    "category": "Forms & Surveys",
-   "license": "",
+   "license": "GPL-2.0-or-later",
    "repository": "https://github.com/LimeSurvey/LimeSurvey",
    "website": "https://limesurvey.org",
    "alternative_to": [
@@ -4371,7 +4371,7 @@
    "name": "Hi.Events",
    "slug": "hi-events",
    "category": "Scheduling & Event Management",
-   "license": "",
+   "license": "AGPL-3.0",
    "repository": "https://github.com/HiEventsDev/hi.events",
    "website": "https://hi.events",
    "alternative_to": [
@@ -4387,7 +4387,7 @@
    "name": "Pretix",
    "slug": "pretix",
    "category": "Scheduling & Event Management",
-   "license": "",
+   "license": "AGPL-3.0",
    "repository": "https://github.com/pretix/pretix",
    "website": "https://pretix.eu",
    "alternative_to": [
@@ -4882,7 +4882,7 @@
    "name": "Stoat",
    "slug": "stoat",
    "category": "Collaboration & Communication",
-   "license": "",
+   "license": "AGPL-3.0",
    "repository": "https://github.com/stoatchat/stoatchat",
    "website": "https://stoat.chat",
    "alternative_to": [
@@ -4918,7 +4918,7 @@
    "name": "Tldraw",
    "slug": "tldraw",
    "category": "Collaboration & Communication",
-   "license": "",
+   "license": "Custom (tldraw License)",
    "repository": "https://github.com/tldraw/tldraw",
    "website": "https://www.tldraw.com",
    "alternative_to": [
@@ -4993,7 +4993,7 @@
    "name": "Workadventure",
    "slug": "workadventure",
    "category": "Collaboration & Communication",
-   "license": "",
+   "license": "AGPL-3.0 + Commons Clause",
    "repository": "https://github.com/workadventure/workadventure/",
    "website": "https://workadventu.re",
    "alternative_to": [
@@ -5413,7 +5413,7 @@
    "name": "Odoo",
    "slug": "odoo",
    "category": "CRM & Sales",
-   "license": "",
+   "license": "LGPL-3.0",
    "repository": "https://github.com/odoo/odoo",
    "website": "https://odoo.com",
    "alternative_to": [
@@ -6141,7 +6141,7 @@
    "name": "Craft CMS",
    "slug": "craft-cms",
    "category": "Content Management Systems (CMS)",
-   "license": "",
+   "license": "Custom (Craft License)",
    "repository": "https://github.com/craftcms/cms",
    "website": "https://craftcms.com",
    "alternative_to": [
@@ -6206,7 +6206,7 @@
    "name": "ProcessWire",
    "slug": "processwire",
    "category": "Content Management Systems (CMS)",
-   "license": "",
+   "license": "MPL-2.0 / MIT",
    "repository": "https://github.com/processwire/processwire/",
    "website": "https://processwire.com",
    "alternative_to": [
@@ -6219,7 +6219,7 @@
    "name": "Statamic",
    "slug": "statamic",
    "category": "Content Management Systems (CMS)",
-   "license": "",
+   "license": "Custom (Statamic License)",
    "repository": "https://github.com/statamic/cms",
    "website": "https://statamic.com",
    "alternative_to": [
@@ -6735,7 +6735,7 @@
    "name": "Cube",
    "slug": "cube",
    "category": "Databases",
-   "license": "",
+   "license": "Apache-2.0",
    "repository": "https://github.com/cube-js/cube",
    "website": "https://cube.dev",
    "alternative_to": [
@@ -6820,7 +6820,7 @@
    "name": "Logstash",
    "slug": "logstash",
    "category": "Databases",
-   "license": "",
+   "license": "Apache-2.0",
    "repository": "https://github.com/elastic/logstash",
    "website": "https://elastic.co/logstash",
    "alternative_to": [
@@ -6867,7 +6867,7 @@
    "name": "Orbital",
    "slug": "orbital",
    "category": "Databases",
-   "license": "",
+   "license": "BUSL-1.1",
    "repository": "https://github.com/orbitalapi/orbital",
    "website": "https://orbitalhq.com",
    "alternative_to": [
@@ -7083,7 +7083,7 @@
    "name": "Metabase",
    "slug": "metabase",
    "category": "Web & Product Analytics",
-   "license": "",
+   "license": "AGPL-3.0",
    "repository": "https://github.com/metabase/metabase",
    "website": "https://metabase.com",
    "alternative_to": [
@@ -7185,7 +7185,7 @@
    "name": "Dokploy",
    "slug": "dokploy",
    "category": "Infrastructure & Operations",
-   "license": "",
+   "license": "Apache-2.0",
    "repository": "https://github.com/dokploy/dokploy",
    "website": "https://dokploy.com",
    "alternative_to": [
@@ -7294,7 +7294,7 @@
    "name": "NocoBase",
    "slug": "nocobase",
    "category": "Infrastructure & Operations",
-   "license": "",
+   "license": "Custom (NocoBase License)",
    "repository": "https://github.com/nocobase/nocobase",
    "website": "https://www.nocobase.com",
    "alternative_to": [
@@ -7314,7 +7314,7 @@
    "name": "Semaphore",
    "slug": "semaphore",
    "category": "Infrastructure & Operations",
-   "license": "",
+   "license": "Apache-2.0",
    "repository": "https://github.com/semaphoreio/semaphore",
    "website": "https://semaphore.io",
    "alternative_to": [
@@ -7393,7 +7393,7 @@
    "name": "Automatisch",
    "slug": "automatisch",
    "category": "Automation",
-   "license": "",
+   "license": "AGPL-3.0",
    "repository": "https://github.com/automatisch/automatisch/",
    "website": "https://automatisch.io",
    "alternative_to": [
@@ -7494,7 +7494,7 @@
    "name": "Automa",
    "slug": "automa",
    "category": "Developer Tools",
-   "license": "",
+   "license": "AGPL-3.0",
    "repository": "https://github.com/automaapp/automa",
    "website": "https://github.com/automaapp/automa",
    "alternative_to": [
@@ -7525,7 +7525,7 @@
    "name": "Budibase",
    "slug": "budibase",
    "category": "Developer Tools",
-   "license": "",
+   "license": "BUSL-1.1",
    "repository": "https://github.com/budibase/budibase",
    "website": "https://budibase.com",
    "alternative_to": [
@@ -7562,7 +7562,7 @@
    "name": "Convex",
    "slug": "convex",
    "category": "Developer Tools",
-   "license": "",
+   "license": "FSL-1.1",
    "repository": "https://github.com/convex/convex-backend",
    "website": "https://convex.dev",
    "alternative_to": [
@@ -7670,7 +7670,7 @@
    "name": "LyteNyte Grid",
    "slug": "lytenyte-grid",
    "category": "Developer Tools",
-   "license": "",
+   "license": "Apache-2.0",
    "repository": "https://github.com/1771-technologies/lytenyte",
    "website": "https://www.1771technologies.com",
    "alternative_to": [],
@@ -7843,7 +7843,7 @@
    "name": "Structr",
    "slug": "structr",
    "category": "Developer Tools",
-   "license": "",
+   "license": "GPL-3.0-or-later / AGPL-3.0-or-later",
    "repository": "https://github.com/structr/structr",
    "website": "https://structr.org",
    "alternative_to": [],
@@ -8033,7 +8033,7 @@
    "name": "Tyk",
    "slug": "tyk",
    "category": "Developer Tools",
-   "license": "",
+   "license": "MPL-2.0",
    "repository": "https://github.com/tyktechnologies/tyk",
    "website": "https://tyk.io",
    "alternative_to": [
@@ -8767,7 +8767,7 @@
    "name": "Forgejo",
    "slug": "forgejo",
    "category": "Developer Tools",
-   "license": "",
+   "license": "GPL-3.0",
    "repository": "https://codeberg.org/forgejo/forgejo",
    "website": "https://forgejo.org",
    "alternative_to": [
@@ -8998,7 +8998,7 @@
    "name": "Neovim",
    "slug": "neovim",
    "category": "Developer Tools",
-   "license": "",
+   "license": "Apache-2.0",
    "repository": "https://github.com/neovim/neovim",
    "website": "https://neovim.io",
    "alternative_to": [
@@ -9190,7 +9190,7 @@
    "name": "aaPanel",
    "slug": "aapanel",
    "category": "Infrastructure & Operations",
-   "license": "",
+   "license": "Custom (aaPanel License)",
    "repository": "https://github.com/aaPanel/aaPanel",
    "website": "https://aapanel.com",
    "alternative_to": [
@@ -9220,7 +9220,7 @@
    "name": "Cosmos Server",
    "slug": "cosmos-server",
    "category": "Infrastructure & Operations",
-   "license": "",
+   "license": "Apache-2.0 + Commons Clause",
    "repository": "https://github.com/azukaar/cosmos-server",
    "website": "https://cosmos-cloud.io",
    "alternative_to": [
@@ -9460,7 +9460,7 @@
    "name": "Elasticsearch",
    "slug": "elasticsearch",
    "category": "Search Engines",
-   "license": "",
+   "license": "Elastic-2.0",
    "repository": "https://github.com/elastic/elasticsearch",
    "website": "https://www.elastic.co/elasticsearch",
    "alternative_to": [
@@ -9597,7 +9597,7 @@
    "name": "Ceph",
    "slug": "ceph",
    "category": "File Management & Sync",
-   "license": "",
+   "license": "LGPL-2.1",
    "repository": "https://github.com/ceph/ceph",
    "website": "https://ceph.io",
    "alternative_to": [
@@ -9767,7 +9767,7 @@
    "name": "Bugsink",
    "slug": "bugsink",
    "category": "Infrastructure & Operations",
-   "license": "",
+   "license": "MIT",
    "repository": "https://github.com/bugsink/bugsink/",
    "website": "https://www.bugsink.com",
    "alternative_to": [
@@ -9785,7 +9785,7 @@
    "name": "Cachet",
    "slug": "cachet",
    "category": "Infrastructure & Operations",
-   "license": "",
+   "license": "BSD-3-Clause",
    "repository": "https://github.com/cachethq/cachet",
    "website": "https://cachethq.io",
    "alternative_to": [
@@ -10107,7 +10107,7 @@
    "name": "Maple",
    "slug": "maple",
    "category": "Infrastructure & Operations",
-   "license": "",
+   "license": "FSL-1.1",
    "repository": "https://github.com/MapleTechLabs/maple",
    "website": "https://maple.dev",
    "alternative_to": [
@@ -10294,7 +10294,7 @@
    "name": "Sentry",
    "slug": "sentry",
    "category": "Infrastructure & Operations",
-   "license": "",
+   "license": "FSL-1.1",
    "repository": "https://github.com/getsentry/sentry",
    "website": "https://sentry.io",
    "alternative_to": [
@@ -10490,7 +10490,7 @@
    "name": "Defguard",
    "slug": "defguard",
    "category": "Infrastructure & Operations",
-   "license": "",
+   "license": "AGPL-3.0",
    "repository": "https://github.com/defguard/defguard",
    "website": "https://defguard.net",
    "alternative_to": [
@@ -10521,7 +10521,7 @@
    "name": "Netbird",
    "slug": "netbird",
    "category": "Infrastructure & Operations",
-   "license": "",
+   "license": "BSD-3-Clause",
    "repository": "https://github.com/netbirdio/netbird",
    "website": "https://netbird.io",
    "alternative_to": [
@@ -10538,7 +10538,7 @@
    "name": "OpenVPN",
    "slug": "openvpn",
    "category": "Infrastructure & Operations",
-   "license": "",
+   "license": "GPL-2.0",
    "repository": "https://github.com/openvpn/openvpn",
    "website": "https://github.com/openvpn/openvpn",
    "alternative_to": [
@@ -10754,7 +10754,7 @@
    "name": "Dragonfly",
    "slug": "dragonfly",
    "category": "Databases",
-   "license": "",
+   "license": "Dragonfly Source-Available License (DSAL)",
    "repository": "https://github.com/dragonflydb/dragonfly",
    "website": "https://www.dragonflydb.io",
    "alternative_to": [
@@ -10823,7 +10823,7 @@
    "name": "Memgraph",
    "slug": "memgraph",
    "category": "Databases",
-   "license": "",
+   "license": "BSL-1.1",
    "repository": "https://github.com/memgraph/memgraph",
    "website": "https://memgraph.com",
    "alternative_to": [
@@ -10998,7 +10998,7 @@
    "name": "TimescaleDb",
    "slug": "timescaledb",
    "category": "Databases",
-   "license": "",
+   "license": "Apache-2.0",
    "repository": "https://github.com/timescale/timescaledb",
    "website": "https://www.tigerdata.com/timescaledb",
    "alternative_to": [
@@ -11102,7 +11102,7 @@
    "name": "GDevelop",
    "slug": "gdevelop",
    "category": "Gaming",
-   "license": "",
+   "license": "MIT",
    "repository": "https://github.com/4ian/gdevelop",
    "website": "https://gdevelop.io",
    "alternative_to": [
@@ -11128,7 +11128,7 @@
    "name": "MonoGame",
    "slug": "monogame",
    "category": "Gaming",
-   "license": "",
+   "license": "Ms-PL",
    "repository": "https://github.com/monogame/monogame",
    "website": "https://monogame.net",
    "alternative_to": [
@@ -11194,7 +11194,7 @@
    "name": "Anthias",
    "slug": "anthias",
    "category": "Media & Streaming",
-   "license": "",
+   "license": "GPL-2.0",
    "repository": "https://github.com/screenly/anthias",
    "website": "https://anthias.screenly.io",
    "alternative_to": [
@@ -11209,7 +11209,7 @@
    "name": "BookWyrm",
    "slug": "bookwyrm",
    "category": "Media & Streaming",
-   "license": "",
+   "license": "ACSL-1.4",
    "repository": "https://github.com/bookwyrm-social/bookwyrm",
    "website": "https://joinbookwyrm.com",
    "alternative_to": [
@@ -11669,7 +11669,7 @@
    "name": "Collabora Online",
    "slug": "collabora-online",
    "category": "Office Suites",
-   "license": "",
+   "license": "MPL-2.0",
    "repository": "https://github.com/collaboraonline/online",
    "website": "https://www.collaboraonline.com",
    "alternative_to": [
@@ -11828,7 +11828,7 @@
    "name": "Sessy",
    "slug": "sessy",
    "category": "Collaboration & Communication",
-   "license": "",
+   "license": "MIT",
    "repository": "https://github.com/marckohlbrugge/sessy",
    "website": "https://sessy.do",
    "alternative_to": [
@@ -12048,7 +12048,7 @@
    "name": "LibreWolf",
    "slug": "librewolf",
    "category": "Browsers & Extensions",
-   "license": "",
+   "license": "MPL-2.0",
    "repository": "https://codeberg.org/librewolf/source",
    "website": "https://librewolf.net",
    "alternative_to": [
@@ -12120,7 +12120,7 @@
    "name": "Waterfox",
    "slug": "waterfox",
    "category": "Browsers & Extensions",
-   "license": "",
+   "license": "MPL-2.0",
    "repository": "https://github.com/BrowserWorks/waterfox",
    "website": "https://www.waterfox.com",
    "alternative_to": [
@@ -12278,7 +12278,7 @@
    "name": "Readeck",
    "slug": "readeck",
    "category": "Note Taking & Knowledge Management",
-   "license": "",
+   "license": "AGPL-3.0",
    "repository": "https://codeberg.org/readeck/readeck",
    "website": "https://readeck.org",
    "alternative_to": [
@@ -12309,7 +12309,7 @@
    "name": "SeriesGuide",
    "slug": "seriesguide",
    "category": "Note Taking & Knowledge Management",
-   "license": "",
+   "license": "GPL-3.0-or-later",
    "repository": "https://github.com/UweTrottmann/SeriesGuide/",
    "website": "https://www.seriesgui.de",
    "alternative_to": [
@@ -12616,7 +12616,7 @@
    "name": "Hoodik",
    "slug": "hoodik",
    "category": "File Management & Sync",
-   "license": "",
+   "license": "CC-BY-NC-4.0",
    "repository": "https://github.com/hudikhq/hoodik",
    "website": "https://hoodik.io",
    "alternative_to": [
@@ -12784,7 +12784,7 @@
    "name": "Pearcleaner",
    "slug": "pearcleaner",
    "category": "Infrastructure & Operations",
-   "license": "",
+   "license": "Apache-2.0",
    "repository": "https://github.com/alienator88/pearcleaner",
    "website": "https://itsalin.com/appInfo/?id=pearcleaner",
    "alternative_to": [
@@ -12969,7 +12969,7 @@
    "name": "OSMAnd",
    "slug": "osmand",
    "category": "Maps & Navigation",
-   "license": "",
+   "license": "GPL-3.0",
    "repository": "https://github.com/osmandapp/osmand",
    "website": "https://osmand.net",
    "alternative_to": [
@@ -13162,7 +13162,7 @@
    "name": "AnyType",
    "slug": "anytype",
    "category": "Note Taking & Knowledge Management",
-   "license": "",
+   "license": "Any Source Available License 1.0",
    "repository": "https://github.com/anyproto/anytype-ts",
    "website": "https://anytype.io",
    "alternative_to": [
@@ -13345,7 +13345,7 @@
    "name": "OpenNotas",
    "slug": "opennotas",
    "category": "Note Taking & Knowledge Management",
-   "license": "",
+   "license": "AGPL-3.0-or-later",
    "repository": "https://github.com/tonghoai/opennotas",
    "website": "https://opennotas.io",
    "alternative_to": [
@@ -13436,7 +13436,7 @@
    "name": "Zotero",
    "slug": "zotero",
    "category": "Note Taking & Knowledge Management",
-   "license": "",
+   "license": "AGPL-3.0",
    "repository": "https://github.com/zotero/zotero",
    "website": "https://www.zotero.org",
    "alternative_to": [
@@ -13602,7 +13602,7 @@
    "name": "Private Captcha",
    "slug": "private-captcha",
    "category": "Security & Privacy",
-   "license": "",
+   "license": "PolyForm-NC-1.0.0",
    "repository": "https://github.com/privatecaptcha/privatecaptcha",
    "website": "https://privatecaptcha.com",
    "alternative_to": [
@@ -13648,7 +13648,7 @@
    "name": "HashiCorp Vault",
    "slug": "hashicorp-vault",
    "category": "Password & Secret Management",
-   "license": "",
+   "license": "BUSL-1.1",
    "repository": "https://github.com/hashicorp/vault",
    "website": "https://developer.hashicorp.com/vault",
    "alternative_to": [
@@ -13771,7 +13771,7 @@
    "name": "Hexclave",
    "slug": "hexclave",
    "category": "Security & Privacy",
-   "license": "",
+   "license": "MIT / AGPL-3.0",
    "repository": "https://github.com/hexclave/hexclave",
    "website": "https://www.hexclave.com",
    "alternative_to": [
@@ -13885,7 +13885,7 @@
    "name": "SuperTokens",
    "slug": "supertokens",
    "category": "Security & Privacy",
-   "license": "",
+   "license": "Apache-2.0",
    "repository": "https://github.com/supertokens/supertokens-core",
    "website": "https://supertokens.com",
    "alternative_to": [
