@@ -681,7 +681,8 @@
    "alternative_to": [
     "SAP",
     "NetSuite",
-    "Salesforce"
+    "Salesforce",
+    "Workday"
    ],
    "description": "A complete ERP covering accounting, inventory, HR, CRM and manufacturing for businesses."
   },
@@ -5422,7 +5423,8 @@
     "SAP",
     "NetSuite",
     "Zoho",
-    "Microsoft Dynamics 365"
+    "Microsoft Dynamics 365",
+    "Workday"
    ],
    "description": "All-in-one business platform covering ERP, CRM, and more."
   },
@@ -9777,7 +9779,8 @@
     "LogRocket",
     "Rollbar",
     "BugHerd",
-    "Raygun"
+    "Raygun",
+    "Sentry"
    ],
    "description": "Self-hosted error tracking for full control and scalability."
   },
@@ -9932,7 +9935,8 @@
     "Bugsnag",
     "Rollbar",
     "LogRocket",
-    "Raygun"
+    "Raygun",
+    "Sentry"
    ],
    "description": "Error tracking, performance, and uptime in one place."
   },
@@ -11174,7 +11178,8 @@
    "alternative_to": [
     "Amazon Alexa",
     "HomeKit",
-    "Google Assistant"
+    "Google Assistant",
+    "Home Automation"
    ],
    "description": "Local control smart home automation with privacy first."
   },
@@ -13667,7 +13672,8 @@
    "website": "https://infisical.com",
    "alternative_to": [
     "Doppler",
-    "Keeper"
+    "Keeper",
+    "HashiCorp Vault"
    ],
    "description": "Secure secret management for modern development teams."
   },
