@@ -20998,6 +20998,19 @@
     "Cloudflare R2"
    ],
    "description": "Distributed object and file storage with S3 API and fast small-file handling."
+  },
+  {
+   "name": "PDFCraft",
+   "slug": "pdfcraft",
+   "category": "Document Management & E-Signatures",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/storytold/pdfcraft",
+   "website": "https://getartcraft.com/apps/pdfcraft",
+   "alternative_to": [
+    "Foxit PDF Editor",
+    "Adobe Acrobat"
+   ],
+   "description": "Open-source PDF reader and editor written from scratch in pure Rust."
   }
  ]
 }
