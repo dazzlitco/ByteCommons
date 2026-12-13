@@ -20931,6 +20931,73 @@
     "OfflineLLM"
    ],
    "description": "On-device LLM chat app for private, offline AI conversations."
+  },
+  {
+   "name": "Trigger.dev",
+   "slug": "trigger-dev",
+   "category": "Automation",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/triggerdotdev/trigger.dev",
+   "website": "https://trigger.dev/",
+   "alternative_to": [
+    "Inngest",
+    "Temporal Cloud"
+   ],
+   "description": "Background-jobs platform for TypeScript with durable workflows, retries and scheduling."
+  },
+  {
+   "name": "Continue",
+   "slug": "continue",
+   "category": "Developer Tools",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/continuedev/continue",
+   "website": "https://continue.dev/",
+   "alternative_to": [
+    "GitHub Copilot",
+    "Cursor"
+   ],
+   "description": "Open-source AI code assistant for VS Code and JetBrains with any model."
+  },
+  {
+   "name": "Kill Bill",
+   "slug": "kill-bill",
+   "category": "Finance & Accounting",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/killbill/killbill",
+   "website": "https://killbill.io/",
+   "alternative_to": [
+    "Stripe Billing",
+    "Chargebee",
+    "Zuora"
+   ],
+   "description": "Subscription billing and payments platform for complex pricing models."
+  },
+  {
+   "name": "Highlight",
+   "slug": "highlight",
+   "category": "Developer Tools",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/highlight/highlight",
+   "website": "https://highlight.io/",
+   "alternative_to": [
+    "Sentry",
+    "LogRocket",
+    "Datadog"
+   ],
+   "description": "Full-stack observability with session replay, errors, logs and traces."
+  },
+  {
+   "name": "SeaweedFS",
+   "slug": "seaweedfs",
+   "category": "File Management & Sync",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/seaweedfs/seaweedfs",
+   "website": "https://seaweedfs.com/",
+   "alternative_to": [
+    "Amazon S3",
+    "Cloudflare R2"
+   ],
+   "description": "Distributed object and file storage with S3 API and fast small-file handling."
   }
  ]
 }
