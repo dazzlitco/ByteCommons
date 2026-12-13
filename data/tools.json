@@ -18090,7 +18090,8 @@
    "repository": "https://github.com/orangehrm/orangehrm",
    "website": "https://www.orangehrm.com/",
    "alternative_to": [
-    "Oracle Peoplesoft"
+    "Oracle Peoplesoft",
+    "Workday"
    ],
    "description": "Human-resource management system for employee records, leave and recruitment."
   },
@@ -18655,9 +18656,8 @@
    "repository": "https://github.com/Requarks/wiki",
    "website": "https://js.wiki/",
    "alternative_to": [
-    "Markup",
-    "CMS",
-    "Documentation"
+    "Notion",
+    "Confluence"
    ],
    "description": "Modern wiki platform with Markdown editing, search and granular permissions."
   },
@@ -18720,6 +18720,2217 @@
     "Bubble"
    ],
    "description": "No-code platform for building database-driven web applications."
+  },
+  {
+   "name": "Void",
+   "slug": "void",
+   "category": "Developer Tools",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/voideditor/void",
+   "website": "https://voideditor.com/",
+   "alternative_to": [
+    "Cursor",
+    "GitHub Copilot",
+    "JetBrains AI Assistant"
+   ],
+   "description": "Open-source AI code editor, a VS Code fork with agent and autocomplete built in."
+  },
+  {
+   "name": "Trieve",
+   "slug": "trieve",
+   "category": "AI & Machine Learning",
+   "license": "MIT",
+   "repository": "https://github.com/devflowinc/trieve",
+   "website": "https://github.com/devflowinc/trieve",
+   "alternative_to": [
+    "Algolia",
+    "Google Cloud Vertex AI",
+    "Amazon Personalize"
+   ],
+   "description": "Search and RAG infrastructure API for semantic search, recommendations and analytics."
+  },
+  {
+   "name": "Grit",
+   "slug": "grit",
+   "category": "Developer Tools",
+   "license": "MIT",
+   "repository": "https://github.com/biomejs/gritql",
+   "website": "https://about.grit.io/",
+   "alternative_to": [
+    "Moderne",
+    "SonarQube",
+    "Qodo"
+   ],
+   "description": "Code-modernisation engine using GritQL patterns to migrate and refactor codebases."
+  },
+  {
+   "name": "Bolt.diy",
+   "slug": "bolt-diy",
+   "category": "AI & Machine Learning",
+   "license": "MIT",
+   "repository": "https://github.com/stackblitz-labs/bolt.diy",
+   "website": "https://stackblitz-labs.github.io/bolt.diy/",
+   "alternative_to": [
+    "Bolt.new",
+    "OutSystems",
+    "Mendix",
+    "Bubble"
+   ],
+   "description": "Browser-based AI app builder that generates and runs full-stack apps from prompts."
+  },
+  {
+   "name": "FerretDB",
+   "slug": "ferretdb",
+   "category": "Databases",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/FerretDB/FerretDB",
+   "website": "https://github.com/FerretDB/FerretDB",
+   "alternative_to": [
+    "MongoDB Atlas",
+    "Amazon DocumentDB",
+    "Azure Cosmos DB for MongoDB"
+   ],
+   "description": "MongoDB-compatible database proxy running on PostgreSQL or SQLite backends."
+  },
+  {
+   "name": "Frappe Books",
+   "slug": "frappe-books",
+   "category": "Project & Work Management",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/frappe/frappe-books",
+   "website": "https://frappe.io/books",
+   "alternative_to": [
+    "QuickBooks Online",
+    "Xero",
+    "FreshBooks"
+   ],
+   "description": "Offline desktop accounting app for small businesses: invoicing, expenses and reports."
+  },
+  {
+   "name": "osTicket",
+   "slug": "osticket",
+   "category": "Customer Support & Success",
+   "license": "GPL-2.0",
+   "repository": "https://github.com/osTicket/osTicket",
+   "website": "https://osticket.com/",
+   "alternative_to": [
+    "Zendesk",
+    "Freshdesk",
+    "Zoho Desk",
+    "Help Scout",
+    "Jira Service Management"
+   ],
+   "description": "Widely used support-ticket system with email piping, departments and SLAs."
+  },
+  {
+   "name": "Okular",
+   "slug": "okular",
+   "category": "Project & Work Management",
+   "license": "GPL-2.0-or-later",
+   "repository": "https://github.com/KDE/okular",
+   "website": "https://okular.kde.org/",
+   "alternative_to": [
+    "Adobe Acrobat",
+    "Foxit PDF Editor",
+    "Nitro PDF"
+   ],
+   "description": "KDE universal document viewer for PDF, EPUB, comics and many other formats."
+  },
+  {
+   "name": "Mumble",
+   "slug": "mumble",
+   "category": "Collaboration & Communication",
+   "license": "BSD-3-Clause",
+   "repository": "https://github.com/mumble-voip/mumble",
+   "website": "https://www.mumble.info/",
+   "alternative_to": [
+    "TeamSpeak",
+    "Discord"
+   ],
+   "description": "Low-latency voice chat for gaming and teams, with positional audio support."
+  },
+  {
+   "name": "Jami",
+   "slug": "jami",
+   "category": "Collaboration & Communication",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/savoirfairelinux/jami-daemon",
+   "website": "https://jami.net/",
+   "alternative_to": [
+    "WhatsApp",
+    "Discord"
+   ],
+   "description": "Peer-to-peer, end-to-end encrypted calls, video and messaging with no central server."
+  },
+  {
+   "name": "Tox",
+   "slug": "tox",
+   "category": "Collaboration & Communication",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/TokTok/c-toxcore",
+   "website": "https://tox.chat/",
+   "alternative_to": [
+    "Threema Work",
+    "Wire"
+   ],
+   "description": "Peer-to-peer encrypted messaging protocol and clients, with no servers at all."
+  },
+  {
+   "name": "Spacebar",
+   "slug": "spacebar",
+   "category": "Collaboration & Communication",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/spacebarchat/server",
+   "website": "https://spacebar.chat/",
+   "alternative_to": [
+    "Discord",
+    "Slack",
+    "Microsoft Teams",
+    "Google Chat"
+   ],
+   "description": "Self-hosted chat platform compatible with the Discord client API."
+  },
+  {
+   "name": "Apache CouchDB",
+   "slug": "apache-couchdb",
+   "category": "Databases",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/apache/couchdb",
+   "website": "https://couchdb.apache.org/",
+   "alternative_to": [
+    "Couchbase Capella",
+    "MongoDB Atlas",
+    "Amazon DynamoDB",
+    "Azure Cosmos DB"
+   ],
+   "description": "Document database with HTTP API and multi-master replication for offline-first apps."
+  },
+  {
+   "name": "OrientDB",
+   "slug": "orientdb",
+   "category": "Databases",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/orientechnologies/orientdb",
+   "website": "https://orientdb.dev/",
+   "alternative_to": [
+    "Azure Cosmos DB",
+    "Neo4j AuraDB",
+    "MongoDB Atlas"
+   ],
+   "description": "Multi-model database combining graph, document, key-value and object models."
+  },
+  {
+   "name": "PouchDB",
+   "slug": "pouchdb",
+   "category": "Databases",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/apache/pouchdb",
+   "website": "https://pouchdb.com/",
+   "alternative_to": [
+    "Google Cloud Firestore",
+    "Couchbase Capella",
+    "Ditto"
+   ],
+   "description": "In-browser database that syncs with CouchDB for offline-first web apps."
+  },
+  {
+   "name": "KeyDB",
+   "slug": "keydb",
+   "category": "Databases",
+   "license": "BSD-3-Clause",
+   "repository": "https://github.com/Snapchat/KeyDB",
+   "website": "https://docs.keydb.dev/",
+   "alternative_to": [
+    "Redis Cloud",
+    "Amazon ElastiCache for Redis",
+    "Azure Managed Redis"
+   ],
+   "description": "Multithreaded Redis-compatible in-memory database with active replication."
+  },
+  {
+   "name": "TiKV",
+   "slug": "tikv",
+   "category": "Databases",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/tikv/tikv",
+   "website": "http://tikv.org/",
+   "alternative_to": [
+    "Amazon DynamoDB",
+    "Azure Cosmos DB",
+    "Google Cloud Firestore"
+   ],
+   "description": "Distributed transactional key-value store, the storage layer of TiDB."
+  },
+  {
+   "name": "DuckDB",
+   "slug": "duckdb",
+   "category": "Web & Product Analytics",
+   "license": "MIT",
+   "repository": "https://github.com/duckdb/duckdb",
+   "website": "https://duckdb.org/",
+   "alternative_to": [
+    "Snowflake",
+    "Google BigQuery",
+    "ClickHouse Cloud",
+    "MotherDuck"
+   ],
+   "description": "In-process analytical database for fast SQL queries over local files and dataframes."
+  },
+  {
+   "name": "Password Safe",
+   "slug": "password-safe",
+   "category": "Security & Privacy",
+   "license": "Artistic-2.0",
+   "repository": "https://github.com/pwsafe/pwsafe",
+   "website": "https://pwsafe.org/",
+   "alternative_to": [
+    "1Password",
+    "Dashlane",
+    "Keeper"
+   ],
+   "description": "Password manager by Bruce Schneier, storing credentials in an encrypted database."
+  },
+  {
+   "name": "Converse.js",
+   "slug": "converse-js",
+   "category": "Collaboration & Communication",
+   "license": "MPL-2.0",
+   "repository": "https://github.com/conversejs/converse.js",
+   "website": "https://conversejs.org/",
+   "alternative_to": [
+    "Slack",
+    "Microsoft Teams",
+    "Stream"
+   ],
+   "description": "Web-based XMPP chat client you can embed in any website."
+  },
+  {
+   "name": "Centrifugo",
+   "slug": "centrifugo",
+   "category": "Developer Tools",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/centrifugal/centrifugo",
+   "website": "https://centrifugal.dev/",
+   "alternative_to": [
+    "Pusher",
+    "Ably",
+    "PubNub"
+   ],
+   "description": "Realtime messaging server for WebSocket pub/sub at scale."
+  },
+  {
+   "name": "Pencil2D Animation",
+   "slug": "pencil2d-animation",
+   "category": "Design & Prototyping",
+   "license": "GPL-2.0",
+   "repository": "https://github.com/pencil2d/pencil",
+   "website": "https://www.pencil2d.org/",
+   "alternative_to": [
+    "Adobe Animate",
+    "Toon Boom Harmony",
+    "TVPaint Animation"
+   ],
+   "description": "Simple 2D hand-drawn animation software for bitmap and vector workflows."
+  },
+  {
+   "name": "Flowblade",
+   "slug": "flowblade",
+   "category": "Design & Prototyping",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/jliljebl/flowblade",
+   "website": "https://jliljebl.github.io/flowblade/index.html",
+   "alternative_to": [
+    "Adobe Premiere Pro",
+    "DaVinci Resolve Studio"
+   ],
+   "description": "Linux video editor with a fast, film-style multitrack workflow."
+  },
+  {
+   "name": "Pitivi",
+   "slug": "pitivi",
+   "category": "Design & Prototyping",
+   "license": "LGPL-2.1",
+   "repository": "https://github.com/pitivi/pitivi",
+   "website": "https://pitivi.org/",
+   "alternative_to": [
+    "Adobe Premiere Pro",
+    "DaVinci Resolve Studio",
+    "Final Cut Pro"
+   ],
+   "description": "GNOME video editor built on the GStreamer multimedia framework."
+  },
+  {
+   "name": "Ghostscript",
+   "slug": "ghostscript",
+   "category": "Developer Tools",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/ArtifexSoftware/ghostpdl",
+   "website": "https://ghostscript.com/",
+   "alternative_to": [
+    "Adobe PDF Services API",
+    "Foxit PDF SDK"
+   ],
+   "description": "Interpreter for PostScript and PDF used for rendering and converting documents."
+  },
+  {
+   "name": "MuPDF",
+   "slug": "mupdf",
+   "category": "Developer Tools",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/ArtifexSoftware/mupdf",
+   "website": "https://mupdf.com/",
+   "alternative_to": [
+    "Apryse PDF SDK",
+    "Foxit PDF SDK",
+    "Adobe PDF Services API"
+   ],
+   "description": "Lightweight PDF and XPS viewer and rendering library by Artifex."
+  },
+  {
+   "name": "Konqueror",
+   "slug": "konqueror",
+   "category": "Project & Work Management",
+   "license": "GPL-2.0-or-later",
+   "repository": "https://github.com/KDE/konqueror",
+   "website": "https://apps.kde.org/konqueror/",
+   "alternative_to": [
+    "Microsoft Edge",
+    "Google Chrome"
+   ],
+   "description": "KDE web browser and file manager with tabbed browsing and previews."
+  },
+  {
+   "name": "Falkon",
+   "slug": "falkon",
+   "category": "Developer Tools",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/KDE/falkon",
+   "website": "https://www.falkon.org/",
+   "alternative_to": [
+    "Google Chrome",
+    "Island Enterprise Browser"
+   ],
+   "description": "Lightweight Qt web browser from KDE with a clean, fast interface."
+  },
+  {
+   "name": "Mullvad Browser",
+   "slug": "mullvad-browser",
+   "category": "Security & Privacy",
+   "license": "MPL-2.0",
+   "repository": "https://github.com/mullvad/mullvad-browser",
+   "website": "https://mullvad.net/en/browser",
+   "alternative_to": [
+    "Brave Browser",
+    "Cloudflare Browser Isolation"
+   ],
+   "description": "Privacy browser by Mullvad and the Tor Project, built to fight fingerprinting."
+  },
+  {
+   "name": "Floorp",
+   "slug": "floorp",
+   "category": "Developer Tools",
+   "license": "MPL-2.0",
+   "repository": "https://github.com/Floorp-Projects/Floorp",
+   "website": "https://floorp.app/",
+   "alternative_to": [
+    "Brave Browser",
+    "Arc",
+    "Google Chrome"
+   ],
+   "description": "Firefox-based browser with workspaces, split view and deep customisation."
+  },
+  {
+   "name": "Trino",
+   "slug": "trino",
+   "category": "Web & Product Analytics",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/trinodb/trino",
+   "website": "https://trino.io/",
+   "alternative_to": [
+    "Starburst Enterprise",
+    "Google BigQuery",
+    "Denodo Platform",
+    "Dremio"
+   ],
+   "description": "Distributed SQL query engine for analytics across many data sources."
+  },
+  {
+   "name": "MongoDB",
+   "slug": "mongodb",
+   "category": "Databases",
+   "license": "SSPL-1.0",
+   "repository": "https://github.com/mongodb/mongo",
+   "website": "https://www.mongodb.com/",
+   "alternative_to": [
+    "Amazon DynamoDB",
+    "Azure Cosmos DB",
+    "Google Cloud Firestore"
+   ],
+   "description": "Document database for JSON-like data with horizontal scaling and rich queries."
+  },
+  {
+   "name": "Redis",
+   "slug": "redis",
+   "category": "Databases",
+   "license": "AGPL-3.0 / RSALv2 / SSPL-1.0",
+   "repository": "https://github.com/redis/redis",
+   "website": "https://redis.io/",
+   "alternative_to": [
+    "Amazon ElastiCache for Redis",
+    "Azure Cache for Redis",
+    "Google Cloud Memorystore for Redis"
+   ],
+   "description": "In-memory data store used as cache, message broker and database."
+  },
+  {
+   "name": "RethinkDB",
+   "slug": "rethinkdb",
+   "category": "Databases",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/rethinkdb/rethinkdb",
+   "website": "https://rethinkdb.com/",
+   "alternative_to": [
+    "MongoDB Atlas",
+    "Amazon DynamoDB",
+    "Google Cloud Firestore"
+   ],
+   "description": "Realtime JSON database that pushes query results to applications."
+  },
+  {
+   "name": "Warrant",
+   "slug": "warrant",
+   "category": "Security & Privacy",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/warrant-dev/warrant",
+   "website": "https://warrant.dev/",
+   "alternative_to": [
+    "WorkOS FGA",
+    "Permit.io",
+    "Cerbos",
+    "Auth0"
+   ],
+   "description": "Authorisation service for fine-grained permissions and access control."
+  },
+  {
+   "name": "Amplication",
+   "slug": "amplication",
+   "category": "Developer Tools",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/amplication/amplication",
+   "website": "https://amplication.com/",
+   "alternative_to": [
+    "Xano",
+    "Backendless",
+    "Convex"
+   ],
+   "description": "Backend generator that scaffolds Node.js services, APIs and admin UI."
+  },
+  {
+   "name": "Decap CMS",
+   "slug": "decap-cms",
+   "category": "Developer Tools",
+   "license": "MIT",
+   "repository": "https://github.com/decaporg/decap-cms",
+   "website": "https://decapcms.org/",
+   "alternative_to": [
+    "CloudCannon",
+    "Contentful",
+    "Sanity"
+   ],
+   "description": "Git-based headless CMS with an editorial workflow for static sites."
+  },
+  {
+   "name": "LibreSign",
+   "slug": "libresign",
+   "category": "Project & Work Management",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/LibreSign/libresign",
+   "website": "https://libresign.coop/",
+   "alternative_to": [
+    "DocuSign",
+    "Adobe Acrobat Sign",
+    "Dropbox Sign"
+   ],
+   "description": "Digital document signing for Nextcloud with PDF signature support."
+  },
+  {
+   "name": "Metarank",
+   "slug": "metarank",
+   "category": "AI & Machine Learning",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/metarank/metarank",
+   "website": "https://docs.metarank.ai/",
+   "alternative_to": [
+    "Algolia",
+    "Coveo",
+    "Google Vertex AI Search for Commerce"
+   ],
+   "description": "Personalisation and ranking engine for search and recommendations."
+  },
+  {
+   "name": "Tinode",
+   "slug": "tinode",
+   "category": "Collaboration & Communication",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/tinode/chat",
+   "website": "https://tinode.co/",
+   "alternative_to": [
+    "Sendbird Chat",
+    "Stream Chat",
+    "CometChat"
+   ],
+   "description": "Instant-messaging server and clients with topics, calls and file sharing."
+  },
+  {
+   "name": "YugabyteDB",
+   "slug": "yugabytedb",
+   "category": "Databases",
+   "license": "Apache-2.0 / Polyform",
+   "repository": "https://github.com/yugabyte/yugabyte-db",
+   "website": "https://www.yugabyte.com/",
+   "alternative_to": [
+    "CockroachDB",
+    "Google Cloud Spanner",
+    "Amazon Aurora DSQL"
+   ],
+   "description": "Distributed SQL database compatible with PostgreSQL, built for cloud scale."
+  },
+  {
+   "name": "Maestro",
+   "slug": "maestro",
+   "category": "Developer Tools",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/mobile-dev-inc/maestro",
+   "website": "https://maestro.dev/",
+   "alternative_to": [
+    "Katalon Studio",
+    "TestComplete",
+    "testRigor"
+   ],
+   "description": "Mobile UI test automation for iOS, Android and web with simple YAML flows."
+  },
+  {
+   "name": "ChartDB",
+   "slug": "chartdb",
+   "category": "Databases",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/chartdb/chartdb",
+   "website": "https://chartdb.io/",
+   "alternative_to": [
+    "SqlDBM",
+    "Redgate Data Modeler",
+    "Lucidchart"
+   ],
+   "description": "Database diagram editor that visualises schemas and exports SQL."
+  },
+  {
+   "name": "Puck",
+   "slug": "puck",
+   "category": "Developer Tools",
+   "license": "MIT",
+   "repository": "https://github.com/puckeditor/puck",
+   "website": "https://puckeditor.com/",
+   "alternative_to": [
+    "Builder.io",
+    "Storyblok",
+    "Plasmic"
+   ],
+   "description": "Visual page editor component for React applications."
+  },
+  {
+   "name": "Unsloth",
+   "slug": "unsloth",
+   "category": "AI & Machine Learning",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/unslothai/unsloth",
+   "website": "https://unsloth.ai/",
+   "alternative_to": [
+    "Together AI",
+    "Databricks",
+    "Google Cloud Vertex AI",
+    "Amazon SageMaker Canvas"
+   ],
+   "description": "Fine-tuning library that trains LLMs faster with far less memory."
+  },
+  {
+   "name": "InsForge",
+   "slug": "insforge",
+   "category": "Developer Tools",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/InsForge/InsForge",
+   "website": "https://insforge.dev/",
+   "alternative_to": [
+    "Supabase",
+    "Xano",
+    "Firebase"
+   ],
+   "description": "Backend platform with database, auth, storage and AI gateway for app builders."
+  },
+  {
+   "name": "Modelence",
+   "slug": "modelence",
+   "category": "Developer Tools",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/modelence/modelence",
+   "website": "https://modelence.com/",
+   "alternative_to": [
+    "Firebase",
+    "AWS Amplify",
+    "OutSystems"
+   ],
+   "description": "Full-stack TypeScript framework with built-in auth, database and deployment."
+  },
+  {
+   "name": "Ray",
+   "slug": "ray",
+   "category": "Finance & Accounting",
+   "license": "MIT",
+   "repository": "https://github.com/cdinnison/ray-finance",
+   "website": "https://rayfinance.app/",
+   "alternative_to": [
+    "Origin Financial",
+    "Arta AI",
+    "Monarch Money"
+   ],
+   "description": "Personal-finance app for tracking accounts, spending and net worth."
+  },
+  {
+   "name": "MarkItDown",
+   "slug": "markitdown",
+   "category": "AI & Machine Learning",
+   "license": "MIT",
+   "repository": "https://github.com/microsoft/markitdown",
+   "website": "https://github.com/microsoft/markitdown",
+   "alternative_to": [
+    "Unstructured.io",
+    "Google Document AI",
+    "Amazon Textract"
+   ],
+   "description": "Microsoft tool that converts Office documents, PDFs and more to Markdown."
+  },
+  {
+   "name": "omi",
+   "slug": "omi",
+   "category": "AI & Machine Learning",
+   "license": "MIT",
+   "repository": "https://github.com/BasedHardware/omi",
+   "website": "https://omi.me/",
+   "alternative_to": [
+    "Granola",
+    "Limitless",
+    "Mem",
+    "Otter.ai"
+   ],
+   "description": "AI wearable and app that records, transcribes and summarises conversations."
+  },
+  {
+   "name": "Maigret",
+   "slug": "maigret",
+   "category": "Security & Privacy",
+   "license": "MIT",
+   "repository": "https://github.com/soxoj/maigret",
+   "website": "https://maigret.readthedocs.io/",
+   "alternative_to": [
+    "Social Links",
+    "Recorded Future"
+   ],
+   "description": "OSINT tool that finds accounts by username across thousands of sites."
+  },
+  {
+   "name": "GrapesJS",
+   "slug": "grapesjs",
+   "category": "Automation",
+   "license": "BSD-3-Clause",
+   "repository": "https://github.com/GrapesJS/grapesjs",
+   "website": "https://grapesjs.com/",
+   "alternative_to": [
+    "Unlayer",
+    "Wix",
+    "Webflow",
+    "Squarespace"
+   ],
+   "description": "Drag-and-drop web page builder framework for embedding in applications."
+  },
+  {
+   "name": "Grav",
+   "slug": "grav",
+   "category": "Automation",
+   "license": "MIT",
+   "repository": "https://github.com/getgrav/grav",
+   "website": "https://getgrav.org/",
+   "alternative_to": [
+    "WordPress.com",
+    "Webflow",
+    "Contentful",
+    "Squarespace"
+   ],
+   "description": "Flat-file CMS with Markdown content, Twig templates and no database."
+  },
+  {
+   "name": "Hysteria",
+   "slug": "hysteria",
+   "category": "Infrastructure & Operations",
+   "license": "MIT",
+   "repository": "https://github.com/HyNetworks/hysteria",
+   "website": "https://v2.hysteria.network/",
+   "alternative_to": [
+    "Astrill VPN",
+    "NordVPN",
+    "Mullvad VPN"
+   ],
+   "description": "Proxy protocol built on QUIC for fast, censorship-resistant connections."
+  },
+  {
+   "name": "Trivy",
+   "slug": "trivy",
+   "category": "Security & Privacy",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/aquasecurity/trivy",
+   "website": "https://trivy.dev/",
+   "alternative_to": [
+    "Aqua Security",
+    "Snyk Container",
+    "Prisma Cloud"
+   ],
+   "description": "Security scanner for containers, filesystems, Git repos and Kubernetes."
+  },
+  {
+   "name": "Meshery",
+   "slug": "meshery",
+   "category": "Infrastructure & Operations",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/meshery/meshery",
+   "website": "https://meshery.io/",
+   "alternative_to": [
+    "Portainer Business"
+   ],
+   "description": "Cloud-native management plane for Kubernetes and service meshes."
+  },
+  {
+   "name": "Transformers",
+   "slug": "transformers",
+   "category": "AI & Machine Learning",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/huggingface/transformers",
+   "website": "https://huggingface.co/transformers",
+   "alternative_to": [
+    "Google Cloud Vertex AI",
+    "Azure Machine Learning",
+    "Amazon SageMaker",
+    "OpenAI API"
+   ],
+   "description": "Hugging Face library for state-of-the-art machine-learning models."
+  },
+  {
+   "name": "Manim",
+   "slug": "manim",
+   "category": "Design & Prototyping",
+   "license": "MIT",
+   "repository": "https://github.com/3b1b/manim",
+   "website": "https://github.com/3b1b/manim",
+   "alternative_to": [
+    "Animo",
+    "Mathify",
+    "Adobe After Effects"
+   ],
+   "description": "Animation engine for explanatory maths videos, created by 3Blue1Brown."
+  },
+  {
+   "name": "RAGFlow",
+   "slug": "ragflow",
+   "category": "AI & Machine Learning",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/infiniflow/ragflow",
+   "website": "https://ragflow.io/",
+   "alternative_to": [
+    "Vectara",
+    "Azure AI Search",
+    "Amazon Bedrock Knowledge Bases"
+   ],
+   "description": "RAG engine for building question-answering over documents with citations."
+  },
+  {
+   "name": "Material UI",
+   "slug": "material-ui",
+   "category": "Developer Tools",
+   "license": "MIT",
+   "repository": "https://github.com/mui/material-ui",
+   "website": "https://mui.com/material-ui/",
+   "alternative_to": [
+    "KendoReact",
+    "Syncfusion Essential JS 2",
+    "DevExtreme"
+   ],
+   "description": "React component library implementing Google Material Design."
+  },
+  {
+   "name": "Anysub",
+   "slug": "anysub",
+   "category": "AI & Machine Learning",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/pluja/anysub",
+   "website": "https://github.com/pluja/anysub",
+   "alternative_to": [
+    "Happy Scribe",
+    "Otter.ai",
+    "Descript",
+    "Rev.com",
+    "Sonix"
+   ],
+   "description": "Self-hosted transcription and subtitle generation using Whisper models."
+  },
+  {
+   "name": "MoneyPrinterTurbo",
+   "slug": "moneyprinterturbo",
+   "category": "AI & Machine Learning",
+   "license": "MIT",
+   "repository": "https://github.com/harry0703/MoneyPrinterTurbo",
+   "website": "https://github.com/harry0703/MoneyPrinterTurbo",
+   "alternative_to": [
+    "InVideo AI",
+    "HeyGen",
+    "Pictory",
+    "Synthesys"
+   ],
+   "description": "AI short-video generator that scripts, voices and edits videos automatically."
+  },
+  {
+   "name": "screenshot-to-code",
+   "slug": "screenshot-to-code",
+   "category": "Developer Tools",
+   "license": "MIT",
+   "repository": "https://github.com/abi/screenshot-to-code",
+   "website": "https://screenshottocode.com/",
+   "alternative_to": [
+    "Google Stitch",
+    "Locofy.ai",
+    "Builder.io",
+    "Banani AI",
+    "Alloy"
+   ],
+   "description": "Turns screenshots and designs into HTML, React or Vue code with AI."
+  },
+  {
+   "name": "InvokeAI",
+   "slug": "invokeai",
+   "category": "Design & Prototyping",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/invoke-ai/InvokeAI",
+   "website": "https://invoke-ai.github.io/InvokeAI/",
+   "alternative_to": [
+    "Midjourney",
+    "Leonardo AI",
+    "DreamStudio"
+   ],
+   "description": "Creative engine for Stable Diffusion image generation with a node-based UI."
+  },
+  {
+   "name": "Vane",
+   "slug": "vane",
+   "category": "AI & Machine Learning",
+   "license": "MIT",
+   "repository": "https://github.com/ItzCrazyKns/Vane",
+   "website": "https://github.com/ItzCrazyKns/Vane",
+   "alternative_to": [
+    "Perplexity AI"
+   ],
+   "description": "AI answer engine with web search and citations, in the style of Perplexity."
+  },
+  {
+   "name": "Stremio Web",
+   "slug": "stremio-web",
+   "category": "Developer Tools",
+   "license": "GPL-2.0",
+   "repository": "https://github.com/Stremio/stremio-web",
+   "website": "https://web.stremio.com/",
+   "alternative_to": [
+    "Plex",
+    "Netflix",
+    "Amazon Prime Video",
+    "Crunchyroll"
+   ],
+   "description": "Web client for the Stremio media centre and streaming add-ons."
+  },
+  {
+   "name": "Escrcpy",
+   "slug": "escrcpy",
+   "category": "Infrastructure & Operations",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/viarotel-org/escrcpy",
+   "website": "https://viarotel.eu.org/",
+   "alternative_to": [
+    "Vysor",
+    "AirDroid Cast",
+    "ApowerMirror"
+   ],
+   "description": "Graphical scrcpy client for mirroring and controlling Android devices."
+  },
+  {
+   "name": "Sonarr",
+   "slug": "sonarr",
+   "category": "Infrastructure & Operations",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/Sonarr/Sonarr",
+   "website": "https://sonarr.tv/",
+   "alternative_to": [],
+   "description": "TV series collection manager that automates downloads and organisation."
+  },
+  {
+   "name": "SmartTube",
+   "slug": "smarttube",
+   "category": "Media & Streaming",
+   "license": "MIT",
+   "repository": "https://github.com/yuliskov/SmartTube",
+   "website": "https://smarttubeapp.github.io/",
+   "alternative_to": [
+    "YouTube Premium"
+   ],
+   "description": "YouTube client for Android TV with ad-blocking and SponsorBlock."
+  },
+  {
+   "name": "uv",
+   "slug": "uv",
+   "category": "Developer Tools",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/astral-sh/uv",
+   "website": "https://docs.astral.sh/uv",
+   "alternative_to": [
+    "Anaconda"
+   ],
+   "description": "Extremely fast Python package and project manager written in Rust."
+  },
+  {
+   "name": "RustFS",
+   "slug": "rustfs",
+   "category": "Infrastructure & Operations",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/rustfs/rustfs",
+   "website": "https://rustfs.com/download/",
+   "alternative_to": [
+    "Amazon S3",
+    "Cloudflare R2"
+   ],
+   "description": "S3-compatible object storage written in Rust for AI and cloud workloads."
+  },
+  {
+   "name": "VvvebJs",
+   "slug": "vvvebjs",
+   "category": "Developer Tools",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/givanz/VvvebJs",
+   "website": "https://www.vvveb.com/vvvebjs/editor.html",
+   "alternative_to": [
+    "Unlayer",
+    "Webflow",
+    "Framer"
+   ],
+   "description": "Drag-and-drop page builder that runs entirely in the browser."
+  },
+  {
+   "name": "jsreport",
+   "slug": "jsreport",
+   "category": "Developer Tools",
+   "license": "LGPL-3.0",
+   "repository": "https://github.com/jsreport/jsreport",
+   "website": "https://jsreport.net/",
+   "alternative_to": [
+    "Stimulsoft Reports.JS"
+   ],
+   "description": "Reporting server that generates PDF, Excel and HTML reports from templates."
+  },
+  {
+   "name": "Presenton",
+   "slug": "presenton",
+   "category": "AI & Machine Learning",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/presenton/presenton",
+   "website": "https://presenton.ai/",
+   "alternative_to": [
+    "Gamma",
+    "Beautiful.ai",
+    "Presentations.ai",
+    "Plus AI"
+   ],
+   "description": "AI presentation generator that creates slides you fully own."
+  },
+  {
+   "name": "VS Code",
+   "slug": "vs-code",
+   "category": "Developer Tools",
+   "license": "MIT",
+   "repository": "https://github.com/microsoft/vscode",
+   "website": "https://code.visualstudio.com/",
+   "alternative_to": [
+    "Cursor",
+    "Windsurf"
+   ],
+   "description": "Microsoft code editor with extensions, debugging and Git built in."
+  },
+  {
+   "name": "OpenBao",
+   "slug": "openbao",
+   "category": "Security & Privacy",
+   "license": "MPL-2.0",
+   "repository": "https://github.com/openbao/openbao",
+   "website": "https://openbao.org/",
+   "alternative_to": [
+    "HashiCorp Vault",
+    "CyberArk",
+    "Akeyless",
+    "Doppler",
+    "AWS Secrets Manager",
+    "Azure Key Vault"
+   ],
+   "description": "Secrets-management platform forked from HashiCorp Vault."
+  },
+  {
+   "name": "Obtainium",
+   "slug": "obtainium",
+   "category": "Infrastructure & Operations",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/ImranR98/Obtainium",
+   "website": "https://obtainium.imranr.dev/",
+   "alternative_to": [],
+   "description": "Android app that installs and updates apps directly from their release sources."
+  },
+  {
+   "name": "Flutter",
+   "slug": "flutter",
+   "category": "Developer Tools",
+   "license": "BSD-3-Clause",
+   "repository": "https://github.com/flutter/flutter",
+   "website": "https://flutter.dev/",
+   "alternative_to": [],
+   "description": "Google UI toolkit for building apps for mobile, web and desktop from one codebase."
+  },
+  {
+   "name": "OrcaSlicer",
+   "slug": "orcaslicer",
+   "category": "Design & Prototyping",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/OrcaSlicer/OrcaSlicer",
+   "website": "https://www.orcaslicer.com/",
+   "alternative_to": [
+    "Simplify3D"
+   ],
+   "description": "3D-printer slicer with calibration tools, forked from Bambu Studio and PrusaSlicer."
+  },
+  {
+   "name": "Docker Mailserver",
+   "slug": "docker-mailserver",
+   "category": "Collaboration & Communication",
+   "license": "MIT",
+   "repository": "https://github.com/docker-mailserver/docker-mailserver",
+   "website": "https://docker-mailserver.github.io/docker-mailserver/latest/",
+   "alternative_to": [
+    "Google Workspace",
+    "Microsoft 365",
+    "Fastmail",
+    "Proton Mail Business",
+    "Zoho Mail"
+   ],
+   "description": "Full mail server in a Docker container: SMTP, IMAP, antispam and DKIM."
+  },
+  {
+   "name": "Koel",
+   "slug": "koel",
+   "category": "Project & Work Management",
+   "license": "MIT",
+   "repository": "https://github.com/koel/koel",
+   "website": "https://koel.dev/",
+   "alternative_to": [
+    "Spotify",
+    "Apple Music",
+    "YouTube Music"
+   ],
+   "description": "Personal music streaming server with a polished web player."
+  },
+  {
+   "name": "F5-TTS",
+   "slug": "f5-tts",
+   "category": "AI & Machine Learning",
+   "license": "MIT",
+   "repository": "https://github.com/SWivid/F5-TTS",
+   "website": "https://arxiv.org/abs/2410.06885",
+   "alternative_to": [
+    "ElevenLabs",
+    "PlayHT",
+    "Resemble AI",
+    "Cartesia"
+   ],
+   "description": "Text-to-speech model with voice cloning from a short reference clip."
+  },
+  {
+   "name": "Snipe-IT",
+   "slug": "snipe-it",
+   "category": "Infrastructure & Operations",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/grokability/snipe-it",
+   "website": "https://snipeitapp.com/",
+   "alternative_to": [
+    "Asset Panda",
+    "ManageEngine AssetExplorer",
+    "Lansweeper",
+    "InvGate Asset Management",
+    "EZOfficeInventory"
+   ],
+   "description": "IT asset-management system for hardware, licences and accessories."
+  },
+  {
+   "name": "KOReader",
+   "slug": "koreader",
+   "category": "Project & Work Management",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/koreader/koreader",
+   "website": "https://github.com/koreader/koreader",
+   "alternative_to": [
+    "Kindle",
+    "Kobo"
+   ],
+   "description": "E-book reader for Kindle, Kobo, Android and Linux with rich typography."
+  },
+  {
+   "name": "SafeLine",
+   "slug": "safeline",
+   "category": "Security & Privacy",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/chaitin/SafeLine",
+   "website": "https://ly.cyberserval.tech/d4HFBvC",
+   "alternative_to": [
+    "Cloudflare WAF",
+    "Imperva Cloud WAF",
+    "AWS WAF",
+    "F5 BIG-IP Advanced WAF",
+    "Akamai App and API Protector"
+   ],
+   "description": "Web application firewall with semantic detection of attacks."
+  },
+  {
+   "name": "BTCPay Server",
+   "slug": "btcpay-server",
+   "category": "Finance & Accounting",
+   "license": "MIT",
+   "repository": "https://github.com/btcpayserver/btcpayserver",
+   "website": "https://btcpayserver.org/",
+   "alternative_to": [
+    "BitPay",
+    "NOWPayments",
+    "CoinGate",
+    "OpenNode",
+    "Coinbase Commerce"
+   ],
+   "description": "Self-hosted Bitcoin payment processor with no fees or middlemen."
+  },
+  {
+   "name": "GLPI",
+   "slug": "glpi",
+   "category": "Infrastructure & Operations",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/glpi-project/glpi",
+   "website": "https://glpi-project.org/",
+   "alternative_to": [
+    "Jira Service Management",
+    "Freshservice",
+    "ManageEngine ServiceDesk Plus"
+   ],
+   "description": "IT service and asset management: helpdesk, inventory and contracts."
+  },
+  {
+   "name": "Kopia",
+   "slug": "kopia",
+   "category": "Databases",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/kopia/kopia",
+   "website": "https://kopia.io/",
+   "alternative_to": [
+    "Veeam Data Platform"
+   ],
+   "description": "Fast, encrypted backup tool with deduplication and cloud storage support."
+  },
+  {
+   "name": "ntopng",
+   "slug": "ntopng",
+   "category": "Security & Privacy",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/ntop/ntopng",
+   "website": "https://github.com/ntop/ntopng",
+   "alternative_to": [
+    "PRTG Network Monitor",
+    "SolarWinds Network Traffic Analyzer",
+    "Kentik",
+    "ManageEngine NetFlow Analyzer",
+    "Plixer Scrutinizer"
+   ],
+   "description": "Network traffic monitoring with flow analysis and a web dashboard."
+  },
+  {
+   "name": "FrankenPHP",
+   "slug": "frankenphp",
+   "category": "Developer Tools",
+   "license": "MIT",
+   "repository": "https://github.com/php/frankenphp",
+   "website": "https://frankenphp.dev/",
+   "alternative_to": [
+    "LiteSpeed Web Server"
+   ],
+   "description": "Modern PHP application server built on Caddy with worker mode."
+  },
+  {
+   "name": "Wallos",
+   "slug": "wallos",
+   "category": "Finance & Accounting",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/ellite/Wallos",
+   "website": "https://wallosapp.com/",
+   "alternative_to": [
+    "Bobby",
+    "TrackMySubs",
+    "Subtrack"
+   ],
+   "description": "Subscription tracker that shows recurring costs and renewal dates."
+  },
+  {
+   "name": "FluffyChat",
+   "slug": "fluffychat",
+   "category": "Collaboration & Communication",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/krille-chan/fluffychat",
+   "website": "https://fluffychat.im/",
+   "alternative_to": [
+    "Threema",
+    "Wire",
+    "Element",
+    "Telegram"
+   ],
+   "description": "Cute Matrix client for messaging across all platforms."
+  },
+  {
+   "name": "WGDashboard",
+   "slug": "wgdashboard",
+   "category": "Security & Privacy",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/WGDashboard/WGDashboard",
+   "website": "https://wgdashboard.dev/",
+   "alternative_to": [
+    "Tailscale",
+    "Pritunl"
+   ],
+   "description": "Web dashboard for managing WireGuard VPN peers and configs."
+  },
+  {
+   "name": "Alexandrie",
+   "slug": "alexandrie",
+   "category": "Project & Work Management",
+   "license": "MIT",
+   "repository": "https://github.com/Smaug6739/Alexandrie",
+   "website": "https://github.com/smaug6739/alexandrie",
+   "alternative_to": [
+    "Notion",
+    "Confluence",
+    "Obsidian"
+   ],
+   "description": "Self-hosted note-taking and knowledge app with Markdown and workspaces."
+  },
+  {
+   "name": "ScreenToGif",
+   "slug": "screentogif",
+   "category": "Design & Prototyping",
+   "license": "MS-PL",
+   "repository": "https://github.com/NickeManarin/ScreenToGif",
+   "website": "https://github.com/nickemanarin/screentogif",
+   "alternative_to": [
+    "Snagit",
+    "Zight",
+    "Honeycam"
+   ],
+   "description": "Screen recorder that captures, edits and exports GIFs and videos."
+  },
+  {
+   "name": "DevToys",
+   "slug": "devtoys",
+   "category": "Developer Tools",
+   "license": "MIT",
+   "repository": "https://github.com/DevToys-app/DevToys",
+   "website": "https://devtoys.app/",
+   "alternative_to": [
+    "DevUtils",
+    "Exabox",
+    "Developer Tools Pro"
+   ],
+   "description": "Swiss-army app of developer utilities: converters, encoders, formatters."
+  },
+  {
+   "name": "Traccar",
+   "slug": "traccar",
+   "category": "Infrastructure & Operations",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/traccar/traccar",
+   "website": "https://www.traccar.org/",
+   "alternative_to": [
+    "Geotab",
+    "Wialon"
+   ],
+   "description": "GPS tracking server supporting hundreds of device protocols."
+  },
+  {
+   "name": "Beszel",
+   "slug": "beszel",
+   "category": "Security & Privacy",
+   "license": "MIT",
+   "repository": "https://github.com/henrygd/beszel",
+   "website": "https://beszel.dev/",
+   "alternative_to": [
+    "Datadog",
+    "New Relic",
+    "Better Stack",
+    "Site24x7"
+   ],
+   "description": "Lightweight server monitoring with Docker stats and alerts."
+  },
+  {
+   "name": "Gotify",
+   "slug": "gotify",
+   "category": "Collaboration & Communication",
+   "license": "MIT",
+   "repository": "https://github.com/gotify/server",
+   "website": "https://gotify.net/",
+   "alternative_to": [
+    "Pushover",
+    "Pushsafer"
+   ],
+   "description": "Simple push-notification server for sending messages to your devices."
+  },
+  {
+   "name": "BentoPDF",
+   "slug": "bentopdf",
+   "category": "Project & Work Management",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/alam00000/bentopdf",
+   "website": "https://bentopdf.com/",
+   "alternative_to": [
+    "Smallpdf",
+    "iLovePDF",
+    "Adobe Acrobat",
+    "Sejda PDF"
+   ],
+   "description": "Browser-based PDF toolkit: merge, split, compress and convert locally."
+  },
+  {
+   "name": "changedetection.io",
+   "slug": "changedetection-io",
+   "category": "Security & Privacy",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/dgtlmoon/changedetection.io",
+   "website": "https://changedetection.io/",
+   "alternative_to": [
+    "Visualping",
+    "Distill.io",
+    "Wachete",
+    "Hexowatch",
+    "ChangeTower"
+   ],
+   "description": "Website change monitor with notifications for price and content updates."
+  },
+  {
+   "name": "Mealie",
+   "slug": "mealie",
+   "category": "Project & Work Management",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/mealie-recipes/mealie",
+   "website": "https://docs.mealie.io/",
+   "alternative_to": [
+    "Paprika Recipe Manager",
+    "Plan to Eat",
+    "Samsung Food",
+    "AnyList",
+    "Mela",
+    "BigOven"
+   ],
+   "description": "Recipe manager and meal planner with shopping lists and imports."
+  },
+  {
+   "name": "Cloudreve",
+   "slug": "cloudreve",
+   "category": "Infrastructure & Operations",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/cloudreve/cloudreve",
+   "website": "https://cloudreve.org/",
+   "alternative_to": [
+    "Google Drive",
+    "Dropbox",
+    "Microsoft OneDrive",
+    "Box",
+    "Google One"
+   ],
+   "description": "Self-hosted cloud drive with sharing, previews and storage backends."
+  },
+  {
+   "name": "Spug",
+   "slug": "spug",
+   "category": "Infrastructure & Operations",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/openspug/spug",
+   "website": "https://ops.spug.cc/",
+   "alternative_to": [
+    "Red Hat Ansible Automation Platform",
+    "PagerDuty Runbook Automation",
+    "Teleport"
+   ],
+   "description": "Operations platform for batch commands, deployments and monitoring."
+  },
+  {
+   "name": "Miniflux",
+   "slug": "miniflux",
+   "category": "Project & Work Management",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/miniflux/v2",
+   "website": "https://miniflux.app/",
+   "alternative_to": [
+    "Feedly",
+    "Inoreader",
+    "Feedbin",
+    "NewsBlur"
+   ],
+   "description": "Minimalist RSS reader with a clean interface and no tracking."
+  },
+  {
+   "name": "Gramps Web",
+   "slug": "gramps-web",
+   "category": "Web & Product Analytics",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/gramps-project/gramps-web",
+   "website": "https://www.grampsweb.org/",
+   "alternative_to": [
+    "Ancestry",
+    "MyHeritage",
+    "Family Tree Maker"
+   ],
+   "description": "Web-based genealogy research and family-tree collaboration."
+  },
+  {
+   "name": "Lowcoder",
+   "slug": "lowcoder",
+   "category": "Automation",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/lowcoder-org/lowcoder",
+   "website": "https://www.lowcoder.cloud/",
+   "alternative_to": [
+    "Retool",
+    "UI Bakery",
+    "Jet Admin",
+    "Superblocks",
+    "DronaHQ"
+   ],
+   "description": "Low-code platform for building internal tools and dashboards."
+  },
+  {
+   "name": "Castopod",
+   "slug": "castopod",
+   "category": "Marketing & Customer Engagement",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/ad-aures/castopod",
+   "website": "https://castopod.org/",
+   "alternative_to": [
+    "Buzzsprout",
+    "Transistor",
+    "Captivate",
+    "Podbean",
+    "Castos"
+   ],
+   "description": "Podcast hosting platform with ActivityPub federation and analytics."
+  },
+  {
+   "name": "Libredesk",
+   "slug": "libredesk",
+   "category": "Customer Support & Success",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/abhinavxd/libredesk",
+   "website": "https://libredesk.io/",
+   "alternative_to": [
+    "Intercom",
+    "Zendesk",
+    "Freshdesk",
+    "Crisp"
+   ],
+   "description": "Customer-support helpdesk with shared inbox and live chat."
+  },
+  {
+   "name": "Znuny",
+   "slug": "znuny",
+   "category": "Customer Support & Success",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/znuny/Znuny",
+   "website": "https://github.com/znuny/Znuny",
+   "alternative_to": [
+    "OTRS",
+    "Zendesk",
+    "Jira Service Management",
+    "Freshservice",
+    "SolarWinds Service Desk"
+   ],
+   "description": "Ticket system forked from OTRS for service desks and support teams."
+  },
+  {
+   "name": "OTOBO",
+   "slug": "otobo",
+   "category": "Customer Support & Success",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/RotherOSS/otobo",
+   "website": "https://github.com/RotherOSS/otobo",
+   "alternative_to": [
+    "OTRS",
+    "Jira Service Management",
+    "Freshservice",
+    "ServiceNow IT Service Management"
+   ],
+   "description": "Service-management suite forked from OTRS with a modern interface."
+  },
+  {
+   "name": "iTop",
+   "slug": "itop",
+   "category": "Infrastructure & Operations",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/Combodo/iTop",
+   "website": "https://combodo.com/features/",
+   "alternative_to": [
+    "ServiceNow IT Service Management",
+    "Jira Service Management",
+    "Freshservice",
+    "SysAid",
+    "BMC Helix ITSM"
+   ],
+   "description": "IT service management with CMDB, incident and change processes."
+  },
+  {
+   "name": "Frigate",
+   "slug": "frigate",
+   "category": "Security & Privacy",
+   "license": "MIT",
+   "repository": "https://github.com/blakeblackshear/frigate",
+   "website": "https://frigate.video/",
+   "alternative_to": [
+    "Blue Iris",
+    "Synology Surveillance Station"
+   ],
+   "description": "Network video recorder with realtime AI object detection for cameras."
+  },
+  {
+   "name": "Frappe HR",
+   "slug": "frappe-hr",
+   "category": "Project & Work Management",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/frappe/hrms",
+   "website": "https://frappe.io/hr",
+   "alternative_to": [
+    "Gusto",
+    "Rippling",
+    "Paycor",
+    "Darwinbox"
+   ],
+   "description": "Frappe HR suite: payroll, attendance, leave and recruitment."
+  },
+  {
+   "name": "InvenTree",
+   "slug": "inventree",
+   "category": "Project & Work Management",
+   "license": "MIT",
+   "repository": "https://github.com/inventree/InvenTree",
+   "website": "https://docs.inventree.org/",
+   "alternative_to": [
+    "Fishbowl",
+    "Katana MRP"
+   ],
+   "description": "Inventory management for parts, stock, suppliers and orders."
+  },
+  {
+   "name": "Agora",
+   "slug": "agora",
+   "category": "AI & Machine Learning",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/newo-ether/Agora",
+   "website": "https://agora.newoether.com/",
+   "alternative_to": [
+    "TypingMind"
+   ],
+   "description": "Self-hosted AI chat interface with multiple model providers."
+  },
+  {
+   "name": "Flow.Launcher",
+   "slug": "flow-launcher",
+   "category": "Project & Work Management",
+   "license": "MIT",
+   "repository": "https://github.com/Flow-Launcher/Flow.Launcher",
+   "website": "https://flowlauncher.com/",
+   "alternative_to": [
+    "Raycast AI",
+    "Listary"
+   ],
+   "description": "Quick launcher for Windows with plugins, search and commands."
+  },
+  {
+   "name": "JabRef",
+   "slug": "jabref",
+   "category": "Project & Work Management",
+   "license": "MIT",
+   "repository": "https://github.com/JabRef/jabref",
+   "website": "https://www.jabref.org/",
+   "alternative_to": [
+    "Paperpile",
+    "EndNote",
+    "Mendeley",
+    "Citavi",
+    "RefWorks"
+   ],
+   "description": "Reference manager for BibTeX libraries and academic citations."
+  },
+  {
+   "name": "Chamilo LMS",
+   "slug": "chamilo-lms",
+   "category": "Project & Work Management",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/chamilo/chamilo-lms",
+   "website": "https://chamilo.org/",
+   "alternative_to": [
+    "TalentLMS",
+    "Canvas LMS",
+    "Docebo",
+    "D2L Brightspace",
+    "Absorb LMS"
+   ],
+   "description": "Learning management system for courses, tests and virtual classrooms."
+  },
+  {
+   "name": "Rancher",
+   "slug": "rancher",
+   "category": "Infrastructure & Operations",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/rancher/rancher",
+   "website": "https://github.com/rancher/rancher",
+   "alternative_to": [
+    "Red Hat OpenShift",
+    "Mirantis Kubernetes Engine",
+    "Platform9 Managed Kubernetes",
+    "Rafay",
+    "Spectro Cloud",
+    "VMware Tanzu"
+   ],
+   "description": "Kubernetes management platform for clusters across any infrastructure."
+  },
+  {
+   "name": "Wox",
+   "slug": "wox",
+   "category": "Project & Work Management",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/Wox-launcher/Wox",
+   "website": "https://woxlauncher.com/",
+   "alternative_to": [
+    "Raycast AI",
+    "Alfred",
+    "LaunchBar"
+   ],
+   "description": "Launcher for Windows with instant search and plugin ecosystem."
+  },
+  {
+   "name": "2FAuth",
+   "slug": "2fauth",
+   "category": "Security & Privacy",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/Bubka/2FAuth",
+   "website": "https://docs.2fauth.app/",
+   "alternative_to": [
+    "1Password",
+    "Authy",
+    "Daito"
+   ],
+   "description": "Self-hosted two-factor authentication manager for TOTP accounts."
+  },
+  {
+   "name": "OpenSpout",
+   "slug": "openspout",
+   "category": "Developer Tools",
+   "license": "MIT",
+   "repository": "https://github.com/openspout/openspout",
+   "website": "https://github.com/openspout/openspout",
+   "alternative_to": [
+    "Aspose.Cells"
+   ],
+   "description": "PHP library for reading and writing spreadsheets with low memory use."
+  },
+  {
+   "name": "Matter.js",
+   "slug": "matter-js",
+   "category": "Developer Tools",
+   "license": "MIT",
+   "repository": "https://github.com/liabru/matter-js",
+   "website": "https://github.com/liabru/matter-js",
+   "alternative_to": [],
+   "description": "2D physics engine for the web with rigid bodies and collisions."
+  },
+  {
+   "name": "Reticulum",
+   "slug": "reticulum",
+   "category": "Infrastructure & Operations",
+   "license": "Custom (Reticulum License)",
+   "repository": "https://github.com/markqvist/Reticulum",
+   "website": "https://reticulum.network/",
+   "alternative_to": [],
+   "description": "Cryptography-based networking stack for resilient, off-grid communication."
+  },
+  {
+   "name": "HRConvert2",
+   "slug": "hrconvert2",
+   "category": "Project & Work Management",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/zelon88/HRConvert2",
+   "website": "https://github.com/zelon88/hrconvert2",
+   "alternative_to": [
+    "CloudConvert",
+    "Zamzar",
+    "Convertio"
+   ],
+   "description": "Self-hosted file converter supporting hundreds of formats."
+  },
+  {
+   "name": "Gopass",
+   "slug": "gopass",
+   "category": "Security & Privacy",
+   "license": "MIT",
+   "repository": "https://github.com/gopasspw/gopass",
+   "website": "https://www.gopass.pw/",
+   "alternative_to": [
+    "1Password",
+    "Bitwarden",
+    "Keeper",
+    "HashiCorp Vault"
+   ],
+   "description": "Team password manager for the terminal, built on GPG and Git."
+  },
+  {
+   "name": "Otpauth",
+   "slug": "otpauth",
+   "category": "Security & Privacy",
+   "license": "ISC",
+   "repository": "https://github.com/dim13/otpauth",
+   "website": "https://github.com/dim13/otpauth",
+   "alternative_to": [],
+   "description": "Command-line tool for generating one-time passwords."
+  },
+  {
+   "name": "Serena",
+   "slug": "serena",
+   "category": "Developer Tools",
+   "license": "MIT / GPL-3.0",
+   "repository": "https://github.com/oraios/serena",
+   "website": "https://oraios.github.io/serena",
+   "alternative_to": [
+    "Cursor",
+    "JetBrains AI Assistant",
+    "GitHub Copilot"
+   ],
+   "description": "MCP server giving coding agents semantic code navigation and editing."
+  },
+  {
+   "name": "Labelme",
+   "slug": "labelme",
+   "category": "AI & Machine Learning",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/wkentaro/labelme",
+   "website": "https://github.com/wkentaro/labelme",
+   "alternative_to": [
+    "Roboflow Annotate",
+    "Labelbox",
+    "V7 Labs",
+    "Encord"
+   ],
+   "description": "Image annotation tool for polygons, boxes and segmentation masks."
+  },
+  {
+   "name": "Gopeed",
+   "slug": "gopeed",
+   "category": "Project & Work Management",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/GopeedLab/gopeed",
+   "website": "https://gopeed.com/",
+   "alternative_to": [
+    "Internet Download Manager",
+    "Folx Pro"
+   ],
+   "description": "Download manager supporting HTTP, BitTorrent and magnet links."
+  },
+  {
+   "name": "Excelize",
+   "slug": "excelize",
+   "category": "Developer Tools",
+   "license": "BSD-3-Clause",
+   "repository": "https://github.com/qax-os/excelize",
+   "website": "https://xuri.me/excelize",
+   "alternative_to": [],
+   "description": "Go library for reading and writing Excel spreadsheets."
+  },
+  {
+   "name": "Sniffnet",
+   "slug": "sniffnet",
+   "category": "Security & Privacy",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/GyulyVGC/sniffnet",
+   "website": "https://sniffnet.app/",
+   "alternative_to": [
+    "GlassWire",
+    "CommView",
+    "Colasoft Capsa"
+   ],
+   "description": "Network traffic monitor with a friendly GUI and per-host statistics."
+  },
+  {
+   "name": "mailcow",
+   "slug": "mailcow",
+   "category": "Collaboration & Communication",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/mailcow/mailcow-dockerized",
+   "website": "https://mailcow.email/",
+   "alternative_to": [
+    "Google Workspace",
+    "Microsoft 365"
+   ],
+   "description": "Complete mail server suite in Docker: mail, calendar, contacts, antispam."
+  },
+  {
+   "name": "Luanti",
+   "slug": "luanti",
+   "category": "Media & Streaming",
+   "license": "LGPL-2.1",
+   "repository": "https://github.com/luanti-org/luanti",
+   "website": "https://www.luanti.org/",
+   "alternative_to": [
+    "Minecraft"
+   ],
+   "description": "Voxel game engine and sandbox game, formerly Minetest."
+  },
+  {
+   "name": "Slint",
+   "slug": "slint",
+   "category": "Developer Tools",
+   "license": "GPL-3.0 / Royalty-Free / Commercial",
+   "repository": "https://github.com/slint-ui/slint",
+   "website": "https://slint.dev/",
+   "alternative_to": [
+    "Qt"
+   ],
+   "description": "Declarative UI toolkit for native apps in Rust, C++ and JavaScript."
+  },
+  {
+   "name": "RenderDoc",
+   "slug": "renderdoc",
+   "category": "Developer Tools",
+   "license": "MIT",
+   "repository": "https://github.com/baldurk/renderdoc",
+   "website": "https://renderdoc.org/",
+   "alternative_to": [
+    "NVIDIA Nsight Graphics"
+   ],
+   "description": "Graphics debugger for capturing and inspecting frames."
+  },
+  {
+   "name": "SeleniumBase",
+   "slug": "seleniumbase",
+   "category": "Developer Tools",
+   "license": "MIT",
+   "repository": "https://github.com/seleniumbase/SeleniumBase",
+   "website": "https://seleniumbase.io/",
+   "alternative_to": [
+    "BrowserStack",
+    "LambdaTest",
+    "Sauce Labs",
+    "Cypress"
+   ],
+   "description": "Python test-automation framework with browser control and reporting."
+  },
+  {
+   "name": "JuiceFS",
+   "slug": "juicefs",
+   "category": "Databases",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/juicedata/juicefs",
+   "website": "https://juicefs.com/",
+   "alternative_to": [
+    "VAST Data",
+    "WEKA",
+    "Amazon FSx for Lustre"
+   ],
+   "description": "POSIX filesystem on object storage with strong consistency."
+  },
+  {
+   "name": "Bazzite",
+   "slug": "bazzite",
+   "category": "Developer Tools",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/ublue-os/bazzite",
+   "website": "https://bazzite.gg/",
+   "alternative_to": [
+    "Windows 11"
+   ],
+   "description": "Gaming-focused Linux image with Steam and controller support built in."
+  },
+  {
+   "name": "Talos",
+   "slug": "talos",
+   "category": "Infrastructure & Operations",
+   "license": "MPL-2.0",
+   "repository": "https://github.com/siderolabs/talos",
+   "website": "https://siderolabs.com/talos-linux",
+   "alternative_to": [
+    "Red Hat OpenShift"
+   ],
+   "description": "Immutable Linux distribution purpose-built for Kubernetes."
+  },
+  {
+   "name": "Rerun",
+   "slug": "rerun",
+   "category": "AI & Machine Learning",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/rerun-io/rerun",
+   "website": "https://rerun.io/",
+   "alternative_to": [
+    "Foxglove"
+   ],
+   "description": "Visualisation toolkit for multimodal data in robotics and AI."
+  },
+  {
+   "name": "OSV-Scanner",
+   "slug": "osv-scanner",
+   "category": "Security & Privacy",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/google/osv-scanner",
+   "website": "https://google.github.io/osv-scanner/",
+   "alternative_to": [
+    "Snyk",
+    "Mend.io",
+    "Socket",
+    "Sonatype Lifecycle",
+    "Endor Labs"
+   ],
+   "description": "Google vulnerability scanner for project dependencies."
+  },
+  {
+   "name": "git-cliff",
+   "slug": "git-cliff",
+   "category": "Developer Tools",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/orhun/git-cliff",
+   "website": "https://git-cliff.org/",
+   "alternative_to": [],
+   "description": "Changelog generator from Git history using conventional commits."
+  },
+  {
+   "name": "Unigram",
+   "slug": "unigram",
+   "category": "Collaboration & Communication",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/TelegramMessenger/Unigram",
+   "website": "https://www.microsoft.com/store/apps/9n97zckpd60q",
+   "alternative_to": [],
+   "description": "Telegram client for Windows with a native interface."
+  },
+  {
+   "name": "InvoiceShelf",
+   "slug": "invoiceshelf",
+   "category": "Finance & Accounting",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/InvoiceShelf/InvoiceShelf",
+   "website": "https://invoiceshelf.com/",
+   "alternative_to": [
+    "FreshBooks",
+    "Wave",
+    "Invoice Simple",
+    "Bonsai"
+   ],
+   "description": "Invoicing app for freelancers and small businesses."
+  },
+  {
+   "name": "Frequi",
+   "slug": "frequi",
+   "category": "Finance & Accounting",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/freqtrade/frequi",
+   "website": "https://github.com/freqtrade/frequi",
+   "alternative_to": [
+    "Gainium"
+   ],
+   "description": "Web interface for the Freqtrade crypto trading bot."
+  },
+  {
+   "name": "Pug",
+   "slug": "pug",
+   "category": "Web & Product Analytics",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/pug-sh/pug",
+   "website": "https://pug.sh/",
+   "alternative_to": [
+    "PostHog",
+    "Mixpanel",
+    "Google Analytics",
+    "Amplitude",
+    "Heap"
+   ],
+   "description": "Product analytics platform with funnels, retention and session data."
+  },
+  {
+   "name": "Svelte",
+   "slug": "svelte",
+   "category": "Developer Tools",
+   "license": "MIT",
+   "repository": "https://github.com/sveltejs/svelte",
+   "website": "https://svelte.dev/",
+   "alternative_to": [],
+   "description": "Compiler-based web framework that ships minimal JavaScript."
+  },
+  {
+   "name": "Spacebin",
+   "slug": "spacebin",
+   "category": "Developer Tools",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/lukewhrit/spacebin",
+   "website": "https://spaceb.in/",
+   "alternative_to": [
+    "Pastebin.com"
+   ],
+   "description": "Pastebin service with syntax highlighting and sharing."
+  },
+  {
+   "name": "Arcane",
+   "slug": "arcane",
+   "category": "Infrastructure & Operations",
+   "license": "BSD-3-Clause",
+   "repository": "https://github.com/getarcaneapp/arcane",
+   "website": "https://getarcane.app/",
+   "alternative_to": [
+    "Portainer Business"
+   ],
+   "description": "Docker management UI for containers, images and Compose stacks."
+  },
+  {
+   "name": "K9s",
+   "slug": "k9s",
+   "category": "Infrastructure & Operations",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/derailed/k9s",
+   "website": "https://k9scli.io/",
+   "alternative_to": [
+    "Lens",
+    "K8Studio"
+   ],
+   "description": "Terminal UI for managing Kubernetes clusters in real time."
+  },
+  {
+   "name": "Iceberg",
+   "slug": "iceberg",
+   "category": "Web & Product Analytics",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/apache/iceberg",
+   "website": "https://iceberg.apache.org/",
+   "alternative_to": [
+    "Databricks",
+    "Dremio"
+   ],
+   "description": "Apache table format for large analytical datasets on data lakes."
+  },
+  {
+   "name": "Planify",
+   "slug": "planify",
+   "category": "Project & Work Management",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/alainm23/planify",
+   "website": "https://useplanify.com/",
+   "alternative_to": [
+    "Microsoft To Do",
+    "Todoist",
+    "TickTick"
+   ],
+   "description": "Task manager for Linux with projects, labels and reminders."
+  },
+  {
+   "name": "Tududi",
+   "slug": "tududi",
+   "category": "Project & Work Management",
+   "license": "MIT",
+   "repository": "https://github.com/chrisvel/tududi",
+   "website": "https://tududi.com/",
+   "alternative_to": [
+    "Microsoft To Do",
+    "TickTick"
+   ],
+   "description": "Self-hosted task manager with projects, areas and habits."
+  },
+  {
+   "name": "Taskwarrior",
+   "slug": "taskwarrior",
+   "category": "Project & Work Management",
+   "license": "MIT",
+   "repository": "https://github.com/GothenburgBitFactory/taskwarrior",
+   "website": "https://taskwarrior.org/",
+   "alternative_to": [
+    "Microsoft To Do"
+   ],
+   "description": "Command-line task manager with filters, reports and sync."
+  },
+  {
+   "name": "Sleek",
+   "slug": "sleek",
+   "category": "Project & Work Management",
+   "license": "MIT",
+   "repository": "https://github.com/ransome1/sleek",
+   "website": "https://github.com/ransome1/sleek",
+   "alternative_to": [
+    "Microsoft To Do",
+    "SwiftoDo"
+   ],
+   "description": "Todo.txt manager with a clean graphical interface."
+  },
+  {
+   "name": "iShortn",
+   "slug": "ishortn",
+   "category": "Marketing & Customer Engagement",
+   "license": "MIT",
+   "repository": "https://github.com/AmoabaKelvin/ishortn.ink",
+   "website": "https://ishortn.ink/",
+   "alternative_to": [
+    "Bitly",
+    "Dub",
+    "Short.io",
+    "Rebrandly",
+    "Cuttly",
+    "LinkTree"
+   ],
+   "description": "Link shortener with analytics, QR codes and custom domains."
+  },
+  {
+   "name": "Camoufox",
+   "slug": "camoufox",
+   "category": "Developer Tools",
+   "license": "MPL-2.0",
+   "repository": "https://github.com/daijro/camoufox",
+   "website": "https://camoufox.com/",
+   "alternative_to": [
+    "Multilogin",
+    "GoLogin",
+    "AdsPower",
+    "Kameleo"
+   ],
+   "description": "Anti-detect Firefox fork for web scraping and automation."
+  },
+  {
+   "name": "PocketPal AI",
+   "slug": "pocketpal-ai",
+   "category": "AI & Machine Learning",
+   "license": "MIT",
+   "repository": "https://github.com/a-ghorbani/pocketpal-ai",
+   "website": "https://github.com/a-ghorbani/pocketpal-ai",
+   "alternative_to": [
+    "Private LLM",
+    "OnDevice LLM",
+    "OfflineLLM"
+   ],
+   "description": "On-device LLM chat app for private, offline AI conversations."
   }
  ]
 }
