@@ -1,9 +1,9 @@
 # OpenAlternative Clone — STATUS
 
-Last updated: 2026-12-12
+Last updated: 2026-12-13
 
-## Current state (2026-12-12)
-- CATALOGUE: **1,063 tools** / 33 categories / **2,231 pages** / 1,129 proprietary products (890 after the R-062 top-up + 173 from the AlternativeTo pilot import R-066, 2026-12-12: top 1,000 open-source listings screened, 164 already carried, 183 selected, 9 duplicates removed at verification, 1 held stale). Verified ticks 1,063/1,063, zero licence-unknown, stats on 1,017/1,063. Next per user decision: keyword research via Semrush/T4Toolz (hold rule applies), then targeted import waves.
+## Current state (2026-12-13)
+- CATALOGUE: **1,221 tools** / 33 categories / **2,473 pages** / 1,213 proprietary products (1,063 after R-066/R-067 + 158 from the opensourcealternative.to screened import R-068, 2026-12-13: 501 screened, 225 already carried, 211 selected, 10 repo duplicates removed, 43 held archived/stale/unverifiable). Verified ticks 1,221/1,221, zero licence-unknown, stats on 1,161/1,221. Next per user sequence: keyword research via Semrush/T4Toolz (hold rule), then targeted import waves (Docker Hub/Harbor, Plaid pending).
 - HOMEPAGE + CARD REDESIGN DONE (R-058): cards now carry project logos, verified ticks (website+repo+licence checked; all 862 tools since the R-060 licence merge), category icons, and Stars / Last commit / License rows from the projects' own repositories (850/862 verified, fetched 2026-12-07); hover reveals the intro; the "Alternative to" chips row is ALWAYS visible on the card (R-059 fix after the user could not see it — it was hover-only), with designed colour monogram tiles per product; homepage sorts by stars by default with a Sort control, plus alternatives/categories highlight sections. Pushed and verified live.
 - IMPORTED LINK FIX DONE (R-056): all 769 imported tools now carry their real project website + repository URLs (extracted from the source pages; utm params stripped; 25 affiliate-redirect cases use the repository URL). Rebuilt, pushed and verified live.
 - FINAL NAME LOCKED: **ByteCommons** — bytecommons.com (locked by user 2026-12-06, R-048; AltSift was reopened and dropped the same day, R-033). Brand kit built and delivered (R-048); homepage design approved (R-050).

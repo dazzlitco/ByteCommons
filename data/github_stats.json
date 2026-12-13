@@ -5110,5 +5110,725 @@
   "stars": 4844,
   "pushed_at": "2026-11-30T07:30:09.000Z",
   "icon_url": "https://github.com/ferdium.png"
+ },
+ "ackee": {
+  "stars": 4738,
+  "pushed_at": "2026-12-02T10:45:55.000Z",
+  "icon_url": "https://github.com/electerious.png"
+ },
+ "ant-media-server": {
+  "stars": 4751,
+  "pushed_at": "2026-12-07T12:30:03.000Z",
+  "icon_url": "https://github.com/ant-media.png"
+ },
+ "apache-guacamole": {
+  "stars": 4078,
+  "pushed_at": "2026-12-10T17:57:50.000Z",
+  "icon_url": "https://github.com/apache.png"
+ },
+ "apache-nifi": {
+  "stars": 6362,
+  "pushed_at": "2026-12-08T08:59:39.000Z",
+  "icon_url": "https://github.com/apache.png"
+ },
+ "apostrophecms-3": {
+  "stars": 4682,
+  "pushed_at": "2026-12-10T20:37:49.000Z",
+  "icon_url": "https://github.com/apostrophecms.png"
+ },
+ "appbase": {
+  "stars": 4922,
+  "pushed_at": "2026-12-01T18:57:33.000Z",
+  "icon_url": "https://github.com/appbaseio.png"
+ },
+ "arangodb": {
+  "stars": 14311,
+  "pushed_at": "2026-12-12T02:03:04.000Z",
+  "icon_url": "https://github.com/arangodb.png"
+ },
+ "armorpaint": {
+  "stars": 5555,
+  "pushed_at": "2026-12-03T15:43:47.000Z",
+  "icon_url": "https://github.com/armory3d.png"
+ },
+ "audiobookshelf": {
+  "stars": 15261,
+  "pushed_at": "2026-12-07T23:09:52.000Z",
+  "icon_url": "https://github.com/advplyr.png"
+ },
+ "authelia": {
+  "stars": 29851,
+  "pushed_at": "2026-12-07T12:05:31.000Z",
+  "icon_url": "https://github.com/authelia.png"
+ },
+ "authpass": {
+  "stars": 2815,
+  "pushed_at": "2026-11-12T15:22:12.000Z",
+  "icon_url": "https://github.com/authpass.png"
+ },
+ "avideo": {
+  "stars": 2115,
+  "pushed_at": "2026-12-06T21:18:28.000Z",
+  "icon_url": "https://github.com/WWBN.png"
+ },
+ "bangle-io": {
+  "stars": 1236,
+  "pushed_at": "2026-11-30T18:49:00.000Z",
+  "icon_url": "https://github.com/bangle-io.png"
+ },
+ "berty": {
+  "stars": 9376,
+  "pushed_at": "2026-12-03T06:01:55.000Z",
+  "icon_url": "https://github.com/berty.png"
+ },
+ "briefing": {
+  "stars": 1639,
+  "pushed_at": "2026-12-09T09:30:53.000Z",
+  "icon_url": "https://github.com/holtwick.png"
+ },
+ "buildbot": {
+  "stars": 5493,
+  "pushed_at": "2026-12-07T22:28:17.000Z",
+  "icon_url": "https://github.com/buildbot.png"
+ },
+ "caprover": {
+  "stars": 15207,
+  "pushed_at": "2026-12-01T06:33:19.000Z",
+  "icon_url": "https://github.com/CapRover.png"
+ },
+ "civicrm": {
+  "stars": 801,
+  "pushed_at": "2026-12-11T14:37:24.000Z",
+  "icon_url": "https://github.com/civicrm.png"
+ },
+ "ckan": {
+  "stars": 5174,
+  "pushed_at": "2026-12-12T21:39:01.000Z",
+  "icon_url": "https://github.com/ckan.png"
+ },
+ "classquiz": {
+  "stars": 745,
+  "pushed_at": "2026-12-06T20:44:00.000Z",
+  "icon_url": "https://github.com/mawoka-myblock.png"
+ },
+ "clipperz": {
+  "stars": 745,
+  "pushed_at": "2025-02-17T08:41:25.000Z",
+  "icon_url": "https://github.com/clipperz.png"
+ },
+ "concrete": {
+  "stars": 855,
+  "pushed_at": "2026-12-07T20:47:48.000Z",
+  "icon_url": "https://github.com/concretecms.png"
+ },
+ "coyim": {
+  "stars": 620,
+  "pushed_at": "2026-07-10T19:26:40.000Z",
+  "icon_url": "https://github.com/coyim.png"
+ },
+ "crowd-dev": {
+  "stars": 3379,
+  "pushed_at": "2026-12-11T15:00:28.000Z",
+  "icon_url": "https://github.com/linuxfoundation.png"
+ },
+ "crowdsec": {
+  "stars": 16040,
+  "pushed_at": "2026-12-10T14:47:24.000Z",
+  "icon_url": "https://github.com/crowdsecurity.png"
+ },
+ "dagster": {
+  "stars": 16528,
+  "pushed_at": "2026-12-09T19:07:22.000Z",
+  "icon_url": "https://github.com/dagster-io.png"
+ },
+ "haystack": {
+  "stars": 27195,
+  "pushed_at": "2026-12-09T17:34:55.000Z",
+  "icon_url": "https://github.com/deepset-ai.png"
+ },
+ "dendron": {
+  "stars": 7470,
+  "pushed_at": "2025-11-13T05:31:19.000Z",
+  "icon_url": "https://github.com/dendronhq.png"
+ },
+ "dgraph": {
+  "stars": 21854,
+  "pushed_at": "2026-12-03T09:44:02.000Z",
+  "icon_url": "https://github.com/dgraph-io.png"
+ },
+ "docusaurus": {
+  "stars": 66870,
+  "pushed_at": "2026-12-04T20:43:45.000Z",
+  "icon_url": "https://github.com/meta.png"
+ },
+ "dolibarr": {
+  "stars": 7935,
+  "pushed_at": "2026-12-07T01:32:09.000Z",
+  "icon_url": "https://github.com/Dolibarr.png"
+ },
+ "dub": {
+  "stars": 25256,
+  "pushed_at": "2026-12-03T20:32:59.000Z",
+  "icon_url": "https://github.com/dubinc.png"
+ },
+ "etherpad": {
+  "stars": 18664,
+  "pushed_at": "2026-12-10T17:28:45.000Z",
+  "icon_url": "https://github.com/ether.png"
+ },
+ "exoframe": {
+  "stars": 1155,
+  "pushed_at": "2026-12-03T11:16:30.000Z",
+  "icon_url": "https://github.com/exoframejs.png"
+ },
+ "fief": {
+  "stars": 716,
+  "pushed_at": "2025-11-24T21:23:12.000Z",
+  "icon_url": "https://github.com/fief-dev.png"
+ },
+ "filegator": {
+  "stars": 3098,
+  "pushed_at": "2026-12-05T08:55:06.000Z",
+  "icon_url": "https://github.com/filegator.png"
+ },
+ "flax-engine": {
+  "stars": 7104,
+  "pushed_at": "2026-11-01T22:30:55.000Z",
+  "icon_url": "https://github.com/FlaxEngine.png"
+ },
+ "flowchart-fun": {
+  "stars": 3410,
+  "pushed_at": "2026-11-22T15:52:38.000Z",
+  "icon_url": "https://github.com/tone-row.png"
+ },
+ "flyimg": {
+  "stars": 1232,
+  "pushed_at": "2026-12-02T10:22:36.000Z",
+  "icon_url": "https://github.com/flyimg.png"
+ },
+ "forem": {
+  "stars": 22843,
+  "pushed_at": "2026-12-10T20:12:33.000Z",
+  "icon_url": "https://github.com/forem.png"
+ },
+ "fritzing": {
+  "stars": 4895,
+  "pushed_at": "2026-08-12T09:15:32.000Z",
+  "icon_url": "https://github.com/fritzing.png"
+ },
+ "ghidra": {
+  "stars": 102839,
+  "pushed_at": "2026-12-11T20:07:01.000Z",
+  "icon_url": "https://github.com/NationalSecurityAgency.png"
+ },
+ "goaccess": {
+  "stars": 21197,
+  "pushed_at": "2026-12-07T17:02:49.000Z",
+  "icon_url": "https://github.com/allinurl.png"
+ },
+ "goatcounter": {
+  "stars": 6243,
+  "pushed_at": "2026-09-27T23:28:58.000Z",
+  "icon_url": "https://github.com/arp242.png"
+ },
+ "netmaker": {
+  "stars": 11894,
+  "pushed_at": "2026-12-07T16:55:57.000Z",
+  "icon_url": "https://github.com/gravitl.png"
+ },
+ "graylog": {
+  "stars": 8189,
+  "pushed_at": "2026-12-01T15:03:02.000Z",
+  "icon_url": "https://github.com/Graylog2.png"
+ },
+ "headscale": {
+  "stars": 46605,
+  "pushed_at": "2026-12-07T06:04:11.000Z",
+  "icon_url": "https://github.com/juanfont.png"
+ },
+ "hedgedoc": {
+  "stars": 7617,
+  "pushed_at": "2026-12-11T20:54:54.000Z",
+  "icon_url": "https://github.com/hedgedoc.png"
+ },
+ "hitobito": {
+  "stars": 485,
+  "pushed_at": "2026-12-03T07:37:18.000Z",
+  "icon_url": "https://github.com/hitobito.png"
+ },
+ "homebridge": {
+  "stars": 25576,
+  "pushed_at": "2026-12-07T07:02:22.000Z",
+  "icon_url": "https://github.com/homebridge.png"
+ },
+ "huginn": {
+  "stars": 50761,
+  "pushed_at": "2026-12-11T17:52:55.000Z",
+  "icon_url": "https://github.com/huginn.png"
+ },
+ "humhub": {
+  "stars": 6796,
+  "pushed_at": "2026-12-08T15:35:02.000Z",
+  "icon_url": "https://github.com/humhub.png"
+ },
+ "illa": {
+  "stars": 12371,
+  "pushed_at": "2026-12-03T02:20:35.000Z",
+  "icon_url": "https://github.com/illacloud.png"
+ },
+ "inlang": {
+  "stars": 2016,
+  "pushed_at": "2026-12-08T22:23:54.000Z",
+  "icon_url": "https://github.com/generaltranslation.png"
+ },
+ "isso": {
+  "stars": 5315,
+  "pushed_at": "2026-11-29T23:20:52.000Z",
+  "icon_url": "https://github.com/isso-comments.png"
+ },
+ "janusgraph": {
+  "stars": 5873,
+  "pushed_at": "2026-10-28T23:51:25.000Z",
+  "icon_url": "https://github.com/JanusGraph.png"
+ },
+ "jenkins": {
+  "stars": 26856,
+  "pushed_at": "2026-12-06T23:16:42.000Z",
+  "icon_url": "https://github.com/jenkinsci.png"
+ },
+ "jina-ai": {
+  "stars": 21848,
+  "pushed_at": "2025-03-24T13:59:54.000Z",
+  "icon_url": "https://github.com/jina-ai.png"
+ },
+ "kalker": {
+  "stars": 1937,
+  "pushed_at": "2026-09-18T20:06:35.000Z",
+  "icon_url": "https://github.com/PaddiM8.png"
+ },
+ "kanboard": {
+  "stars": 9999,
+  "pushed_at": "2026-12-04T18:58:45.000Z",
+  "icon_url": "https://github.com/kanboard.png"
+ },
+ "karate": {
+  "stars": 9027,
+  "pushed_at": "2026-12-08T21:05:22.000Z",
+  "icon_url": "https://github.com/karatelabs.png"
+ },
+ "kitchenowl": {
+  "stars": 3914,
+  "pushed_at": "2026-11-30T00:02:14.000Z",
+  "icon_url": "https://github.com/TomBursch.png"
+ },
+ "kuzzle": {
+  "stars": 1667,
+  "pushed_at": "2026-11-25T15:27:45.000Z",
+  "icon_url": "https://github.com/kuzzleio.png"
+ },
+ "label-studio": {
+  "stars": 28841,
+  "pushed_at": "2026-12-09T06:12:38.000Z",
+  "icon_url": "https://github.com/HumanSignal.png"
+ },
+ "lesspass": {
+  "stars": 6094,
+  "pushed_at": "2026-11-24T21:35:24.000Z",
+  "icon_url": "https://github.com/lesspass.png"
+ },
+ "librepcb": {
+  "stars": 3085,
+  "pushed_at": "2026-12-06T03:17:13.000Z",
+  "icon_url": "https://github.com/LibrePCB.png"
+ },
+ "linkace": {
+  "stars": 3354,
+  "pushed_at": "2026-11-23T01:05:40.000Z",
+  "icon_url": "https://github.com/Kovah.png"
+ },
+ "lobsters": {
+  "stars": 4860,
+  "pushed_at": "2026-11-20T21:50:04.000Z",
+  "icon_url": "https://github.com/lobsters.png"
+ },
+ "lokinet": {
+  "stars": 2121,
+  "pushed_at": "2026-11-25T23:38:02.000Z",
+  "icon_url": "https://github.com/oxen-io.png"
+ },
+ "lowdefy": {
+  "stars": 3025,
+  "pushed_at": "2026-12-09T14:38:06.000Z",
+  "icon_url": "https://github.com/lowdefy.png"
+ },
+ "matano": {
+  "stars": 1708,
+  "pushed_at": "2025-01-08T04:14:13.000Z",
+  "icon_url": "https://github.com/matanolabs.png"
+ },
+ "mdbook": {
+  "stars": 22366,
+  "pushed_at": "2026-12-08T16:27:44.000Z",
+  "icon_url": "https://github.com/rust-lang.png"
+ },
+ "meshcentral": {
+  "stars": 7835,
+  "pushed_at": "2026-12-05T18:56:53.000Z",
+  "icon_url": "https://github.com/Ylianst.png"
+ },
+ "microweber": {
+  "stars": 3441,
+  "pushed_at": "2026-12-02T18:18:07.000Z",
+  "icon_url": "https://github.com/microweber.png"
+ },
+ "milkman": {
+  "stars": 1385,
+  "pushed_at": "2026-10-27T09:03:14.000Z",
+  "icon_url": "https://github.com/warmuuh.png"
+ },
+ "minikube": {
+  "stars": 32302,
+  "pushed_at": "2026-12-10T21:15:24.000Z",
+  "icon_url": "https://github.com/kubernetes.png"
+ },
+ "mirotalk-sfu": {
+  "stars": 3179,
+  "pushed_at": "2026-12-11T06:50:26.000Z",
+  "icon_url": "https://github.com/miroslavpejic85.png"
+ },
+ "mirotalk-p2p": {
+  "stars": 4883,
+  "pushed_at": "2026-12-11T18:27:43.000Z",
+  "icon_url": "https://github.com/miroslavpejic85.png"
+ },
+ "misskey": {
+  "stars": 11423,
+  "pushed_at": "2026-12-07T12:30:42.000Z",
+  "icon_url": "https://github.com/misskey-dev.png"
+ },
+ "radix-ui": {
+  "stars": 19778,
+  "pushed_at": "2026-12-11T22:55:06.000Z",
+  "icon_url": "https://github.com/radix-ui.png"
+ },
+ "moodle": {
+  "stars": 7688,
+  "pushed_at": "2026-12-04T07:30:36.000Z",
+  "icon_url": "https://github.com/moodle.png"
+ },
+ "movim": {
+  "stars": 2083,
+  "pushed_at": "2026-12-10T21:34:02.000Z",
+  "icon_url": "https://github.com/movim.png"
+ },
+ "mpv": {
+  "stars": 38491,
+  "pushed_at": "2026-12-06T17:35:49.000Z",
+  "icon_url": "https://github.com/mpv-player.png"
+ },
+ "mybb": {
+  "stars": 1251,
+  "pushed_at": "2026-12-03T00:45:12.000Z",
+  "icon_url": "https://github.com/mybb.png"
+ },
+ "neo4j": {
+  "stars": 17541,
+  "pushed_at": "2026-11-23T18:10:12.000Z",
+  "icon_url": "https://github.com/neo4j.png"
+ },
+ "netbox": {
+  "stars": 22074,
+  "pushed_at": "2026-12-11T22:23:07.000Z",
+  "icon_url": "https://github.com/netbox-community.png"
+ },
+ "nexrender": {
+  "stars": 1867,
+  "pushed_at": "2026-11-30T20:39:40.000Z",
+  "icon_url": "https://github.com/inlife.png"
+ },
+ "nopcommerce": {
+  "stars": 10191,
+  "pushed_at": "2026-12-09T14:32:13.000Z",
+  "icon_url": "https://github.com/nopSolutions.png"
+ },
+ "offen": {
+  "stars": 984,
+  "pushed_at": "2026-03-04T05:53:41.000Z",
+  "icon_url": "https://github.com/offen.png"
+ },
+ "onedev": {
+  "stars": 15406,
+  "pushed_at": "2026-12-08T15:14:41.000Z",
+  "icon_url": "https://github.com/theonedev.png"
+ },
+ "openam": {
+  "stars": 903,
+  "pushed_at": "2026-12-11T18:32:08.000Z",
+  "icon_url": "https://github.com/OpenIdentityPlatform.png"
+ },
+ "opencart": {
+  "stars": 8247,
+  "pushed_at": "2026-12-01T14:50:12.000Z",
+  "icon_url": "https://github.com/opencart.png"
+ },
+ "openfaas": {
+  "stars": 26276,
+  "pushed_at": "2026-10-23T13:59:20.000Z",
+  "icon_url": "https://github.com/openfaas.png"
+ },
+ "openpilot": {
+  "stars": 64361,
+  "pushed_at": "2026-12-10T00:23:37.000Z",
+  "icon_url": "https://github.com/commaai.png"
+ },
+ "openscad": {
+  "stars": 10881,
+  "pushed_at": "2026-12-12T04:31:58.000Z",
+  "icon_url": "https://github.com/openscad.png"
+ },
+ "orangehrm": {
+  "stars": 1166,
+  "pushed_at": "2026-11-20T18:00:09.000Z",
+  "icon_url": "https://github.com/orangehrm.png"
+ },
+ "pagure": {
+  "stars": 228,
+  "pushed_at": "2026-08-12T07:46:09.000Z",
+  "icon_url": "https://github.com/Pagure.png"
+ },
+ "parse-server": {
+  "stars": 21401,
+  "pushed_at": "2026-12-06T04:22:46.000Z",
+  "icon_url": "https://github.com/parse-community.png"
+ },
+ "pfsense": {
+  "stars": 5809,
+  "pushed_at": "2026-03-31T18:28:13.000Z",
+  "icon_url": "https://github.com/pfsense.png"
+ },
+ "phpbb": {
+  "stars": 2115,
+  "pushed_at": "2026-12-06T16:40:03.000Z",
+  "icon_url": "https://github.com/phpbb.png"
+ },
+ "pimcore": {
+  "stars": 3896,
+  "pushed_at": "2026-12-09T14:56:08.000Z",
+  "icon_url": "https://github.com/pimcore.png"
+ },
+ "pipedream": {
+  "stars": 11814,
+  "pushed_at": "2026-12-11T22:55:44.000Z",
+  "icon_url": "https://github.com/PipedreamHQ.png"
+ },
+ "pirsch": {
+  "stars": 1033,
+  "pushed_at": "2026-11-06T15:59:02.000Z",
+  "icon_url": "https://github.com/pirsch-analytics.png"
+ },
+ "portmaster": {
+  "stars": 14261,
+  "pushed_at": "2026-11-30T08:37:25.000Z",
+  "icon_url": "https://github.com/safing.png"
+ },
+ "prestashop": {
+  "stars": 9273,
+  "pushed_at": "2026-12-05T15:56:28.000Z",
+  "icon_url": "https://github.com/prestashop.png"
+ },
+ "qgis": {
+  "stars": 14980,
+  "pushed_at": "2026-12-10T21:12:56.000Z",
+  "icon_url": "https://github.com/qgis.png"
+ },
+ "qovery": {
+  "stars": 2483,
+  "pushed_at": "2026-10-28T09:51:38.000Z",
+  "icon_url": "https://github.com/Qovery.png"
+ },
+ "reaction-commerce": {
+  "stars": 12393,
+  "pushed_at": "2026-03-01T22:35:00.000Z",
+  "icon_url": "https://github.com/reactioncommerce.png"
+ },
+ "remark42": {
+  "stars": 5659,
+  "pushed_at": "2026-12-06T20:48:57.000Z",
+  "icon_url": "https://github.com/umputun.png"
+ },
+ "responsively": {
+  "stars": 25621,
+  "pushed_at": "2026-12-07T04:44:36.000Z",
+  "icon_url": "https://github.com/responsively-org.png"
+ },
+ "rebelfork": {
+  "stars": 1059,
+  "pushed_at": "2026-11-29T07:40:28.000Z",
+  "icon_url": "https://github.com/rbfx.png"
+ },
+ "rrweb": {
+  "stars": 20545,
+  "pushed_at": "2026-12-10T16:10:29.000Z",
+  "icon_url": "https://github.com/rrweb-io.png"
+ },
+ "rudderstack": {
+  "stars": 4521,
+  "pushed_at": "2026-12-09T15:13:37.000Z",
+  "icon_url": "https://github.com/rudderlabs.png"
+ },
+ "samba": {
+  "stars": 1161,
+  "pushed_at": "2026-12-06T11:03:32.000Z",
+  "icon_url": "https://github.com/samba-team.png"
+ },
+ "sandstorm": {
+  "stars": 7080,
+  "pushed_at": "2026-12-07T14:40:55.000Z",
+  "icon_url": "https://github.com/sandstorm-org.png"
+ },
+ "scoold": {
+  "stars": 919,
+  "pushed_at": "2026-11-22T16:46:20.000Z",
+  "icon_url": "https://github.com/Erudika.png"
+ },
+ "semgrep": {
+  "stars": 18254,
+  "pushed_at": "2026-12-08T00:03:21.000Z",
+  "icon_url": "https://github.com/semgrep.png"
+ },
+ "shynet": {
+  "stars": 3156,
+  "pushed_at": "2026-03-15T23:00:29.000Z",
+  "icon_url": "https://github.com/milesmcc.png"
+ },
+ "snikket": {
+  "stars": 482,
+  "pushed_at": "2026-12-02T14:53:41.000Z",
+  "icon_url": "https://github.com/snikket-im.png"
+ },
+ "sogo": {
+  "stars": 2192,
+  "pushed_at": "2026-12-02T12:57:26.000Z",
+  "icon_url": "https://github.com/Alinto.png"
+ },
+ "solvespace": {
+  "stars": 4286,
+  "pushed_at": "2026-12-08T15:20:52.000Z",
+  "icon_url": "https://github.com/solvespace.png"
+ },
+ "sonic": {
+  "stars": 21397,
+  "pushed_at": "2026-12-07T18:17:03.000Z",
+  "icon_url": "https://github.com/valeriansaliou.png"
+ },
+ "soundux": {
+  "stars": 2080,
+  "pushed_at": "2026-01-01T14:37:45.000Z",
+  "icon_url": "https://github.com/Soundux.png"
+ },
+ "sozi": {
+  "stars": 1716,
+  "pushed_at": "2026-10-11T18:57:17.000Z",
+  "icon_url": "https://github.com/sozi-projects.png"
+ },
+ "stackstorm": {
+  "stars": 6571,
+  "pushed_at": "2026-11-20T18:03:51.000Z",
+  "icon_url": "https://github.com/StackStorm.png"
+ },
+ "suitecrm": {
+  "stars": 5898,
+  "pushed_at": "2026-12-01T17:35:58.000Z",
+  "icon_url": "https://github.com/SuiteCRM.png"
+ },
+ "sulu": {
+  "stars": 1360,
+  "pushed_at": "2026-12-06T20:43:15.000Z",
+  "icon_url": "https://github.com/sulu.png"
+ },
+ "sylius": {
+  "stars": 8579,
+  "pushed_at": "2026-12-06T02:07:44.000Z",
+  "icon_url": "https://github.com/Sylius.png"
+ },
+ "terminusdb": {
+  "stars": 3501,
+  "pushed_at": "2026-12-03T07:05:56.000Z",
+  "icon_url": "https://github.com/terminusdb.png"
+ },
+ "testsigma": {
+  "stars": 1237,
+  "pushed_at": "2026-08-05T09:50:27.000Z",
+  "icon_url": "https://github.com/testsigmahq.png"
+ },
+ "thelia": {
+  "stars": 885,
+  "pushed_at": "2026-12-07T13:14:03.000Z",
+  "icon_url": "https://github.com/thelia.png"
+ },
+ "thingsboard": {
+  "stars": 22757,
+  "pushed_at": "2026-12-03T17:23:08.000Z",
+  "icon_url": "https://github.com/thingsboard.png"
+ },
+ "traefik": {
+  "stars": 66041,
+  "pushed_at": "2026-12-07T10:10:08.000Z",
+  "icon_url": "https://github.com/traefik.png"
+ },
+ "tsuru": {
+  "stars": 5330,
+  "pushed_at": "2026-11-14T06:05:23.000Z",
+  "icon_url": "https://github.com/tsuru.png"
+ },
+ "uno": {
+  "stars": 10144,
+  "pushed_at": "2026-12-10T13:54:01.000Z",
+  "icon_url": "https://github.com/unoplatform.png"
+ },
+ "uvdesk": {
+  "stars": 19698,
+  "pushed_at": "2026-10-07T09:36:25.000Z",
+  "icon_url": "https://github.com/uvdesk.png"
+ },
+ "verdaccio": {
+  "stars": 18036,
+  "pushed_at": "2026-12-06T19:43:14.000Z",
+  "icon_url": "https://github.com/verdaccio.png"
+ },
+ "vokoscreenng": {
+  "stars": 1531,
+  "pushed_at": "2026-11-30T04:52:04.000Z",
+  "icon_url": "https://github.com/vkohaupt.png"
+ },
+ "wiki-js": {
+  "stars": 29451,
+  "pushed_at": "2026-12-07T06:38:43.000Z",
+  "icon_url": "https://github.com/Requarks.png"
+ },
+ "writefreely": {
+  "stars": 5306,
+  "pushed_at": "2026-12-07T22:25:53.000Z",
+  "icon_url": "https://github.com/writefreely.png"
+ },
+ "yourls": {
+  "stars": 12327,
+  "pushed_at": "2026-12-10T20:32:17.000Z",
+  "icon_url": "https://github.com/YOURLS.png"
+ },
+ "formsflow-ai": {
+  "stars": 416,
+  "pushed_at": "2026-10-29T06:47:11.000Z",
+  "icon_url": "https://github.com/AOT-Technologies.png"
+ },
+ "univer": {
+  "stars": 32631,
+  "pushed_at": "2026-12-12T09:26:31.000Z",
+  "icon_url": "https://github.com/dream-num.png"
+ },
+ "saltcorn": {
+  "stars": 2099,
+  "pushed_at": "2026-12-04T14:39:41.000Z",
+  "icon_url": "https://github.com/saltcorn.png"
  }
 }
