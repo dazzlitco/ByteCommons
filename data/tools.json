@@ -1,5 +1,5 @@
 {
- "data_date": "2026-12-06",
+ "data_date": "2026-12-12",
  "tools": [
   {
    "name": "Ollama",
@@ -14494,6 +14494,2225 @@
     "Willow"
    ],
    "description": "Voice-to-text dictation app for macOS with no subscription."
+  },
+  {
+   "name": "Mozilla Firefox",
+   "slug": "mozilla-firefox",
+   "category": "Browsers & Extensions",
+   "license": "MPL-2.0",
+   "repository": "https://github.com/mozilla-firefox/firefox",
+   "website": "https://firefox.com",
+   "alternative_to": [
+    "Google Chrome",
+    "Microsoft Edge",
+    "Safari"
+   ],
+   "description": "Fast, private web browser from Mozilla with strong tracking protection and a huge extension library."
+  },
+  {
+   "name": "VLC Media Player",
+   "slug": "vlc-media-player",
+   "category": "Media & Streaming",
+   "license": "GPL-2.0",
+   "repository": "https://github.com/videolan/vlc",
+   "website": "https://www.videolan.org/vlc",
+   "alternative_to": [
+    "Windows Media Player",
+    "QuickTime",
+    "Plex"
+   ],
+   "description": "Media player that plays nearly every audio and video format without extra codecs."
+  },
+  {
+   "name": "7-Zip",
+   "slug": "7-zip",
+   "category": "File Management & Sync",
+   "license": "LGPL-2.1",
+   "repository": "https://github.com/ip7z/7zip",
+   "website": "https://www.7-zip.org/",
+   "alternative_to": [
+    "WinRAR",
+    "WinZip"
+   ],
+   "description": "File archiver with very high compression ratios and support for many archive formats."
+  },
+  {
+   "name": "Notepad++",
+   "slug": "notepadpp",
+   "category": "Developer Tools",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/notepad-plus-plus/notepad-plus-plus",
+   "website": "https://notepad-plus-plus.org",
+   "alternative_to": [
+    "Sublime Text",
+    "UltraEdit"
+   ],
+   "description": "Source code editor for Windows with syntax highlighting for many languages."
+  },
+  {
+   "name": "Thunderbird",
+   "slug": "thunderbird",
+   "category": "Collaboration & Communication",
+   "license": "MPL-2.0",
+   "repository": "https://github.com/thunderbird/thunderbird-desktop",
+   "website": "https://www.thunderbird.net",
+   "alternative_to": [
+    "Microsoft Outlook",
+    "Gmail"
+   ],
+   "description": "Email client with calendar, address book and strong privacy features."
+  },
+  {
+   "name": "VirtualBox",
+   "slug": "virtualbox",
+   "category": "Infrastructure & Operations",
+   "license": "GPL-2.0",
+   "repository": "https://www.virtualbox.org/browser/vbox/trunk",
+   "website": "https://www.virtualbox.org",
+   "alternative_to": [
+    "VMware",
+    "Parallels Desktop"
+   ],
+   "description": "Desktop virtualisation for running other operating systems in virtual machines."
+  },
+  {
+   "name": "HandBrake",
+   "slug": "handbrake",
+   "category": "Media & Streaming",
+   "license": "GPL-2.0",
+   "repository": "https://github.com/HandBrake/HandBrake",
+   "website": "https://handbrake.fr",
+   "alternative_to": [
+    "Adobe Media Encoder"
+   ],
+   "description": "Video transcoder that converts almost any video file to MP4 or MKV with ready-made presets."
+  },
+  {
+   "name": "Proton Mail",
+   "slug": "proton-mail",
+   "category": "Collaboration & Communication",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/ProtonMail/WebClients",
+   "website": "https://proton.me/mail",
+   "alternative_to": [
+    "Gmail",
+    "Microsoft Outlook"
+   ],
+   "description": "End-to-end encrypted email service based in Switzerland, with calendar and contacts."
+  },
+  {
+   "name": "calibre",
+   "slug": "calibre",
+   "category": "Document Management & E-Signatures",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/kovidgoyal/calibre",
+   "website": "https://calibre-ebook.com",
+   "alternative_to": [
+    "Kindle",
+    "Apple Books"
+   ],
+   "description": "Ebook library manager for organising, converting and syncing ebooks to readers."
+  },
+  {
+   "name": "Tor Browser",
+   "slug": "tor-browser",
+   "category": "Browsers & Extensions",
+   "license": "MPL-2.0",
+   "repository": "https://gitlab.torproject.org/tpo/applications/tor-browser/",
+   "website": "https://www.torproject.org/download/",
+   "alternative_to": [
+    "Google Chrome"
+   ],
+   "description": "Web browser that routes traffic through Tor for anonymity and censorship resistance."
+  },
+  {
+   "name": "Syncthing",
+   "slug": "syncthing",
+   "category": "File Management & Sync",
+   "license": "MPL-2.0",
+   "repository": "https://github.com/syncthing/syncthing",
+   "website": "https://syncthing.net/",
+   "alternative_to": [
+    "Dropbox",
+    "Resilio Sync"
+   ],
+   "description": "Continuous peer-to-peer file synchronisation between your own devices."
+  },
+  {
+   "name": "NewPipe",
+   "slug": "newpipe",
+   "category": "Media & Streaming",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/TeamNewPipe/NewPipe",
+   "website": "https://newpipe.net",
+   "alternative_to": [
+    "YouTube"
+   ],
+   "description": "Lightweight Android YouTube client with background play and downloads."
+  },
+  {
+   "name": "KeePass",
+   "slug": "keepass",
+   "category": "Password & Secret Management",
+   "license": "GPL-2.0",
+   "repository": "https://sourceforge.net/projects/keepass/",
+   "website": "https://keepass.info/",
+   "alternative_to": [
+    "1Password",
+    "LastPass",
+    "Dashlane"
+   ],
+   "description": "Offline password manager that stores your credentials in an encrypted database file you control."
+  },
+  {
+   "name": "FFmpeg",
+   "slug": "ffmpeg",
+   "category": "Media & Streaming",
+   "license": "LGPL-2.1",
+   "repository": "https://code.ffmpeg.org/FFmpeg/FFmpeg",
+   "website": "https://ffmpeg.org",
+   "alternative_to": [
+    "Adobe Media Encoder"
+   ],
+   "description": "Command-line framework to record, convert and stream audio and video in any format."
+  },
+  {
+   "name": "Proton VPN",
+   "slug": "proton-vpn",
+   "category": "Security & Privacy",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/ProtonVPN/android-app",
+   "website": "https://protonvpn.com/",
+   "alternative_to": [
+    "NordVPN",
+    "ExpressVPN"
+   ],
+   "description": "VPN service from Proton with a strict no-logs policy and open-source apps."
+  },
+  {
+   "name": "FileZilla",
+   "slug": "filezilla",
+   "category": "File Management & Sync",
+   "license": "GPL-2.0",
+   "repository": "https://svn.filezilla-project.org/filezilla/FileZilla3/trunk",
+   "website": "https://filezilla-project.org",
+   "alternative_to": [
+    "CuteFTP"
+   ],
+   "description": "FTP, FTPS and SFTP client with a dual-pane interface and transfer queue."
+  },
+  {
+   "name": "OpenStreetMap",
+   "slug": "openstreetmap",
+   "category": "Maps & Navigation",
+   "license": "ODbL-1.0",
+   "repository": "https://github.com/openstreetmap/openstreetmap-website",
+   "website": "https://www.openstreetmap.org",
+   "alternative_to": [
+    "Google Maps",
+    "Apple Maps"
+   ],
+   "description": "Collaborative world map built by volunteers, free for anyone to use."
+  },
+  {
+   "name": "VeraCrypt",
+   "slug": "veracrypt",
+   "category": "Security & Privacy",
+   "license": "VeraCrypt License",
+   "repository": "https://github.com/veracrypt/VeraCrypt",
+   "website": "https://veracrypt.io",
+   "alternative_to": [
+    "BitLocker",
+    "FileVault"
+   ],
+   "description": "Disk encryption software for encrypted volumes and full system encryption."
+  },
+  {
+   "name": "Mullvad VPN",
+   "slug": "mullvad-vpn",
+   "category": "Security & Privacy",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/mullvad/mullvadvpn-app",
+   "website": "https://mullvad.net/vpn",
+   "alternative_to": [
+    "NordVPN",
+    "ExpressVPN"
+   ],
+   "description": "Privacy-first VPN that accepts anonymous accounts and cash payments, no email required."
+  },
+  {
+   "name": "Proton Pass",
+   "slug": "proton-pass",
+   "category": "Password & Secret Management",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/protonpass/android-pass",
+   "website": "https://proton.me/pass",
+   "alternative_to": [
+    "1Password",
+    "LastPass"
+   ],
+   "description": "Password manager from Proton with email aliases and end-to-end encryption."
+  },
+  {
+   "name": "FreeTube",
+   "slug": "freetube",
+   "category": "Media & Streaming",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/FreeTubeApp/FreeTube",
+   "website": "https://freetubeapp.io/",
+   "alternative_to": [
+    "YouTube"
+   ],
+   "description": "Desktop YouTube client that protects privacy and needs no Google account."
+  },
+  {
+   "name": "Matrix",
+   "slug": "matrix",
+   "category": "Collaboration & Communication",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/element-hq/synapse",
+   "website": "https://matrix.org",
+   "alternative_to": [
+    "Slack",
+    "Discord"
+   ],
+   "description": "Open protocol for decentralised, encrypted real-time communication."
+  },
+  {
+   "name": "Proton Drive",
+   "slug": "proton-drive",
+   "category": "File Management & Sync",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/ProtonDriveApps/android-drive",
+   "website": "https://proton.me/drive",
+   "alternative_to": [
+    "Google Drive",
+    "Dropbox",
+    "OneDrive"
+   ],
+   "description": "End-to-end encrypted cloud storage from Proton for files, photos and documents."
+  },
+  {
+   "name": "Docker",
+   "slug": "docker",
+   "category": "Infrastructure & Operations",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/moby/moby",
+   "website": "https://www.docker.com",
+   "alternative_to": [
+    "Docker Desktop",
+    "VMware"
+   ],
+   "description": "Container platform for packaging applications with their dependencies and running them anywhere."
+  },
+  {
+   "name": "Eclipse",
+   "slug": "eclipse",
+   "category": "Developer Tools",
+   "license": "EPL-2.0",
+   "repository": "https://github.com/eclipse-platform/eclipse.platform",
+   "website": "https://eclipseide.org",
+   "alternative_to": [
+    "IntelliJ IDEA"
+   ],
+   "description": "Extensible IDE platform best known for Java development and plugin ecosystem."
+  },
+  {
+   "name": "SimpleX Chat",
+   "slug": "simplex-chat",
+   "category": "Collaboration & Communication",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/simplex-chat/simplex-chat",
+   "website": "https://simplex.chat",
+   "alternative_to": [
+    "WhatsApp",
+    "Telegram"
+   ],
+   "description": "Messenger with no user identifiers at all, designed for maximum metadata privacy."
+  },
+  {
+   "name": "SQLite",
+   "slug": "sqlite",
+   "category": "Databases",
+   "license": "Public Domain",
+   "repository": "https://sqlite.org/src",
+   "website": "https://sqlite.org",
+   "alternative_to": [
+    "Microsoft Access",
+    "Oracle Database"
+   ],
+   "description": "Self-contained SQL database engine embedded in countless applications."
+  },
+  {
+   "name": "nginx",
+   "slug": "nginx",
+   "category": "Infrastructure & Operations",
+   "license": "BSD-2-Clause",
+   "repository": "https://github.com/nginx/nginx",
+   "website": "https://nginx.org",
+   "alternative_to": [
+    "Microsoft IIS",
+    "NGINX Plus"
+   ],
+   "description": "High-performance web server and reverse proxy used by busy websites."
+  },
+  {
+   "name": "PostgreSQL",
+   "slug": "postgresql",
+   "category": "Databases",
+   "license": "PostgreSQL License",
+   "repository": "https://github.com/postgres/postgres",
+   "website": "https://www.postgresql.org",
+   "alternative_to": [
+    "Oracle Database",
+    "Microsoft SQL Server"
+   ],
+   "description": "Advanced relational database known for reliability, SQL compliance and powerful extensions."
+  },
+  {
+   "name": "uBlock Origin",
+   "slug": "ublock-origin",
+   "category": "Browsers & Extensions",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/gorhill/uBlock",
+   "website": "https://github.com/gorhill/uBlock",
+   "alternative_to": [
+    "AdBlock"
+   ],
+   "description": "Efficient content blocker that stops ads, trackers and malware sites with low CPU use."
+  },
+  {
+   "name": "Lumo by Proton",
+   "slug": "lumo-by-proton",
+   "category": "AI & Machine Learning",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/ProtonLumo/android-lumo",
+   "website": "https://lumo.proton.me",
+   "alternative_to": [
+    "ChatGPT"
+   ],
+   "description": "Privacy-first AI assistant from Proton with encrypted chats and no data retention."
+  },
+  {
+   "name": "Wireshark",
+   "slug": "wireshark",
+   "category": "Security & Privacy",
+   "license": "GPL-2.0",
+   "repository": "https://gitlab.com/wireshark/wireshark/",
+   "website": "https://www.wireshark.org/",
+   "alternative_to": [
+    "SolarWinds"
+   ],
+   "description": "Network protocol analyser for capturing and inspecting traffic in detail."
+  },
+  {
+   "name": "DeepSeek",
+   "slug": "deepseek",
+   "category": "AI & Machine Learning",
+   "license": "MIT",
+   "repository": "https://github.com/deepseek-ai/DeepSeek-V3",
+   "website": "https://deepseek.com/en/",
+   "alternative_to": [
+    "ChatGPT"
+   ],
+   "description": "Open-weight large language models known for strong reasoning and coding ability."
+  },
+  {
+   "name": "PeaZip",
+   "slug": "peazip",
+   "category": "File Management & Sync",
+   "license": "LGPL-3.0",
+   "repository": "https://github.com/peazip/PeaZip",
+   "website": "https://peazip.github.io",
+   "alternative_to": [
+    "WinRAR",
+    "WinZip"
+   ],
+   "description": "File archiver supporting over 200 archive formats with encryption."
+  },
+  {
+   "name": "Ente Auth",
+   "slug": "ente-auth",
+   "category": "Password & Secret Management",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/ente-io/ente",
+   "website": "https://ente.io/auth",
+   "alternative_to": [
+    "Authy",
+    "Google Authenticator"
+   ],
+   "description": "End-to-end encrypted two-factor authenticator with encrypted backups and multi-device sync."
+  },
+  {
+   "name": "FreeFileSync",
+   "slug": "freefilesync",
+   "category": "File Management & Sync",
+   "license": "GPL-3.0",
+   "repository": "https://sourceforge.net/projects/freefilesync/",
+   "website": "https://freefilesync.org/",
+   "alternative_to": [
+    "GoodSync",
+    "SyncBackPro"
+   ],
+   "description": "Folder comparison and synchronisation tool for backups between drives and servers."
+  },
+  {
+   "name": "WinSCP",
+   "slug": "winscp",
+   "category": "File Management & Sync",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/winscp/winscp",
+   "website": "https://winscp.net",
+   "alternative_to": [
+    "CuteFTP",
+    "Transmit"
+   ],
+   "description": "Windows file transfer client for SFTP, FTP, WebDAV and S3 with scripting support."
+  },
+  {
+   "name": "HuggingChat",
+   "slug": "huggingchat",
+   "category": "AI & Machine Learning",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/huggingface/chat-ui",
+   "website": "https://huggingface.co/chat/",
+   "alternative_to": [
+    "ChatGPT"
+   ],
+   "description": "Open chat interface for trying community and open-weight language models."
+  },
+  {
+   "name": "Filen",
+   "slug": "filen",
+   "category": "File Management & Sync",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/FilenCloudDienste/filen-desktop",
+   "website": "https://filen.io",
+   "alternative_to": [
+    "Dropbox",
+    "Google Drive"
+   ],
+   "description": "End-to-end encrypted cloud storage with zero-knowledge architecture."
+  },
+  {
+   "name": "Avidemux",
+   "slug": "avidemux",
+   "category": "Photo & Video Editors",
+   "license": "GPL-2.0",
+   "repository": "https://github.com/mean00/avidemux2",
+   "website": "https://www.avidemux.org/",
+   "alternative_to": [
+    "Adobe Premiere Pro"
+   ],
+   "description": "Video editor for simple cutting, filtering and encoding tasks."
+  },
+  {
+   "name": "LMMS",
+   "slug": "lmms",
+   "category": "Media & Streaming",
+   "license": "GPL-2.0",
+   "repository": "https://github.com/LMMS/lmms",
+   "website": "https://lmms.io",
+   "alternative_to": [
+    "FL Studio",
+    "Ableton Live"
+   ],
+   "description": "Digital audio workstation for composing beats, melodies and full tracks on your computer."
+  },
+  {
+   "name": "Zettlr",
+   "slug": "zettlr",
+   "category": "Note Taking & Knowledge Management",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/zettlr/zettlr",
+   "website": "https://www.zettlr.com",
+   "alternative_to": [
+    "Obsidian",
+    "Ulysses",
+    "iA Writer"
+   ],
+   "description": "Markdown editor for academic writing with citations, exports and a clean interface."
+  },
+  {
+   "name": "Greenshot",
+   "slug": "greenshot",
+   "category": "Design & Prototyping",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/greenshot/greenshot/",
+   "website": "https://getgreenshot.org",
+   "alternative_to": [
+    "Snagit"
+   ],
+   "description": "Screenshot tool for Windows with annotation, highlighting and quick sharing."
+  },
+  {
+   "name": "Flameshot",
+   "slug": "flameshot",
+   "category": "Design & Prototyping",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/flameshot-org/flameshot/",
+   "website": "https://flameshot.org",
+   "alternative_to": [
+    "Snagit"
+   ],
+   "description": "Screenshot software with in-app annotation, blur and upload options."
+  },
+  {
+   "name": "Upscayl",
+   "slug": "upscayl",
+   "category": "Photo & Video Editors",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/upscayl/upscayl",
+   "website": "https://www.upscayl.org",
+   "alternative_to": [
+    "Topaz Gigapixel AI",
+    "Adobe Photoshop"
+   ],
+   "description": "AI image upscaler that enlarges photos without losing sharpness, runs locally."
+  },
+  {
+   "name": "AdGuard",
+   "slug": "adguard",
+   "category": "Security & Privacy",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/AdguardTeam/AdguardBrowserExtension",
+   "website": "https://adguard.com",
+   "alternative_to": [
+    "AdBlock"
+   ],
+   "description": "Ad and tracker blocker for browsers and devices, with filtering rules you can customise."
+  },
+  {
+   "name": "Qwen",
+   "slug": "qwen",
+   "category": "AI & Machine Learning",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/QwenLM/Qwen3",
+   "website": "https://www.qwen.com",
+   "alternative_to": [
+    "ChatGPT"
+   ],
+   "description": "Family of open-weight large language models from Alibaba for chat, code and reasoning."
+  },
+  {
+   "name": "addy.io",
+   "slug": "addy-io",
+   "category": "Security & Privacy",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/anonaddy/anonaddy",
+   "website": "https://addy.io",
+   "alternative_to": [
+    "Apple Hide My Email"
+   ],
+   "description": "Email alias service that forwards mail to your inbox while hiding your real address."
+  },
+  {
+   "name": "AliasVault",
+   "slug": "aliasvault",
+   "category": "Password & Secret Management",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/aliasvault/aliasvault",
+   "website": "https://www.aliasvault.com",
+   "alternative_to": [
+    "1Password",
+    "LastPass"
+   ],
+   "description": "Password and email alias manager with self-hosting and end-to-end encryption."
+  },
+  {
+   "name": "Jan.ai",
+   "slug": "jan-ai",
+   "category": "AI & Machine Learning",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/menloresearch/jan",
+   "website": "https://jan.ai",
+   "alternative_to": [
+    "ChatGPT",
+    "LM Studio"
+   ],
+   "description": "Desktop app for running open language models locally, offline and private."
+  },
+  {
+   "name": "digiKam",
+   "slug": "digikam",
+   "category": "Photo & Video Editors",
+   "license": "GPL-2.0",
+   "repository": "https://invent.kde.org/graphics/digikam",
+   "website": "https://www.digikam.org",
+   "alternative_to": [
+    "Adobe Lightroom",
+    "Apple Photos"
+   ],
+   "description": "Photo management application with tagging, face recognition and RAW support."
+  },
+  {
+   "name": "QEMU",
+   "slug": "qemu",
+   "category": "Infrastructure & Operations",
+   "license": "GPL-2.0",
+   "repository": "https://gitlab.com/qemu-project/qemu",
+   "website": "https://qemu.org",
+   "alternative_to": [
+    "VMware",
+    "Parallels Desktop"
+   ],
+   "description": "Machine emulator and virtualiser that runs whole operating systems on almost any hardware."
+  },
+  {
+   "name": "Scribus",
+   "slug": "scribus",
+   "category": "Design & Prototyping",
+   "license": "GPL-2.0",
+   "repository": "https://sourceforge.net/projects/scribus/",
+   "website": "https://www.scribus.net",
+   "alternative_to": [
+    "Adobe InDesign",
+    "Affinity Publisher"
+   ],
+   "description": "Desktop publishing application for magazines, brochures and print-ready PDFs."
+  },
+  {
+   "name": "Simplenote",
+   "slug": "simplenote",
+   "category": "Note Taking & Knowledge Management",
+   "license": "GPL-2.0",
+   "repository": "https://github.com/Automattic/simplenote-electron",
+   "website": "https://simplenote.com",
+   "alternative_to": [
+    "Evernote",
+    "Google Keep",
+    "Apple Notes"
+   ],
+   "description": "Minimal note-taking app that syncs instantly across all your devices."
+  },
+  {
+   "name": "Betterbird",
+   "slug": "betterbird",
+   "category": "Collaboration & Communication",
+   "license": "MPL-2.0",
+   "repository": "https://github.com/Betterbird/thunderbird-patches",
+   "website": "https://www.betterbird.eu",
+   "alternative_to": [
+    "Microsoft Outlook"
+   ],
+   "description": "Thunderbird fork with bug fixes and extra features for email power users."
+  },
+  {
+   "name": "Nmap",
+   "slug": "nmap",
+   "category": "Security & Privacy",
+   "license": "Nmap Public Source License",
+   "repository": "https://github.com/nmap/nmap",
+   "website": "https://nmap.org",
+   "alternative_to": [
+    "Nessus",
+    "Qualys"
+   ],
+   "description": "Network scanner for host discovery, port scanning and security auditing."
+  },
+  {
+   "name": "Sweet Home 3D",
+   "slug": "sweet-home-3d",
+   "category": "Design & Prototyping",
+   "license": "GPL-2.0",
+   "repository": "https://sourceforge.net/projects/sweethome3d/",
+   "website": "https://www.sweethome3d.com",
+   "alternative_to": [
+    "SketchUp",
+    "AutoCAD"
+   ],
+   "description": "Interior design app for drawing floor plans and previewing rooms in 3D."
+  },
+  {
+   "name": "Rclone",
+   "slug": "rclone",
+   "category": "File Management & Sync",
+   "license": "MIT",
+   "repository": "https://github.com/rclone/rclone",
+   "website": "https://rclone.org",
+   "alternative_to": [
+    "Dropbox",
+    "Google Drive"
+   ],
+   "description": "Command-line tool to sync files to and from dozens of cloud storage providers."
+  },
+  {
+   "name": "KeePassDX",
+   "slug": "keepassdx",
+   "category": "Password & Secret Management",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/Kunzisoft/KeePassDX",
+   "website": "https://www.keepassdx.com",
+   "alternative_to": [
+    "1Password",
+    "LastPass"
+   ],
+   "description": "Android password manager compatible with KeePass databases, with biometric unlock."
+  },
+  {
+   "name": "Windscribe",
+   "slug": "windscribe",
+   "category": "Security & Privacy",
+   "license": "GPL-2.0",
+   "repository": "https://github.com/Windscribe/Desktop-App",
+   "website": "https://windscribe.com",
+   "alternative_to": [
+    "NordVPN",
+    "ExpressVPN"
+   ],
+   "description": "VPN with a generous free tier, ad blocking and open-source clients."
+  },
+  {
+   "name": "Pinta",
+   "slug": "pinta",
+   "category": "Photo & Video Editors",
+   "license": "MIT",
+   "repository": "https://github.com/PintaProject/Pinta",
+   "website": "https://pinta-project.com",
+   "alternative_to": [
+    "Adobe Photoshop",
+    "Paint.NET"
+   ],
+   "description": "Simple drawing and image editing program modelled on Paint.NET."
+  },
+  {
+   "name": "Xournal++",
+   "slug": "xournalpp",
+   "category": "Note Taking & Knowledge Management",
+   "license": "GPL-2.0",
+   "repository": "https://github.com/xournalpp/xournalpp",
+   "website": "https://xournalpp.github.io",
+   "alternative_to": [
+    "Microsoft OneNote",
+    "GoodNotes",
+    "Notability"
+   ],
+   "description": "Handwriting and PDF annotation app for stylus note-taking."
+  },
+  {
+   "name": "Cyberduck",
+   "slug": "cyberduck",
+   "category": "File Management & Sync",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/iterate-ch/cyberduck",
+   "website": "https://cyberduck.io",
+   "alternative_to": [
+    "Transmit"
+   ],
+   "description": "File transfer client for FTP, SFTP, S3, WebDAV and cloud storage with a clean interface."
+  },
+  {
+   "name": "TagStudio",
+   "slug": "tagstudio",
+   "category": "File Management & Sync",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/TagStudioDev/TagStudio",
+   "website": "https://docs.tagstud.io/",
+   "alternative_to": [
+    "Eagle",
+    "Adobe Bridge"
+   ],
+   "description": "File organiser that tags and browses your local photo and document libraries."
+  },
+  {
+   "name": "Stirling PDF",
+   "slug": "stirling-pdf",
+   "category": "Document Management & E-Signatures",
+   "license": "MIT",
+   "repository": "https://github.com/Stirling-Tools/Stirling-PDF",
+   "website": "https://www.stirlingpdf.com",
+   "alternative_to": [
+    "Adobe Acrobat",
+    "Smallpdf"
+   ],
+   "description": "Self-hosted PDF toolkit for merging, splitting, converting and signing documents."
+  },
+  {
+   "name": "Apache OpenOffice",
+   "slug": "apache-openoffice",
+   "category": "Office Suites",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/apache/openoffice",
+   "website": "https://www.openoffice.org",
+   "alternative_to": [
+    "Microsoft Office",
+    "Google Docs"
+   ],
+   "description": "Office suite with word processor, spreadsheet, presentations and database."
+  },
+  {
+   "name": "FreshRSS",
+   "slug": "freshrss",
+   "category": "Media & Streaming",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/FreshRSS/FreshRSS",
+   "website": "https://freshrss.org",
+   "alternative_to": [
+    "Feedly"
+   ],
+   "description": "Self-hosted RSS aggregator that is lightweight, customisable and multi-user."
+  },
+  {
+   "name": "ImageMagick",
+   "slug": "imagemagick",
+   "category": "Photo & Video Editors",
+   "license": "ImageMagick License",
+   "repository": "https://github.com/imagemagick/imagemagick",
+   "website": "https://imagemagick.org",
+   "alternative_to": [
+    "Adobe Photoshop"
+   ],
+   "description": "Command-line suite to create, edit and convert images in hundreds of formats."
+  },
+  {
+   "name": "Koofr",
+   "slug": "koofr",
+   "category": "File Management & Sync",
+   "license": "MIT",
+   "repository": "https://github.com/koofr/vault",
+   "website": "https://koofr.eu/",
+   "alternative_to": [
+    "Dropbox",
+    "Google Drive"
+   ],
+   "description": "Cloud storage service with European servers, file sync and an encrypted vault option."
+  },
+  {
+   "name": "MyPaint",
+   "slug": "mypaint",
+   "category": "Design & Prototyping",
+   "license": "GPL-2.0",
+   "repository": "https://github.com/mypaint/mypaint",
+   "website": "https://mypaint.app/",
+   "alternative_to": [
+    "Adobe Photoshop",
+    "Clip Studio Paint"
+   ],
+   "description": "Digital painting application with a large brush engine, built for drawing tablets."
+  },
+  {
+   "name": "freeCodeCamp",
+   "slug": "freecodecamp",
+   "category": "Education & Learning",
+   "license": "BSD-3-Clause",
+   "repository": "https://github.com/freeCodeCamp/freeCodeCamp",
+   "website": "https://www.freecodecamp.org",
+   "alternative_to": [
+    "Codecademy",
+    "Udemy",
+    "Coursera"
+   ],
+   "description": "Free coding curriculum and community teaching web development and data science."
+  },
+  {
+   "name": "Proxmox Virtual Environment",
+   "slug": "proxmox-virtual-environment",
+   "category": "Infrastructure & Operations",
+   "license": "AGPL-3.0",
+   "repository": "https://git.proxmox.com",
+   "website": "https://www.proxmox.com/proxmox-ve",
+   "alternative_to": [
+    "VMware vSphere",
+    "Microsoft Hyper-V"
+   ],
+   "description": "Virtualisation platform combining KVM virtual machines and LXC containers."
+  },
+  {
+   "name": "GitHub Desktop",
+   "slug": "github-desktop",
+   "category": "Developer Tools",
+   "license": "MIT",
+   "repository": "https://github.com/desktop/desktop",
+   "website": "https://github.com/apps/desktop",
+   "alternative_to": [
+    "GitKraken",
+    "Tower"
+   ],
+   "description": "Desktop Git client from GitHub for committing, branching and pull requests."
+  },
+  {
+   "name": "TiddlyWiki",
+   "slug": "tiddlywiki",
+   "category": "Note Taking & Knowledge Management",
+   "license": "BSD-3-Clause",
+   "repository": "https://github.com/Jermolene/TiddlyWiki5",
+   "website": "https://www.tiddlywiki.com",
+   "alternative_to": [
+    "Notion",
+    "Obsidian",
+    "Evernote"
+   ],
+   "description": "Personal wiki contained in a single HTML file you can carry anywhere."
+  },
+  {
+   "name": "Tasks.org",
+   "slug": "tasks-org",
+   "category": "Project & Work Management",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/tasks/tasks",
+   "website": "https://tasks.org",
+   "alternative_to": [
+    "Todoist",
+    "Microsoft To Do"
+   ],
+   "description": "Android task manager with reminders, lists and sync to Google Tasks, CalDAV and more."
+  },
+  {
+   "name": "Duplicati",
+   "slug": "duplicati",
+   "category": "Infrastructure & Operations",
+   "license": "MIT",
+   "repository": "https://github.com/duplicati/duplicati/",
+   "website": "https://www.duplicati.com",
+   "alternative_to": [
+    "Acronis",
+    "Backblaze"
+   ],
+   "description": "Encrypted backup client that stores versioned backups on cloud storage or servers."
+  },
+  {
+   "name": "Ente Locker",
+   "slug": "ente-locker",
+   "category": "Password & Secret Management",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/ente-io/ente",
+   "website": "https://ente.io/locker",
+   "alternative_to": [
+    "1Password"
+   ],
+   "description": "End-to-end encrypted storage for important documents and secrets from Ente."
+  },
+  {
+   "name": "Mixxx",
+   "slug": "mixxx",
+   "category": "Media & Streaming",
+   "license": "GPL-2.0",
+   "repository": "https://github.com/mixxxdj/mixxx",
+   "website": "https://mixxx.org",
+   "alternative_to": [
+    "Serato DJ",
+    "Traktor"
+   ],
+   "description": "DJ software with four decks, effects, library management and controller support."
+  },
+  {
+   "name": "Jitsi Desktop",
+   "slug": "jitsi-desktop",
+   "category": "Collaboration & Communication",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/jitsi/jitsi-meet-electron",
+   "website": "https://jitsi.org",
+   "alternative_to": [
+    "Zoom",
+    "Microsoft Teams"
+   ],
+   "description": "Desktop video conferencing app for Jitsi Meet meetings."
+  },
+  {
+   "name": "MuseScore Studio",
+   "slug": "musescore-studio",
+   "category": "Media & Streaming",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/musescore/MuseScore",
+   "website": "https://musescore.org",
+   "alternative_to": [
+    "Sibelius",
+    "Finale",
+    "Dorico"
+   ],
+   "description": "Music notation software for composing, playing back and sharing scores."
+  },
+  {
+   "name": "Apache HTTP Server",
+   "slug": "apache-http-server",
+   "category": "Infrastructure & Operations",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/apache/httpd",
+   "website": "http://httpd.apache.org",
+   "alternative_to": [
+    "Microsoft IIS"
+   ],
+   "description": "The long-serving open-source web server that powers a large share of the web."
+  },
+  {
+   "name": "Caddy",
+   "slug": "caddy",
+   "category": "Infrastructure & Operations",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/caddyserver/caddy/",
+   "website": "https://caddyserver.com",
+   "alternative_to": [
+    "Microsoft IIS",
+    "NGINX Plus"
+   ],
+   "description": "Web server with automatic HTTPS certificates and a simple configuration file."
+  },
+  {
+   "name": "Podman",
+   "slug": "podman",
+   "category": "Infrastructure & Operations",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/containers/podman",
+   "website": "https://podman.io/",
+   "alternative_to": [
+    "Docker Desktop"
+   ],
+   "description": "Daemonless container engine compatible with Docker commands and images."
+  },
+  {
+   "name": "KVM",
+   "slug": "kvm",
+   "category": "Infrastructure & Operations",
+   "license": "GPL-2.0",
+   "repository": "https://git.kernel.org/pub/scm/virt/kvm/kvm.git",
+   "website": "https://www.linux-kvm.org",
+   "alternative_to": [
+    "VMware vSphere",
+    "Microsoft Hyper-V"
+   ],
+   "description": "Linux kernel hypervisor that turns the kernel into a type-1 virtual machine host."
+  },
+  {
+   "name": "Webmin",
+   "slug": "webmin",
+   "category": "Infrastructure & Operations",
+   "license": "BSD-3-Clause",
+   "repository": "https://github.com/webmin/webmin",
+   "website": "http://www.webmin.com",
+   "alternative_to": [
+    "cPanel",
+    "Plesk"
+   ],
+   "description": "Web-based system administration panel for Linux servers."
+  },
+  {
+   "name": "ClamAV",
+   "slug": "clamav",
+   "category": "Security & Privacy",
+   "license": "GPL-2.0",
+   "repository": "https://github.com/Cisco-Talos/clamav",
+   "website": "https://www.clamav.net",
+   "alternative_to": [
+    "Norton",
+    "McAfee"
+   ],
+   "description": "Antivirus engine for detecting trojans, viruses and malware, widely used on servers."
+  },
+  {
+   "name": "GnuPG",
+   "slug": "gnupg",
+   "category": "Security & Privacy",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/gpg/gnupg",
+   "website": "https://www.gnupg.org/",
+   "alternative_to": [
+    "Symantec Encryption Desktop",
+    "PGP"
+   ],
+   "description": "Encryption and signing tool implementing the OpenPGP standard for files and email."
+  },
+  {
+   "name": "Restic",
+   "slug": "restic",
+   "category": "Infrastructure & Operations",
+   "license": "BSD-2-Clause",
+   "repository": "https://github.com/restic/restic",
+   "website": "https://restic.net/",
+   "alternative_to": [
+    "Acronis",
+    "Backblaze"
+   ],
+   "description": "Fast, encrypted, deduplicating backup program for local and cloud repositories."
+  },
+  {
+   "name": "IPFS",
+   "slug": "ipfs",
+   "category": "File Management & Sync",
+   "license": "MIT / Apache-2.0",
+   "repository": "https://github.com/ipfs/kubo",
+   "website": "https://ipfs.io/",
+   "alternative_to": [
+    "Amazon S3",
+    "Dropbox"
+   ],
+   "description": "Peer-to-peer protocol for storing and sharing files by content address."
+  },
+  {
+   "name": "TrueNAS",
+   "slug": "truenas",
+   "category": "Infrastructure & Operations",
+   "license": "LGPL-3.0",
+   "repository": "https://github.com/truenas/middleware",
+   "website": "https://www.truenas.com",
+   "alternative_to": [
+    "Synology DiskStation Manager",
+    "QNAP QTS"
+   ],
+   "description": "Network-attached storage operating system built on ZFS with apps and virtualisation."
+  },
+  {
+   "name": "openmediavault",
+   "slug": "openmediavault",
+   "category": "Infrastructure & Operations",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/openmediavault/openmediavault/",
+   "website": "https://openmediavault.org",
+   "alternative_to": [
+    "Synology DiskStation Manager",
+    "QNAP QTS"
+   ],
+   "description": "Network-attached storage solution based on Debian with a web interface."
+  },
+  {
+   "name": "OPNsense",
+   "slug": "opnsense",
+   "category": "Security & Privacy",
+   "license": "BSD-2-Clause",
+   "repository": "https://github.com/opnsense/core",
+   "website": "https://opnsense.org",
+   "alternative_to": [
+    "Fortinet FortiGate",
+    "Cisco ASA"
+   ],
+   "description": "Firewall and routing platform with intrusion detection and VPN support."
+  },
+  {
+   "name": "MySQL",
+   "slug": "mysql",
+   "category": "Databases",
+   "license": "GPL-2.0",
+   "repository": "https://github.com/mysql/mysql-server",
+   "website": "https://www.mysql.com",
+   "alternative_to": [
+    "Oracle Database",
+    "Microsoft SQL Server"
+   ],
+   "description": "Popular relational database used by countless websites and applications worldwide."
+  },
+  {
+   "name": "MariaDB",
+   "slug": "mariadb",
+   "category": "Databases",
+   "license": "GPL-2.0",
+   "repository": "https://github.com/MariaDB/server",
+   "website": "https://mariadb.org",
+   "alternative_to": [
+    "Oracle Database",
+    "Microsoft SQL Server"
+   ],
+   "description": "Community-developed relational database, a drop-in successor to MySQL."
+  },
+  {
+   "name": "phpMyAdmin",
+   "slug": "phpmyadmin",
+   "category": "Databases",
+   "license": "GPL-2.0",
+   "repository": "https://github.com/phpmyadmin/phpmyadmin",
+   "website": "https://www.phpmyadmin.net",
+   "alternative_to": [
+    "Navicat",
+    "dbForge Studio"
+   ],
+   "description": "Web interface for administering MySQL and MariaDB databases."
+  },
+  {
+   "name": "HeidiSQL",
+   "slug": "heidisql",
+   "category": "Databases",
+   "license": "GPL-2.0",
+   "repository": "https://github.com/HeidiSQL/HeidiSQL",
+   "website": "https://www.heidisql.com",
+   "alternative_to": [
+    "Navicat",
+    "dbForge Studio"
+   ],
+   "description": "Database client for MySQL, MariaDB, PostgreSQL and SQL Server on Windows."
+  },
+  {
+   "name": "SourceHut",
+   "slug": "sourcehut",
+   "category": "Developer Tools",
+   "license": "AGPL-3.0",
+   "repository": "https://git.sr.ht/~sircmpwn/sourcehut",
+   "website": "https://sourcehut.org",
+   "alternative_to": [
+    "GitHub",
+    "Bitbucket"
+   ],
+   "description": "Software development platform with Git, mailing lists and CI, no JavaScript required."
+  },
+  {
+   "name": "DevDocs",
+   "slug": "devdocs",
+   "category": "Developer Tools",
+   "license": "MPL-2.0",
+   "repository": "https://github.com/freeCodeCamp/devdocs",
+   "website": "https://devdocs.io",
+   "alternative_to": [
+    "Dash"
+   ],
+   "description": "API documentation browser combining many languages and libraries in one place."
+  },
+  {
+   "name": "Jupyter",
+   "slug": "jupyter",
+   "category": "Developer Tools",
+   "license": "BSD-3-Clause",
+   "repository": "https://github.com/jupyter/notebook",
+   "website": "https://jupyter.org",
+   "alternative_to": [
+    "Google Colab",
+    "Databricks"
+   ],
+   "description": "Interactive notebooks for code, data analysis and visualisation, shared as documents."
+  },
+  {
+   "name": "Hugo",
+   "slug": "hugo",
+   "category": "Content Management Systems (CMS)",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/gohugoio/hugo",
+   "website": "https://gohugo.io",
+   "alternative_to": [
+    "Webflow",
+    "Squarespace",
+    "WordPress"
+   ],
+   "description": "Static site generator written in Go that builds large websites in milliseconds."
+  },
+  {
+   "name": "Jekyll",
+   "slug": "jekyll",
+   "category": "Content Management Systems (CMS)",
+   "license": "MIT",
+   "repository": "https://github.com/jekyll/jekyll",
+   "website": "https://jekyllrb.com",
+   "alternative_to": [
+    "Webflow",
+    "Squarespace",
+    "WordPress"
+   ],
+   "description": "Static site generator that turns Markdown into blogs and websites, built into GitHub Pages."
+  },
+  {
+   "name": "Astro",
+   "slug": "astro",
+   "category": "Content Management Systems (CMS)",
+   "license": "MIT",
+   "repository": "https://github.com/withastro/astro",
+   "website": "https://astro.build",
+   "alternative_to": [
+    "Webflow",
+    "Squarespace"
+   ],
+   "description": "Web framework for content sites that ships minimal JavaScript by default."
+  },
+  {
+   "name": "MediaWiki",
+   "slug": "mediawiki",
+   "category": "Note Taking & Knowledge Management",
+   "license": "GPL-2.0",
+   "repository": "https://gerrit.wikimedia.org/g/mediawiki/core",
+   "website": "https://www.mediawiki.org",
+   "alternative_to": [
+    "Confluence",
+    "Notion"
+   ],
+   "description": "Wiki software that powers Wikipedia, with templates and extensions."
+  },
+  {
+   "name": "BookStack",
+   "slug": "bookstack",
+   "category": "Note Taking & Knowledge Management",
+   "license": "MIT",
+   "repository": "https://codeberg.org/bookstack/bookstack",
+   "website": "https://www.bookstackapp.com",
+   "alternative_to": [
+    "Confluence",
+    "GitBook",
+    "Notion"
+   ],
+   "description": "Self-hosted wiki and documentation platform organised into books and chapters."
+  },
+  {
+   "name": "Habitica",
+   "slug": "habitica",
+   "category": "Project & Work Management",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/HabitRPG/habitica",
+   "website": "https://habitica.com",
+   "alternative_to": [
+    "Todoist",
+    "Habitify"
+   ],
+   "description": "Gamified habit and task tracker that turns your to-do list into a role-playing game."
+  },
+  {
+   "name": "Framadate",
+   "slug": "framadate",
+   "category": "Scheduling & Event Management",
+   "license": "AGPL-3.0",
+   "repository": "https://git.framasoft.org/framasoft/framadate",
+   "website": "https://framadate.org",
+   "alternative_to": [
+    "Doodle",
+    "Calendly"
+   ],
+   "description": "Poll and appointment scheduling tool from Framasoft, no account needed."
+  },
+  {
+   "name": "GnuCash",
+   "slug": "gnucash",
+   "category": "Finance & Accounting",
+   "license": "GPL-2.0",
+   "repository": "https://github.com/Gnucash/gnucash",
+   "website": "https://gnucash.org",
+   "alternative_to": [
+    "QuickBooks",
+    "Quicken"
+   ],
+   "description": "Double-entry accounting software for personal and small-business finances."
+  },
+  {
+   "name": "HomeBank",
+   "slug": "homebank",
+   "category": "Finance & Accounting",
+   "license": "GPL-2.0",
+   "repository": "https://code.launchpad.net/homebank",
+   "website": "https://www.gethomebank.org",
+   "alternative_to": [
+    "Quicken",
+    "Mint"
+   ],
+   "description": "Personal accounting software with budgets, reports and transaction import."
+  },
+  {
+   "name": "Evolution",
+   "slug": "evolution",
+   "category": "Collaboration & Communication",
+   "license": "LGPL-2.1",
+   "repository": "https://gitlab.gnome.org/GNOME/evolution/",
+   "website": "https://wiki.gnome.org/Apps/Evolution",
+   "alternative_to": [
+    "Microsoft Outlook"
+   ],
+   "description": "Email, calendar and contacts application for the GNOME desktop."
+  },
+  {
+   "name": "FairEmail",
+   "slug": "fairemail",
+   "category": "Collaboration & Communication",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/M66B/FairEmail",
+   "website": "https://email.faircode.eu",
+   "alternative_to": [
+    "Gmail",
+    "Microsoft Outlook"
+   ],
+   "description": "Privacy-focused Android email client supporting many providers with unified inbox."
+  },
+  {
+   "name": "Threema",
+   "slug": "threema",
+   "category": "Collaboration & Communication",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/threema-ch/threema-android",
+   "website": "https://threema.com",
+   "alternative_to": [
+    "WhatsApp",
+    "Telegram"
+   ],
+   "description": "Encrypted messenger from Switzerland that works without a phone number or email."
+  },
+  {
+   "name": "Delta Chat",
+   "slug": "delta-chat",
+   "category": "Collaboration & Communication",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/deltachat/deltachat-android",
+   "website": "https://delta.chat",
+   "alternative_to": [
+    "WhatsApp",
+    "Telegram"
+   ],
+   "description": "Messenger that runs over email infrastructure with end-to-end encryption."
+  },
+  {
+   "name": "Friendica",
+   "slug": "friendica",
+   "category": "Community & Social",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/friendica/friendica",
+   "website": "https://friendi.ca",
+   "alternative_to": [
+    "Facebook"
+   ],
+   "description": "Decentralised social network that federates with Mastodon and other platforms."
+  },
+  {
+   "name": "Pleroma",
+   "slug": "pleroma",
+   "category": "Community & Social",
+   "license": "AGPL-3.0",
+   "repository": "https://git.pleroma.social/pleroma/pleroma",
+   "website": "https://pleroma.social",
+   "alternative_to": [
+    "X (Twitter)"
+   ],
+   "description": "Lightweight federated microblogging server compatible with Mastodon apps."
+  },
+  {
+   "name": "Minds",
+   "slug": "minds",
+   "category": "Community & Social",
+   "license": "AGPL-3.0",
+   "repository": "https://gitlab.com/minds",
+   "website": "https://www.minds.com/",
+   "alternative_to": [
+    "Facebook",
+    "X (Twitter)"
+   ],
+   "description": "Decentralised social network with rewards for creators and open-source apps."
+  },
+  {
+   "name": "PieFed",
+   "slug": "piefed",
+   "category": "Community & Social",
+   "license": "AGPL-3.0",
+   "repository": "https://codeberg.org/rimu/pyfedi",
+   "website": "https://join.piefed.social/",
+   "alternative_to": [
+    "Reddit"
+   ],
+   "description": "Federated link aggregator and discussion platform in the Lemmy and Reddit mould."
+  },
+  {
+   "name": "Liberapay",
+   "slug": "liberapay",
+   "category": "Finance & Accounting",
+   "license": "CC0-1.0",
+   "repository": "https://github.com/liberapay/liberapay.com",
+   "website": "https://liberapay.com",
+   "alternative_to": [
+    "Patreon"
+   ],
+   "description": "Recurring donations platform for creators and projects, run as a non-profit."
+  },
+  {
+   "name": "DuckDuckGo Browser",
+   "slug": "duckduckgo-browser",
+   "category": "Browsers & Extensions",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/duckduckgo/Android",
+   "website": "https://duckduckgo.com/app",
+   "alternative_to": [
+    "Google Chrome",
+    "Safari"
+   ],
+   "description": "Browser with built-in tracker blocking, private search and email protection."
+  },
+  {
+   "name": "Ghostery",
+   "slug": "ghostery",
+   "category": "Browsers & Extensions",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/ghostery/ghostery-extension",
+   "website": "https://www.ghostery.com/ghostery-ad-blocker",
+   "alternative_to": [
+    "AdBlock"
+   ],
+   "description": "Browser extension that blocks ads and trackers and shows who is tracking you."
+  },
+  {
+   "name": "Blokada",
+   "slug": "blokada",
+   "category": "Security & Privacy",
+   "license": "MPL-2.0",
+   "repository": "https://github.com/blokadaorg/blokada",
+   "website": "https://blokada.org",
+   "alternative_to": [
+    "AdBlock",
+    "1Blocker"
+   ],
+   "description": "Ad blocker and privacy app for Android and iOS that works system-wide."
+  },
+  {
+   "name": "Ardour",
+   "slug": "ardour",
+   "category": "Media & Streaming",
+   "license": "GPL-2.0",
+   "repository": "https://github.com/Ardour/ardour",
+   "website": "http://ardour.org/",
+   "alternative_to": [
+    "Pro Tools",
+    "Logic Pro",
+    "FL Studio"
+   ],
+   "description": "Professional digital audio workstation for recording, editing and mixing music."
+  },
+  {
+   "name": "Natron",
+   "slug": "natron",
+   "category": "Photo & Video Editors",
+   "license": "GPL-2.0",
+   "repository": "https://github.com/NatronGitHub/Natron",
+   "website": "https://natrongithub.github.io",
+   "alternative_to": [
+    "Adobe After Effects",
+    "Nuke"
+   ],
+   "description": "Node-based compositing software for visual effects and motion graphics."
+  },
+  {
+   "name": "Synfig Studio",
+   "slug": "synfig-studio",
+   "category": "Photo & Video Editors",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/synfig/synfig",
+   "website": "https://synfig.org",
+   "alternative_to": [
+    "Adobe Animate",
+    "Toon Boom Harmony"
+   ],
+   "description": "2D animation studio using vector graphics and bone-based rigging."
+  },
+  {
+   "name": "OpenToonz",
+   "slug": "opentoonz",
+   "category": "Photo & Video Editors",
+   "license": "BSD-3-Clause",
+   "repository": "https://github.com/opentoonz/opentoonz",
+   "website": "https://opentoonz.github.io/e/",
+   "alternative_to": [
+    "Toon Boom Harmony",
+    "Adobe Animate"
+   ],
+   "description": "2D animation software used in professional anime production."
+  },
+  {
+   "name": "Pixelorama",
+   "slug": "pixelorama",
+   "category": "Photo & Video Editors",
+   "license": "MIT",
+   "repository": "https://github.com/Orama-Interactive/Pixelorama",
+   "website": "https://orama-interactive.itch.io/pixelorama",
+   "alternative_to": [
+    "Aseprite",
+    "Adobe Photoshop"
+   ],
+   "description": "Pixel art editor with animation support, layers and onion skinning."
+  },
+  {
+   "name": "LibreCAD",
+   "slug": "librecad",
+   "category": "Design & Prototyping",
+   "license": "GPL-2.0",
+   "repository": "https://github.com/LibreCAD/LibreCAD",
+   "website": "https://librecad.org",
+   "alternative_to": [
+    "AutoCAD",
+    "DraftSight"
+   ],
+   "description": "2D CAD drafting application for technical drawings, plans and schematics."
+  },
+  {
+   "name": "KiCad",
+   "slug": "kicad",
+   "category": "Design & Prototyping",
+   "license": "GPL-3.0",
+   "repository": "https://gitlab.com/kicad/code",
+   "website": "https://www.kicad.org",
+   "alternative_to": [
+    "Altium Designer",
+    "Eagle"
+   ],
+   "description": "Electronics design suite for schematics, PCB layout and 3D board previews."
+  },
+  {
+   "name": "Pencil Project",
+   "slug": "pencil-project",
+   "category": "Design & Prototyping",
+   "license": "GPL-2.0",
+   "repository": "https://github.com/evolus/pencil",
+   "website": "https://pencil.evolus.vn",
+   "alternative_to": [
+    "Figma",
+    "Balsamiq"
+   ],
+   "description": "GUI prototyping tool for sketching wireframes and interface mockups."
+  },
+  {
+   "name": "Dia",
+   "slug": "dia",
+   "category": "Design & Prototyping",
+   "license": "GPL-2.0",
+   "repository": "https://gitlab.gnome.org/GNOME/dia",
+   "website": "https://wiki.gnome.org/Apps/Dia",
+   "alternative_to": [
+    "Microsoft Visio",
+    "Lucidchart"
+   ],
+   "description": "Diagram editor for flowcharts, network diagrams and UML, inspired by Visio."
+  },
+  {
+   "name": "Freeplane",
+   "slug": "freeplane",
+   "category": "Note Taking & Knowledge Management",
+   "license": "GPL-2.0",
+   "repository": "https://sourceforge.net/projects/freeplane/",
+   "website": "https://docs.freeplane.org",
+   "alternative_to": [
+    "MindMeister",
+    "XMind"
+   ],
+   "description": "Mind mapping application for organising ideas, notes and project plans."
+  },
+  {
+   "name": "TreeSheets",
+   "slug": "treesheets",
+   "category": "Note Taking & Knowledge Management",
+   "license": "Zlib",
+   "repository": "https://github.com/aardappel/treesheets",
+   "website": "http://strlen.com/treesheets",
+   "alternative_to": [
+    "XMind",
+    "MindMeister"
+   ],
+   "description": "Hierarchical spreadsheet and outliner for organising complex information."
+  },
+  {
+   "name": "Manuskript",
+   "slug": "manuskript",
+   "category": "Note Taking & Knowledge Management",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/olivierkes/manuskript/",
+   "website": "http://theologeek.ch/manuskript",
+   "alternative_to": [
+    "Scrivener"
+   ],
+   "description": "Writing tool for novelists with outlining, character sheets and distraction-free editing."
+  },
+  {
+   "name": "LyX",
+   "slug": "lyx",
+   "category": "Office Suites",
+   "license": "GPL-2.0",
+   "repository": "https://www.lyx.org/trac/browser",
+   "website": "https://www.lyx.org",
+   "alternative_to": [
+    "Microsoft Word",
+    "Overleaf"
+   ],
+   "description": "Document processor that uses LaTeX typesetting with a visual editing interface."
+  },
+  {
+   "name": "FocusWriter",
+   "slug": "focuswriter",
+   "category": "Note Taking & Knowledge Management",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/gottcode/focuswriter",
+   "website": "https://gottcode.org/focuswriter/",
+   "alternative_to": [
+    "iA Writer",
+    "Ulysses"
+   ],
+   "description": "Distraction-free writing environment with timers, goals and typewriter sounds."
+  },
+  {
+   "name": "ghostwriter",
+   "slug": "ghostwriter",
+   "category": "Note Taking & Knowledge Management",
+   "license": "GPL-3.0",
+   "repository": "https://invent.kde.org/office/ghostwriter",
+   "website": "https://ghostwriter.kde.org",
+   "alternative_to": [
+    "iA Writer",
+    "Typora"
+   ],
+   "description": "Distraction-free Markdown editor with live preview and export options."
+  },
+  {
+   "name": "QOwnNotes",
+   "slug": "qownnotes",
+   "category": "Note Taking & Knowledge Management",
+   "license": "GPL-2.0",
+   "repository": "https://github.com/pbek/QOwnNotes",
+   "website": "https://www.qownnotes.org",
+   "alternative_to": [
+    "Obsidian",
+    "Evernote"
+   ],
+   "description": "Markdown note-taking app with Nextcloud sync and scripting support."
+  },
+  {
+   "name": "Cryptee",
+   "slug": "cryptee",
+   "category": "Note Taking & Knowledge Management",
+   "license": "MIT",
+   "repository": "https://github.com/cryptee/web-client/",
+   "website": "https://crypt.ee",
+   "alternative_to": [
+    "Evernote",
+    "Notion"
+   ],
+   "description": "Encrypted notes and photo storage designed for privacy and simplicity."
+  },
+  {
+   "name": "ArchiveBox",
+   "slug": "archivebox",
+   "category": "Infrastructure & Operations",
+   "license": "MIT",
+   "repository": "https://github.com/pirate/ArchiveBox",
+   "website": "https://archivebox.io",
+   "alternative_to": [
+    "Wayback Machine"
+   ],
+   "description": "Self-hosted web archiving that saves pages as HTML, PDF, screenshots and more."
+  },
+  {
+   "name": "PrivateBin",
+   "slug": "privatebin",
+   "category": "Developer Tools",
+   "license": "Zlib",
+   "repository": "https://github.com/PrivateBin/PrivateBin",
+   "website": "https://privatebin.info/",
+   "alternative_to": [
+    "Pastebin"
+   ],
+   "description": "Zero-knowledge pastebin where pastes are encrypted in the browser before upload."
+  },
+  {
+   "name": "Tiny Tiny RSS",
+   "slug": "tiny-tiny-rss",
+   "category": "Media & Streaming",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/tt-rss/tt-rss",
+   "website": "https://tt-rss.org",
+   "alternative_to": [
+    "Feedly",
+    "Inoreader"
+   ],
+   "description": "Self-hosted RSS feed reader with filters, labels and a web interface."
+  },
+  {
+   "name": "NetNewsWire",
+   "slug": "netnewswire",
+   "category": "Media & Streaming",
+   "license": "MIT",
+   "repository": "https://github.com/Ranchero-Software/NetNewsWire",
+   "website": "https://netnewswire.com/",
+   "alternative_to": [
+    "Feedly",
+    "Inoreader"
+   ],
+   "description": "RSS reader for Mac and iOS with iCloud and feed service sync."
+  },
+  {
+   "name": "Fluent Reader",
+   "slug": "fluent-reader",
+   "category": "Media & Streaming",
+   "license": "BSD-3-Clause",
+   "repository": "https://github.com/yang991178/fluent-reader",
+   "website": "https://hyliu.me/fluent-reader/",
+   "alternative_to": [
+    "Feedly",
+    "Inoreader"
+   ],
+   "description": "Desktop RSS reader with a modern interface and feed service sync."
+  },
+  {
+   "name": "Pocket Casts",
+   "slug": "pocket-casts",
+   "category": "Media & Streaming",
+   "license": "MPL-2.0",
+   "repository": "https://github.com/Automattic/pocket-casts-android",
+   "website": "https://pocketcasts.com",
+   "alternative_to": [
+    "Apple Podcasts",
+    "Spotify"
+   ],
+   "description": "Podcast player with sync, discovery and playback controls across devices."
+  },
+  {
+   "name": "Strawberry",
+   "slug": "strawberry",
+   "category": "Media & Streaming",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/strawberrymusicplayer/strawberry",
+   "website": "https://www.strawberrymusicplayer.org/",
+   "alternative_to": [
+    "foobar2000",
+    "MusicBee",
+    "iTunes"
+   ],
+   "description": "Music player and collection manager forked from Clementine, with streaming support."
+  },
+  {
+   "name": "Piped",
+   "slug": "piped",
+   "category": "Media & Streaming",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/TeamPiped/Piped",
+   "website": "https://piped.video/",
+   "alternative_to": [
+    "YouTube"
+   ],
+   "description": "Privacy-friendly YouTube frontend with subscriptions and no tracking."
+  },
+  {
+   "name": "exercism",
+   "slug": "exercism",
+   "category": "Education & Learning",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/exercism/website",
+   "website": "https://exercism.org/",
+   "alternative_to": [
+    "Codecademy",
+    "LeetCode"
+   ],
+   "description": "Coding practice platform with mentored exercises in dozens of languages."
+  },
+  {
+   "name": "Scratch",
+   "slug": "scratch",
+   "category": "Education & Learning",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/scratchfoundation/scratch-editor",
+   "website": "https://scratch.mit.edu",
+   "alternative_to": [
+    "Tynker",
+    "Code.org"
+   ],
+   "description": "Block-based programming environment where children create games and animations."
+  },
+  {
+   "name": "Kiwix",
+   "slug": "kiwix",
+   "category": "Education & Learning",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/kiwix/kiwix-lib",
+   "website": "https://www.kiwix.org",
+   "alternative_to": [
+    "Wikipedia"
+   ],
+   "description": "Offline reader for Wikipedia and other knowledge bases without internet."
+  },
+  {
+   "name": "StreetComplete",
+   "slug": "streetcomplete",
+   "category": "Maps & Navigation",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/streetcomplete/StreetComplete",
+   "website": "https://streetcomplete.app",
+   "alternative_to": [
+    "Google Maps"
+   ],
+   "description": "Android app that turns improving OpenStreetMap data into simple quests."
+  },
+  {
+   "name": "Dawarich",
+   "slug": "dawarich",
+   "category": "Maps & Navigation",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/Freika/dawarich",
+   "website": "https://dawarich.app",
+   "alternative_to": [
+    "Life360",
+    "Google Maps"
+   ],
+   "description": "Self-hosted location history tracker that visualises everywhere you have been."
+  },
+  {
+   "name": "TagSpaces",
+   "slug": "tagspaces",
+   "category": "File Management & Sync",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/tagspaces/tagspaces",
+   "website": "https://www.tagspaces.org",
+   "alternative_to": [
+    "Eagle",
+    "DEVONthink"
+   ],
+   "description": "Offline file manager that organises documents with tags stored in file names."
+  },
+  {
+   "name": "OnionShare",
+   "slug": "onionshare",
+   "category": "Security & Privacy",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/micahflee/onionshare",
+   "website": "https://onionshare.org",
+   "alternative_to": [
+    "WeTransfer",
+    "Dropbox"
+   ],
+   "description": "Tool for anonymously sharing files and hosting sites over the Tor network."
+  },
+  {
+   "name": "Send",
+   "slug": "send",
+   "category": "File Management & Sync",
+   "license": "MPL-2.0",
+   "repository": "https://gitlab.com/timvisee/send",
+   "website": "https://send.vis.ee",
+   "alternative_to": [
+    "WeTransfer"
+   ],
+   "description": "Encrypted file sharing service forked from Firefox Send, self-hostable."
+  },
+  {
+   "name": "HomeBox",
+   "slug": "homebox",
+   "category": "ERP & Operations",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/sysadminsmedia/homebox",
+   "website": "https://homebox.software",
+   "alternative_to": [
+    "Sortly"
+   ],
+   "description": "Home inventory system for tracking possessions, warranties, manuals and locations."
+  },
+  {
+   "name": "Remmina",
+   "slug": "remmina",
+   "category": "Infrastructure & Operations",
+   "license": "GPL-2.0",
+   "repository": "https://gitlab.com/Remmina/Remmina",
+   "website": "https://remmina.org",
+   "alternative_to": [
+    "TeamViewer",
+    "Microsoft Remote Desktop"
+   ],
+   "description": "Remote desktop client supporting RDP, VNC, SSH and other protocols."
+  },
+  {
+   "name": "mRemoteNG",
+   "slug": "mremoteng",
+   "category": "Infrastructure & Operations",
+   "license": "GPL-2.0",
+   "repository": "https://github.com/mRemoteNG/mRemoteNG",
+   "website": "https://mremoteng.org",
+   "alternative_to": [
+    "TeamViewer",
+    "Royal TS"
+   ],
+   "description": "Windows remote connections manager for RDP, SSH, VNC and more in tabs."
+  },
+  {
+   "name": "GNU Emacs",
+   "slug": "gnu-emacs",
+   "category": "Developer Tools",
+   "license": "GPL-3.0",
+   "repository": "https://git.savannah.gnu.org/cgit/emacs.git",
+   "website": "https://www.gnu.org/software/emacs",
+   "alternative_to": [
+    "Sublime Text",
+    "Visual Studio Code"
+   ],
+   "description": "Extensible text editor and computing environment with decades of packages."
+  },
+  {
+   "name": "Android Studio",
+   "slug": "android-studio",
+   "category": "Developer Tools",
+   "license": "Apache-2.0",
+   "repository": "https://android.googlesource.com/platform/tools/base",
+   "website": "https://developer.android.com/studio",
+   "alternative_to": [
+    "IntelliJ IDEA"
+   ],
+   "description": "Official IDE for Android development, based on IntelliJ IDEA."
+  },
+  {
+   "name": "VoiceStudio",
+   "slug": "voicestudio",
+   "category": "AI & Machine Learning",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/debpalash/VoiceStudio",
+   "website": "https://voicestudio.sh",
+   "alternative_to": [
+    "ElevenLabs"
+   ],
+   "description": "AI voice studio for text-to-speech, voice cloning and audio editing in the browser."
+  },
+  {
+   "name": "Anubis",
+   "slug": "anubis",
+   "category": "Security & Privacy",
+   "license": "MIT",
+   "repository": "https://github.com/TecharoHQ/anubis",
+   "website": "https://anubis.techaro.lol",
+   "alternative_to": [
+    "Cloudflare",
+    "reCAPTCHA"
+   ],
+   "description": "Proof-of-work bot protection that shields websites from AI scrapers."
+  },
+  {
+   "name": "Psiphon",
+   "slug": "psiphon",
+   "category": "Security & Privacy",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/Psiphon-Labs/psiphon-tunnel-core",
+   "website": "https://www.psiphon.ca",
+   "alternative_to": [
+    "NordVPN",
+    "ExpressVPN"
+   ],
+   "description": "Censorship circumvention tool combining VPN, SSH and proxy technologies."
+  },
+  {
+   "name": "IVPN",
+   "slug": "ivpn",
+   "category": "Security & Privacy",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/ivpn/desktop-app",
+   "website": "https://www.ivpn.net",
+   "alternative_to": [
+    "NordVPN",
+    "ExpressVPN"
+   ],
+   "description": "Privacy-focused VPN with open-source apps and anonymous payment options."
+  },
+  {
+   "name": "NetGuard",
+   "slug": "netguard",
+   "category": "Security & Privacy",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/M66B/NetGuard/",
+   "website": "https://www.netguard.me/",
+   "alternative_to": [
+    "Little Snitch",
+    "GlassWire"
+   ],
+   "description": "No-root Android firewall that controls which apps may access the network."
+  },
+  {
+   "name": "PDFsam",
+   "slug": "pdfsam",
+   "category": "Document Management & E-Signatures",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/torakiki/pdfsam",
+   "website": "https://pdfsam.org",
+   "alternative_to": [
+    "Adobe Acrobat"
+   ],
+   "description": "PDF tool for merging, splitting, rotating and extracting pages."
+  },
+  {
+   "name": "NAPS2",
+   "slug": "naps2",
+   "category": "Document Management & E-Signatures",
+   "license": "GPL-2.0",
+   "repository": "https://github.com/cyanfish/naps2",
+   "website": "http://www.naps2.com",
+   "alternative_to": [
+    "VueScan",
+    "Adobe Acrobat"
+   ],
+   "description": "Document scanning app that turns paper into searchable PDFs with OCR."
+  },
+  {
+   "name": "FontForge",
+   "slug": "fontforge",
+   "category": "Design & Prototyping",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/fontforge/fontforge",
+   "website": "https://fontforge.org",
+   "alternative_to": [
+    "FontLab",
+    "Glyphs"
+   ],
+   "description": "Font editor for creating and modifying typefaces in many font formats."
+  },
+  {
+   "name": "Shutter Encoder",
+   "slug": "shutter-encoder",
+   "category": "Media & Streaming",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/paulpacifico/shutter-encoder",
+   "website": "https://www.shutterencoder.com/",
+   "alternative_to": [
+    "Adobe Media Encoder"
+   ],
+   "description": "Video and audio converter with professional codecs and batch processing."
+  },
+  {
+   "name": "Lichess",
+   "slug": "lichess",
+   "category": "Gaming",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/ornicar/lila",
+   "website": "https://lichess.org",
+   "alternative_to": [
+    "Chess.com"
+   ],
+   "description": "Free chess server with puzzles, analysis, tournaments and no advertising."
+  },
+  {
+   "name": "YaCy",
+   "slug": "yacy",
+   "category": "Search Engines",
+   "license": "GPL-2.0",
+   "repository": "https://github.com/yacy/yacy_search_server",
+   "website": "https://yacy.net",
+   "alternative_to": [
+    "Google Search",
+    "Bing"
+   ],
+   "description": "Peer-to-peer search engine you can run yourself to build your own index."
+  },
+  {
+   "name": "Openverse",
+   "slug": "openverse",
+   "category": "Search Engines",
+   "license": "MIT",
+   "repository": "https://github.com/WordPress/openverse",
+   "website": "https://openverse.org/",
+   "alternative_to": [
+    "Unsplash",
+    "Pexels"
+   ],
+   "description": "Search engine for openly licensed images and audio from across the web."
+  },
+  {
+   "name": "Ferdium",
+   "slug": "ferdium",
+   "category": "Collaboration & Communication",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/ferdium/ferdium-app",
+   "website": "https://ferdium.org",
+   "alternative_to": [
+    "Franz",
+    "Rambox"
+   ],
+   "description": "Desktop app that gathers WhatsApp, Telegram, Slack and many other messengers in one window."
+  },
+  {
+   "name": "Briar",
+   "slug": "briar",
+   "category": "Collaboration & Communication",
+   "license": "GPL-3.0",
+   "repository": "https://code.briarproject.org/briar/briar",
+   "website": "https://briarproject.org",
+   "alternative_to": [
+    "WhatsApp",
+    "Telegram"
+   ],
+   "description": "Peer-to-peer encrypted messenger that works over Tor, Wi-Fi or Bluetooth without servers."
+  },
+  {
+   "name": "Funkwhale",
+   "slug": "funkwhale",
+   "category": "Media & Streaming",
+   "license": "AGPL-3.0",
+   "repository": "https://dev.funkwhale.audio/funkwhale/funkwhale",
+   "website": "https://funkwhale.audio",
+   "alternative_to": [
+    "Spotify",
+    "SoundCloud"
+   ],
+   "description": "Federated music streaming server for your own collection and podcasts."
   }
  ]
 }

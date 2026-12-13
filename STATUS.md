@@ -1,16 +1,15 @@
 # OpenAlternative Clone — STATUS
 
-Last updated: 2026-12-06
+Last updated: 2026-12-12
 
-## Current state (2026-12-06)
-- CATALOGUE: **890 tools** / 33 categories / **1,940 pages** / 1,011 proprietary products (862 from the import + 28 from the R-062 top-up pass, 2026-12-12; upstream sitemap listed 875 at the diff, 20 of 48 candidates were slug variants already carried, nothing deleted). Import history (R-055 + R-056 + R-057): 862 tools / 33 categories / 1,888 pages; 754 of 769 imported tools carry "alternative to" mappings (15 had none on their source pages); distinct proprietary products 80 → **987**. All pushed to GitHub and verified live on bytecommons.pages.dev.
+## Current state (2026-12-12)
+- CATALOGUE: **1,063 tools** / 33 categories / **2,227 pages** / 1,125 proprietary products (890 after the R-062 top-up + 173 from the AlternativeTo pilot import R-066, 2026-12-12: top 1,000 open-source listings screened, 164 already carried, 183 selected, 9 duplicates removed at verification, 1 held stale). Verified ticks 1,063/1,063, zero licence-unknown, stats on 1,017/1,063. Next per user decision: keyword research via Semrush/T4Toolz (hold rule applies), then targeted import waves.
 - HOMEPAGE + CARD REDESIGN DONE (R-058): cards now carry project logos, verified ticks (website+repo+licence checked; all 862 tools since the R-060 licence merge), category icons, and Stars / Last commit / License rows from the projects' own repositories (850/862 verified, fetched 2026-12-07); hover reveals the intro; the "Alternative to" chips row is ALWAYS visible on the card (R-059 fix after the user could not see it — it was hover-only), with designed colour monogram tiles per product; homepage sorts by stars by default with a Sort control, plus alternatives/categories highlight sections. Pushed and verified live.
 - IMPORTED LINK FIX DONE (R-056): all 769 imported tools now carry their real project website + repository URLs (extracted from the source pages; utm params stripped; 25 affiliate-redirect cases use the repository URL). Rebuilt, pushed and verified live.
 - FINAL NAME LOCKED: **ByteCommons** — bytecommons.com (locked by user 2026-12-06, R-048; AltSift was reopened and dropped the same day, R-033). Brand kit built and delivered (R-048); homepage design approved (R-050).
 - Site rebranded (AltSift → ByteCommons) and rebuilt, verified: 205 pages, 0 old-brand traces, 0 dead links (3,568 checked), screenshot QA passed (R-051).
 - GitHub repo renamed by user to https://github.com/dazzlitco/ByteCommons; rebrand PUSHED and read-back verified 2026-12-06 (R-053): main head 9dc90c7dde2703db108bfd55e105890b2265edde. STATUS.md + RECORD_REGISTER.md mirrored at repo root.
 - LIVE ON THE REAL DOMAIN (R-061, 2026-12-12): https://bytecommons.com/ — registered and attached by the user, verified live by Muse; www/http 301 to the https apex. Cloudflare Pages deployment also at https://bytecommons.pages.dev/ (since 2026-12-06, R-054) — set to NO-INDEX via host-based middleware (R-063): X-Robots-Tag noindex/nofollow + disallow-all robots.txt on the pages.dev host and previews; bytecommons.com untouched and the only indexable host. LAUNCH SEO PACK DONE (R-064, 2026-12-12): GSC property + sitemap submitted, Bing Webmaster Tools added (both by the user; Ahrefs Webmaster Tools next on the user's side); GA4 G-4Z0V8WSFQ1 injected site-wide by the builder — verified on all 1,940 pages and live.
-- PENDING: user registers bytecommons.com on Spaceship and attaches it as the Pages custom domain (canonical URLs already point at bytecommons.com — no rebuild needed).
 - The 22-tool OSSAlt draft is largely superseded by the R-055 import (overlapping tools already imported); draft retained for the record.
 
 ## What this is

@@ -48,7 +48,7 @@ CAT_COUNT = {c: sum(1 for t in TOOLS if t["category"] == c) for c in CATS}
 # fallback) into data/github_stats.json. Only verified values are shown;
 # tools without an entry simply render without stars/commit/logo.
 import datetime
-STATS_DATE = "2026-12-07"
+STATS_DATE = "December 2026"
 STATS = {}
 _stats_path = ROOT / "data" / "github_stats.json"
 if _stats_path.exists():
@@ -67,7 +67,7 @@ def rel_time(iso):
         d = datetime.datetime.fromisoformat(iso.replace("Z", "+00:00"))
     except ValueError:
         return ""
-    now = datetime.datetime(2026, 12, 7, tzinfo=datetime.timezone.utc)
+    now = datetime.datetime(2026, 12, 12, tzinfo=datetime.timezone.utc)
     secs = max(0, int((now - d).total_seconds()))
     if secs < 3600: return "just now"
     if secs < 86400:
