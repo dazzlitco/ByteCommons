@@ -382,7 +382,7 @@ q.addEventListener('input',apply);fc.addEventListener('change',apply);fl.addEven
         alts = ", ".join(f'<a href="/alternatives/{ALT_SLUG[a]}/">{esc(a)}</a>' for a in t["alternative_to"])
         title = f"{t['name']}: Open Source Alternative to {', '.join(t['alternative_to'])}" if t["alternative_to"] else f"{t['name']}: Open Source Software"
         body = head(title, t["description"], f"/{t['slug']}/") + header() + f"""
-<div class="card-head" style="margin-top:30px">{logo_box(t)}<h2 class="sec" style="margin:0">{esc(t['name'])}{tick}</h2></div><p class="sub">{esc(t['description'])}</p>
+<div class="card-head" style="margin-top:30px">{logo_box(t)}<h1 class="sec" style="margin:0">{esc(t['name'])}{tick}</h1></div><p class="sub">{esc(t['description'])}</p>
 <p><strong>Category:</strong> <a href="/categories/{t['cat_slug']}/">{esc(t['category'])}</a></p>
 {f"<p><strong>License:</strong> {esc(t['license'])}</p>" if t['license'] else ""}{stars}{commit}
 {f"<p><strong>Alternative to:</strong> {alts}</p>" if t["alternative_to"] else ""}
@@ -396,23 +396,23 @@ q.addEventListener('input',apply);fc.addEventListener('change',apply);fl.addEven
     cat_list = "".join(f'<a href="/categories/{CAT_SLUG[c]}/">{esc(c)}</a>' for c in CATS)
     pages.append(write("categories/index.html",
         head("Open Source Software Categories", "Browse categories of open source software.", "/categories/") + header() +
-        f'<h2 class="sec">Categories</h2><p class="sub">Browse {len(CATS)} categories to find your best open source options.</p><div class="list">{cat_list}</div>' + footer()))
+        f'<h1 class="sec">Open Source Software Categories</h1><p class="sub">Browse {len(CATS)} categories to find your best open source options.</p><div class="list">{cat_list}</div>' + footer()))
     for c in CATS:
         ts = [t for t in TOOLS if t["category"] == c]
         body = head(f"Best Open Source {c} Software", f"Open source {c} tools and alternatives.", f"/categories/{CAT_SLUG[c]}/") + header() + \
-            f'<h2 class="sec">{esc(c)}</h2><p class="sub">{len(ts)} open source tools in this category.</p><section class="grid">' + \
+            f'<h1 class="sec">Best Open Source {esc(c)} Software</h1><p class="sub">{len(ts)} open source tools in this category.</p><section class="grid">' + \
             "\n".join(card(t) for t in ts) + "</section>" + footer()
         pages.append(write(f"categories/{CAT_SLUG[c]}/index.html", body))
 
     # ---------- Alternatives ----------
     alt_list = "".join(f'<a href="/alternatives/{ALT_SLUG[a]}/">{esc(a)} alternatives ({sum(1 for t in TOOLS if a in t["alternative_to"])})</a>' for a in ALTS)
     pages.append(write("alternatives/index.html",
-        head("Open Source Software Alternatives", "Find open source alternatives to popular proprietary software.", "/alternatives/") + header() +
-        f'<h2 class="sec">Alternatives to popular software</h2><p class="sub">{len(ALTS)} proprietary products covered.</p><div class="list">{alt_list}</div>' + footer()))
+        head("Open Source Alternatives to Popular Software", "Find open source alternatives to popular proprietary software.", "/alternatives/") + header() +
+        f'<h1 class="sec">Open Source Alternatives to Popular Software</h1><p class="sub">{len(ALTS)} proprietary products covered.</p><div class="list">{alt_list}</div>' + footer()))
     for a in ALTS:
         ts = [t for t in TOOLS if a in t["alternative_to"]]
-        body = head(f"Open Source Alternatives to {a}", f"The best open source alternatives to {a}.", f"/alternatives/{ALT_SLUG[a]}/") + header() + \
-            f'<h2 class="sec">Open source alternatives to {esc(a)}</h2><p class="sub">{len(ts)} open source alternative{"s" if len(ts)!=1 else ""} to {esc(a)}.</p><section class="grid">' + \
+        body = head(f"{a} Alternatives: Best Open Source Options", f"The best {a} alternatives: {len(ts)} open source option{"s" if len(ts)!=1 else ""} to replace {a}, with licences, stars and last-commit data.", f"/alternatives/{ALT_SLUG[a]}/") + header() + \
+            f'<h1 class="sec">{esc(a)} Alternatives</h1><p class="sub">{len(ts)} open source alternative{"s" if len(ts)!=1 else ""} to {esc(a)}.</p><section class="grid">' + \
             "\n".join(card(t) for t in ts) + "</section>" + footer()
         pages.append(write(f"alternatives/{ALT_SLUG[a]}/index.html", body))
 
@@ -420,7 +420,7 @@ q.addEventListener('input',apply);fc.addEventListener('change',apply);fl.addEven
     action = FORM_ENDPOINT if FORM_ENDPOINT else f"mailto:{EMAIL}"
     form_note = "" if FORM_ENDPOINT else '<div class="note">Submissions are currently received by email while the form endpoint is being configured.</div>'
     submit = head("Submit a Tool", "Submit an open source tool for listing.", "/submit/") + header() + f"""
-<h2 class="sec">Submit a tool</h2><p class="sub">Only genuinely open source projects are listed. Free submissions join the review queue; paid packages skip it.</p>{form_note}
+<h1 class="sec">Submit a tool</h1><p class="sub">Only genuinely open source projects are listed. Free submissions join the review queue; paid packages skip it.</p>{form_note}
 <form class="sub" method="post" action="{esc(action)}" enctype="text/plain">
 <label>Tool name<input name="name" required></label>
 <label>Website URL<input name="website" type="url" required></label>
@@ -438,7 +438,7 @@ q.addEventListener('input',apply);fc.addEventListener('change',apply);fl.addEven
 
     # ---------- Advertise ----------
     adv = head("Advertise", "Advertise to developers, tech leaders and founders looking for open source tools.", "/advertise/") + header() + f"""
-<h2 class="sec">Advertise on {esc(NAME)}</h2>
+<h1 class="sec">Advertise on {esc(NAME)}</h1>
 <p class="sub">Reach developers, tech leaders and founders who are actively comparing open source tools to adopt. People come here to replace software they already use, so they are ready to try new tools. This is a new directory — we do not publish traffic figures we cannot back up; ask us for our latest analytics before booking.</p>
 <table class="price"><tr><th>Tier</th><th>Price</th><th>Placements</th></tr>
 <tr><td><strong>Silver</strong></td><td>$147/month</td><td>Your ad rotates across every page of the site.</td></tr>
@@ -453,7 +453,7 @@ q.addEventListener('input',apply);fc.addEventListener('change',apply);fl.addEven
 
     # ---------- About ----------
     about = head("About", f"What {NAME} is and how it works.", "/about/") + header() + f"""
-<h2 class="sec">About {esc(NAME)}</h2>
+<h1 class="sec">About {esc(NAME)}</h1>
 <p>{esc(NAME)} is a community-driven list of <strong>open source alternatives to proprietary software</strong> and applications. Our goal is to be a useful first stop when you are looking for an open source service to replace a tool you already pay for.</p>
 <p>ByteCommons is a new directory, built in the open. We do not publish invented history, testimonials or traffic numbers — the listings and the data behind them are the whole story.</p>
 <h2 class="sec">How rankings work</h2>
