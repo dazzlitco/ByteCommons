@@ -1,5 +1,5 @@
 {
- "data_date": "2026-12-13",
+ "data_date": "2026-12-14",
  "tools": [
   {
    "name": "Ollama",
@@ -17156,7 +17156,7 @@
    "alternative_to": [
     "Atlassian Confluence"
    ],
-   "description": "Simple, versatile wiki that stores pages as plain text files \u2014 no database needed."
+   "description": "Simple, versatile wiki that stores pages as plain text files — no database needed."
   },
   {
    "name": "Dolibarr",
@@ -21011,6 +21011,25 @@
     "Adobe Acrobat"
    ],
    "description": "Open-source PDF reader and editor written from scratch in pure Rust."
+  },
+  {
+   "name": "Nuphos",
+   "slug": "nuphos",
+   "category": "AI & Machine Learning",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/nuphos/nuphos",
+   "website": "https://nuphos.ai",
+   "alternative_to": [
+    "Grok Bot",
+    "OpenAI Dots",
+    "Claude Duet",
+    "Squad",
+    "Turnstone",
+    "Dust",
+    "Viktor",
+    "Tasklet"
+   ],
+   "description": "Team workspace for always-on AI agents that run on your own Claude Code or Codex subscription, in shared chats teammates can join and steer together."
   }
  ]
 }
