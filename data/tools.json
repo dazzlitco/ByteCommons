@@ -288,7 +288,14 @@
    "website": "https://www.rocket.chat",
    "alternative_to": [
     "Slack",
-    "Microsoft Teams"
+    "Microsoft Teams",
+    "Discord",
+    "Skype",
+    "Chanty",
+    "Twist",
+    "Guilded",
+    "Pumble",
+    "Zoho Cliq"
    ],
    "description": "Team chat with channels, video calls and omnichannel customer messaging, self-hosted."
   },
@@ -326,7 +333,9 @@
    "website": "https://jitsi.org",
    "alternative_to": [
     "Zoom",
-    "Google Meet"
+    "Google Meet",
+    "Microsoft Teams",
+    "Webex"
    ],
    "description": "Video conferencing that runs in the browser, with no account needed for participants."
   },
@@ -708,7 +717,11 @@
    "website": "https://actualbudget.org",
    "alternative_to": [
     "YNAB",
-    "Mint"
+    "Mint",
+    "Monarch Money",
+    "Rocket Money",
+    "Copilot Money",
+    "PocketGuard"
    ],
    "description": "A fast, local-first budgeting app based on envelope budgeting, with optional sync."
   },
@@ -922,7 +935,12 @@
    "website": "https://www.onlyoffice.com",
    "alternative_to": [
     "Microsoft Office",
-    "Google Docs"
+    "Google Docs",
+    "Microsoft 365",
+    "Google Workspace",
+    "Superhuman Docs",
+    "Microsoft PowerPoint",
+    "Zoho"
    ],
    "description": "Online document editors for text, spreadsheets and presentations, for teams to self-host."
   },
@@ -4812,21 +4830,6 @@
    "description": "Low-latency code-pairing made by developers."
   },
   {
-   "name": "Jitsi",
-   "slug": "jitsi",
-   "category": "Collaboration & Communication",
-   "license": "Apache-2.0",
-   "repository": "https://github.com/jitsi/jitsi-meet",
-   "website": "https://jitsi.org",
-   "alternative_to": [
-    "Microsoft Teams",
-    "Zoom",
-    "Google Meet",
-    "Webex"
-   ],
-   "description": "Private, secure video calls with no account needed."
-  },
-  {
    "name": "Mezon",
    "slug": "mezon",
    "category": "Collaboration & Communication",
@@ -4858,26 +4861,6 @@
     "Pumble"
    ],
    "description": "Serverless team chat over Tor, no phone number needed."
-  },
-  {
-   "name": "Rocket.Chat",
-   "slug": "rocket-chat",
-   "category": "Collaboration & Communication",
-   "license": "MIT",
-   "repository": "https://github.com/rocketchat/rocket.chat",
-   "website": "https://rocket.chat",
-   "alternative_to": [
-    "Microsoft Teams",
-    "Discord",
-    "Slack",
-    "Skype",
-    "Chanty",
-    "Twist",
-    "Guilded",
-    "Pumble",
-    "Zoho Cliq"
-   ],
-   "description": "Self-hosted team messaging with voice, video, and AI."
   },
   {
    "name": "Stoat",
@@ -5715,7 +5698,7 @@
    "website": "https://fumadocs.dev",
    "alternative_to": [
     "Mintlify",
-    "Gitbook"
+    "GitBook"
    ],
    "description": "Build beautiful documentation sites with Next.js."
   },
@@ -5774,7 +5757,7 @@
    "website": "https://vrite.io",
    "alternative_to": [
     "Mintlify",
-    "Gitbook"
+    "GitBook"
    ],
    "description": "Collaborative content creation for technical teams."
   },
@@ -5804,7 +5787,7 @@
    "website": "https://xyd.dev",
    "alternative_to": [
     "Mintlify",
-    "Gitbook"
+    "GitBook"
    ],
    "description": "Transform documentation with developer-focused simplicity."
   },
@@ -8246,7 +8229,9 @@
     "Bugbot",
     "CodeAnt AI",
     "Korbit",
-    "Qodo"
+    "Qodo",
+    "GitHub Copilot",
+    "Cursor"
    ],
    "description": "Open-source coding agent for your IDE and terminal."
   },
@@ -8774,7 +8759,7 @@
    "website": "https://forgejo.org",
    "alternative_to": [
     "GitHub",
-    "BitBucket"
+    "Bitbucket"
    ],
    "description": "Self-hosted Git forge that's lightweight and secure."
   },
@@ -8817,7 +8802,7 @@
    "website": "https://gogs.io",
    "alternative_to": [
     "GitHub",
-    "BitBucket"
+    "Bitbucket"
    ],
    "description": "Self-hosted Git service that's lightweight and easy to install."
   },
@@ -9374,25 +9359,6 @@
     "Azure Durable Functions"
    ],
    "description": "Build resilient applications with durable execution workflows."
-  },
-  {
-   "name": "Trigger",
-   "slug": "trigger",
-   "category": "Infrastructure & Operations",
-   "license": "Apache-2.0",
-   "repository": "https://github.com/triggerdotdev/trigger.dev",
-   "website": "https://trigger.dev",
-   "alternative_to": [
-    "Make",
-    "Airplane",
-    "Amazon Bedrock AgentCore",
-    "Amazon SQS",
-    "Azure Durable Functions",
-    "Zapier",
-    "Pipedream",
-    "Fastgen"
-   ],
-   "description": "Run long-running AI tasks without timeouts or servers."
   },
   {
    "name": "BlinkDisk",
@@ -9999,7 +9965,8 @@
     "Coralogix",
     "Rollbar",
     "LogRocket",
-    "Raygun"
+    "Raygun",
+    "Sentry"
    ],
    "description": "Real-time observability for modern web applications."
   },
@@ -11724,22 +11691,6 @@
    "description": "A spreadsheet engine you can embed, self-host, or run in the browser."
   },
   {
-   "name": "ONLYOFFICE Docs",
-   "slug": "onlyoffice-docs",
-   "category": "Office Suites",
-   "license": "AGPL-3.0",
-   "repository": "https://github.com/onlyoffice/documentserver",
-   "website": "https://github.com/onlyoffice/documentserver",
-   "alternative_to": [
-    "Microsoft 365",
-    "Google Workspace",
-    "Superhuman Docs",
-    "Microsoft PowerPoint",
-    "Zoho"
-   ],
-   "description": "Complete office suite for documents, spreadsheets & more."
-  },
-  {
    "name": "Bulwark Mail",
    "slug": "bulwark-mail",
    "category": "Collaboration & Communication",
@@ -13034,23 +12985,6 @@
    "description": "Create beautiful images of your code."
   },
   {
-   "name": "Actual",
-   "slug": "actual",
-   "category": "Finance & Accounting",
-   "license": "MIT",
-   "repository": "https://github.com/actualbudget/actual",
-   "website": "https://actualbudget.org",
-   "alternative_to": [
-    "YNAB",
-    "Monarch Money",
-    "Rocket Money",
-    "Copilot Money",
-    "Mint",
-    "PocketGuard"
-   ],
-   "description": "Local-first envelope budgeting with full data ownership."
-  },
-  {
    "name": "Ghostfolio",
    "slug": "ghostfolio",
    "category": "Finance & Accounting",
@@ -14049,7 +13983,7 @@
     "Ideogram",
     "DALL-E",
     "Midjourney",
-    "Leonardo.Ai"
+    "Leonardo AI"
    ],
    "description": "Node-based interface and backend for running diffusion models locally."
   },
@@ -16156,7 +16090,7 @@
    "website": "https://wiki.gnome.org/Apps/Dia",
    "alternative_to": [
     "Microsoft Visio",
-    "Lucidchart"
+    "LucidChart"
    ],
    "description": "Diagram editor for flowcharts, network diagrams and UML, inspired by Visio."
   },
@@ -17156,7 +17090,7 @@
    "alternative_to": [
     "Atlassian Confluence"
    ],
-   "description": "Simple, versatile wiki that stores pages as plain text files — no database needed."
+   "description": "Simple, versatile wiki that stores pages as plain text files \u2014 no database needed."
   },
   {
    "name": "Dolibarr",
@@ -17269,7 +17203,7 @@
    "repository": "https://github.com/tone-row/flowchart-fun",
    "website": "https://flowchart.fun/",
    "alternative_to": [
-    "Lucidchart"
+    "LucidChart"
    ],
    "description": "Text-to-flowchart tool that turns indented notes into diagrams instantly."
   },
@@ -19319,7 +19253,7 @@
    "alternative_to": [
     "SqlDBM",
     "Redgate Data Modeler",
-    "Lucidchart"
+    "LucidChart"
    ],
    "description": "Database diagram editor that visualises schemas and exports SQL."
   },
@@ -20941,22 +20875,17 @@
    "website": "https://trigger.dev/",
    "alternative_to": [
     "Inngest",
-    "Temporal Cloud"
+    "Temporal Cloud",
+    "Make",
+    "Airplane",
+    "Amazon Bedrock AgentCore",
+    "Amazon SQS",
+    "Azure Durable Functions",
+    "Zapier",
+    "Pipedream",
+    "Fastgen"
    ],
    "description": "Background-jobs platform for TypeScript with durable workflows, retries and scheduling."
-  },
-  {
-   "name": "Continue",
-   "slug": "continue",
-   "category": "Developer Tools",
-   "license": "Apache-2.0",
-   "repository": "https://github.com/continuedev/continue",
-   "website": "https://continue.dev/",
-   "alternative_to": [
-    "GitHub Copilot",
-    "Cursor"
-   ],
-   "description": "Open-source AI code assistant for VS Code and JetBrains with any model."
   },
   {
    "name": "Kill Bill",
@@ -20971,20 +20900,6 @@
     "Zuora"
    ],
    "description": "Subscription billing and payments platform for complex pricing models."
-  },
-  {
-   "name": "Highlight",
-   "slug": "highlight",
-   "category": "Developer Tools",
-   "license": "Apache-2.0",
-   "repository": "https://github.com/highlight/highlight",
-   "website": "https://highlight.io/",
-   "alternative_to": [
-    "Sentry",
-    "LogRocket",
-    "Datadog"
-   ],
-   "description": "Full-stack observability with session replay, errors, logs and traces."
   },
   {
    "name": "SeaweedFS",

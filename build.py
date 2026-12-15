@@ -39,6 +39,11 @@ CATS = sorted({t["category"] for t in TOOLS})
 CAT_SLUG = {c: slugify(c) for c in CATS}
 ALTS = sorted({a for t in TOOLS for a in t["alternative_to"]})
 ALT_SLUG = {a: slugify(a) for a in ALTS}
+# Duplicate guard (R-076): duplicate tool slugs or product-spelling variants
+# silently overwrite pages, so fail the build instead of shipping them.
+assert len({t["slug"] for t in TOOLS}) == len(TOOLS), "duplicate tool slugs in tools.json"
+assert len(set(ALT_SLUG.values())) == len(ALTS), "product spelling variants collide on one slug"
+assert len(set(CAT_SLUG.values())) == len(CATS), "category slug collision"
 LICENSES = sorted({t["license"] for t in TOOLS if t["license"]})
 ALT_COUNT = {a: sum(1 for t in TOOLS if a in t["alternative_to"]) for a in ALTS}
 CAT_COUNT = {c: sum(1 for t in TOOLS if t["category"] == c) for c in CATS}
@@ -461,6 +466,20 @@ q.addEventListener('input',apply);fc.addEventListener('change',apply);fl.addEven
 <h2 class="sec">Which repositories are supported?</h2>
 <p>Projects hosted on public code hosts such as GitHub and GitLab can be submitted via the <a href="/submit/">submit page</a>. Every submission is reviewed to confirm the project is genuinely open source.</p>""" + footer()
     pages.append(write("about/index.html", about))
+
+    # ---------- merged-duplicate redirects (R-076) ----------
+    # Slugs removed by duplicate merges keep a redirect stub so old URLs
+    # (and stale copies in the repo, which push cannot delete) land on the
+    # canonical page instead of a duplicate listing. Not in sitemap.
+    for old, new in [("rocket-chat", "rocketchat"), ("jitsi", "jitsi-meet"),
+                     ("actual", "actual-budget"), ("onlyoffice-docs", "onlyoffice"),
+                     ("trigger", "trigger-dev")]:
+        write(f"{old}/index.html",
+              f'<!DOCTYPE html><html><head><meta charset="utf-8">'
+              f'<link rel="canonical" href="{URL}/{new}/">'
+              f'<meta http-equiv="refresh" content="0; url=/{new}/">'
+              f'<title>Redirecting | {esc(NAME)}</title></head>'
+              f'<body><p>Moved to <a href="/{new}/">{URL}/{new}/</a>.</p></body></html>')
 
     # ---------- sitemap + robots ----------
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']

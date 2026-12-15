@@ -1478,11 +1478,6 @@
   "pushed_at": "2026-11-09T17:28:37.000Z",
   "icon_url": "https://github.com/gethopp.png"
  },
- "jitsi": {
-  "stars": 30317,
-  "pushed_at": "2026-11-27T09:07:51.000Z",
-  "icon_url": "https://github.com/jitsi.png"
- },
  "mezon": {
   "stars": 2034,
   "pushed_at": "2026-12-01T22:50:46.000Z",
@@ -1492,11 +1487,6 @@
   "stars": 2658,
   "pushed_at": "2026-10-27T09:14:11.000Z",
   "icon_url": "https://github.com/TryQuiet.png"
- },
- "rocket-chat": {
-  "stars": 46597,
-  "pushed_at": "2026-12-03T13:21:02.000Z",
-  "icon_url": "https://github.com/RocketChat.png"
  },
  "stoat": {
   "stars": 3509,
@@ -2871,11 +2861,6 @@
   "pushed_at": "2026-12-06T12:21:52.000Z",
   "icon_url": "https://github.com/temporalio.png"
  },
- "trigger": {
-  "stars": 16868,
-  "pushed_at": "2026-12-03T13:27:16.000Z",
-  "icon_url": "https://github.com/triggerdotdev.png"
- },
  "blinkdisk": {
   "stars": 195,
   "pushed_at": "2026-11-22T16:38:55.000Z",
@@ -3584,11 +3569,6 @@
   "pushed_at": "2026-11-29T21:54:43.000Z",
   "icon_url": "https://github.com/ironcalc.png"
  },
- "onlyoffice-docs": {
-  "stars": 7189,
-  "pushed_at": "2026-11-13T11:49:08.000Z",
-  "icon_url": "https://github.com/ONLYOFFICE.png"
- },
  "bulwark-mail": {
   "stars": 1577,
   "pushed_at": "2026-11-29T15:13:26.000Z",
@@ -3970,11 +3950,6 @@
   "stars": 2363,
   "pushed_at": "2026-10-15T09:12:14.000Z",
   "icon_url": "https://github.com/raycast.png"
- },
- "actual": {
-  "stars": 30688,
-  "pushed_at": "2026-12-05T07:30:35.000Z",
-  "icon_url": "https://github.com/actualbudget.png"
  },
  "ghostfolio": {
   "stars": 9806,
