@@ -261,7 +261,7 @@ def head(title, description, path=""):
 def header():
     return f"""<header class="site"><div class="wrap nav">
 <a class="logo" href="/">{mark_svg(36)}{esc(NAME)}</a>
-<nav><a href="/categories/">Categories</a><a href="/alternatives/">Alternatives</a>
+<nav><a href="/categories/">Categories</a><a href="/alternatives/">Alternatives</a><a href="/blog/">Blog</a>
 <a href="/advertise/">Advertise</a><a href="/about/">About</a></nav>
 <a class="btn" href="/submit/">Submit a tool</a></div></header><main class="wrap">"""
 
@@ -466,6 +466,28 @@ q.addEventListener('input',apply);fc.addEventListener('change',apply);fl.addEven
 <h2 class="sec">Which repositories are supported?</h2>
 <p>Projects hosted on public code hosts such as GitHub and GitLab can be submitted via the <a href="/submit/">submit page</a>. Every submission is reviewed to confirm the project is genuinely open source.</p>""" + footer()
     pages.append(write("about/index.html", about))
+
+    # ---------- Blog (Wave 1, R-077) ----------
+    from blog_posts import POSTS
+    by_slug = {t["slug"]: t for t in TOOLS}
+    blog_list = "".join(
+        f'<a href="/blog/{p["slug"]}/">{esc(p["title"])}</a>' for p in POSTS)
+    pages.append(write("blog/index.html",
+        head("Blog: Open Source Alternatives Guides",
+             "Guides to the best open source alternatives — note taking, Notion, Airtable, Figma, Discord, YouTube and more, with verified licences and activity.",
+             "/blog/") + header() +
+        f'<h1 class="sec">ByteCommons Blog</h1><p class="sub">Guides to open source alternatives, built from the verified directory data.</p><div class="list">{blog_list}</div>' + footer()))
+    for p in POSTS:
+        picks_html = "\n".join(card(by_slug[s]) for s in p["picks"])
+        body_html = "".join(f'<h2 class="sec">{esc(h)}</h2><p>{esc(t)}</p>' for h, t in p["body"])
+        faq_html = "".join(f'<p><strong>{esc(q)}</strong><br>{esc(a)}</p>' for q, a in p["faq"])
+        links_html = " · ".join(f'<a href="{esc(u)}">{esc(n)}</a>' for n, u in p["links"])
+        pages.append(write(f"blog/{p['slug']}/index.html",
+            head(p["title"], p["desc"], f"/blog/{p['slug']}/") + header() +
+            f'<h1 class="sec">{esc(p["title"])}</h1><p class="sub">{esc(p["intro"])}</p>'
+            f'<section class="grid">{picks_html}</section>{body_html}'
+            f'<h2 class="sec">Questions, answered</h2>{faq_html}'
+            f'<p>Keep exploring: {links_html}</p>' + footer()))
 
     # ---------- merged-duplicate redirects (R-076) ----------
     # Slugs removed by duplicate merges keep a redirect stub so old URLs
