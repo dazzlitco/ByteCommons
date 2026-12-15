@@ -1,5 +1,5 @@
 {
- "data_date": "2026-12-14",
+ "data_date": "2026-12-15",
  "tools": [
   {
    "name": "Ollama",
@@ -17090,7 +17090,7 @@
    "alternative_to": [
     "Atlassian Confluence"
    ],
-   "description": "Simple, versatile wiki that stores pages as plain text files \u2014 no database needed."
+   "description": "Simple, versatile wiki that stores pages as plain text files — no database needed."
   },
   {
    "name": "Dolibarr",
@@ -20945,6 +20945,22 @@
     "Tasklet"
    ],
    "description": "Team workspace for always-on AI agents that run on your own Claude Code or Codex subscription, in shared chats teammates can join and steer together."
+  },
+  {
+   "name": "Curbox",
+   "slug": "curbox",
+   "category": "Project & Work Management",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/curbox-app/curbox-android",
+   "website": "https://curbox.app",
+   "alternative_to": [
+    "StayFree",
+    "Freedom",
+    "Opal",
+    "one sec",
+    "Forest"
+   ],
+   "description": "Free open-source app and website blocker for Android to help manage screen time."
   }
  ]
 }
