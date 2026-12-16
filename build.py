@@ -347,7 +347,16 @@ def main():
     # ---------- Homepage ----------
     chips = "".join(f'<a class="chip" href="/categories/{CAT_SLUG[c]}/">{esc(c)} ({sum(1 for t in TOOLS if t["category"]==c)})</a>' for c in CATS)
     by_stars = sorted(TOOLS, key=lambda x: (-(x["stars"] or 0), x["name"].lower()))
-    cards = "\n".join(card(t) for t in by_stars)
+    # Homepage weight control: first 240 cards inline; rest in JSON shards
+    # loaded by JS (homepage HTML alone exceeded push/hosting limits at 1,832 tools).
+    INLINE = 240
+    cards = "\n".join(card(t) for t in by_stars[:INLINE])
+    rest = [card(t) for t in by_stars[INLINE:]]
+    shard_names = []
+    for i in range(0, len(rest), 200):
+        name = f"cards-{i // 200 + 1}.json"
+        (OUT / name).write_text(json.dumps(rest[i:i + 200]), encoding="utf-8")
+        shard_names.append(name)
     cat_opts = "".join(f'<option value="{CAT_SLUG[c]}">{esc(c)}</option>' for c in CATS)
     lic_opts = "".join(f'<option value="{esc(l)}">{esc(l)}</option>' for l in LICENSES)
     # "Alternatives people look for" — top products by number of open alternatives
@@ -367,11 +376,14 @@ def main():
         cat_cards += (f'<a class="mini-card" href="/categories/{CAT_SLUG[c]}/"><h3>{cat_icon(c)}{esc(c)}</h3>'
                       f'<span class="mini-logos">{logos}</span><span class="cnt">{cnt} tools</span></a>')
     js = """<script>
-const q=document.getElementById('q'),fc=document.getElementById('fc'),fl=document.getElementById('fl'),fs=document.getElementById('fs'),grid=document.getElementById('grid'),cards=[...document.querySelectorAll('.card')],n=document.getElementById('nores');
+const q=document.getElementById('q'),fc=document.getElementById('fc'),fl=document.getElementById('fl'),fs=document.getElementById('fs'),grid=document.getElementById('grid'),let cards=[...document.querySelectorAll('.card')],n=document.getElementById('nores');
 function apply(){const s=q.value.toLowerCase();let v=0;cards.forEach(c=>{const ok=(!s||c.dataset.name.includes(s)||c.dataset.alt.includes(s))&&(!fc.value||c.dataset.cat===fc.value)&&(!fl.value||c.dataset.license===fl.value);c.style.display=ok?'':'none';if(ok)v++});n.style.display=v?'none':'block'}
 function sort(){const m=fs.value;const arr=[...cards];arr.sort((a,b)=>{if(m==='stars')return b.dataset.stars-a.dataset.stars;if(m==='commit')return (b.dataset.commit||'').localeCompare(a.dataset.commit||'');if(m==='az')return a.dataset.name.localeCompare(b.dataset.name);if(m==='za')return b.dataset.name.localeCompare(a.dataset.name);return 0});arr.forEach(c=>grid.appendChild(c))}
 q.addEventListener('input',apply);fc.addEventListener('change',apply);fl.addEventListener('change',apply);fs.addEventListener('change',sort);
+const SHARDS=__SHARDS__;
+Promise.all(SHARDS.map(u=>fetch(u).then(r=>r.json()))).then(parts=>{const html=parts.flat().join('');grid.insertAdjacentHTML('beforeend',html);cards=[...document.querySelectorAll('.card')];sort();apply()}).catch(()=>{});
 </script>"""
+    js = js.replace("__SHARDS__", json.dumps(["/" + n for n in shard_names]))
     home = head(NAME + " — " + TAGLINE, DESC, "/") + header() + f"""
 <section class="hero"><h1>Find your <em>open</em> alternative.</h1><p>{esc(DESC)} Browse {len(TOOLS)} tools across {len(CATS)} categories, or search for a replacement for the software you already use.</p>
 <div class="searchbox"><input id="q" type="search" placeholder="Search tools, or a product to replace (e.g. Notion)…" aria-label="Search tools"></div>
