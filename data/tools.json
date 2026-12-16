@@ -24280,6 +24280,573 @@
    "website": "https://www.accent.reviews",
    "alternative_to": [],
    "description": "The first developer-oriented translation tool. True asynchronous flow between translators and your team."
+  },
+  {
+   "name": "GoModel",
+   "slug": "gomodel",
+   "category": "AI & Machine Learning",
+   "license": "MIT",
+   "repository": "https://github.com/ENTERPILOT/GoModel",
+   "website": "https://gomodel.enterpilot.io/",
+   "alternative_to": [
+    "ChatGPT"
+   ],
+   "description": "AI gateway / AI control plane / AI proxy written in Go. Unified OpenAI-compatible and Anthropic-compatible API for OpenAI, Anthropic, Gemini, Groq, xAI, Ollama, vLLM and more. A LiteLLM alternative with\u2026"
+  },
+  {
+   "name": "CookCLI",
+   "slug": "cookcli",
+   "category": "Note Taking & Knowledge Management",
+   "license": "MIT",
+   "repository": "https://github.com/cooklang/CookCLI",
+   "website": "https://cooklang.org/cli/",
+   "alternative_to": [],
+   "description": "Recipe Management CLI + embedded web-server in one binary."
+  },
+  {
+   "name": "Galene",
+   "slug": "galene",
+   "category": "Collaboration & Communication",
+   "license": "MIT",
+   "repository": "https://github.com/jech/galene",
+   "website": "https://galene.org",
+   "alternative_to": [
+    "Zoom",
+    "Google Meet"
+   ],
+   "description": "The Gal\u00e8ne videoconference server."
+  },
+  {
+   "name": "Meelo",
+   "slug": "meelo",
+   "category": "Media & Streaming",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/Arthi-chaud/Meelo",
+   "website": "https://github.com/Arthi-chaud/Meelo",
+   "alternative_to": [
+    "Plex",
+    "Netflix"
+   ],
+   "description": "Self-hosted Music Server. Focused on metadata integration & UI."
+  },
+  {
+   "name": "Cronmaster",
+   "slug": "cronmaster",
+   "category": "Automation",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/fccview/cronmaster",
+   "website": "https://github.com/fccview/cronmaster",
+   "alternative_to": [
+    "Zapier"
+   ],
+   "description": "Cronjob management UI with human readable syntax, live logging and log history for your cronjobs."
+  },
+  {
+   "name": "\u00b5Task",
+   "slug": "task",
+   "category": "Automation",
+   "license": "BSD-3-Clause",
+   "repository": "https://github.com/ovh/utask",
+   "website": "https://github.com/ovh/utask",
+   "alternative_to": [
+    "Zapier"
+   ],
+   "description": "\u039cTask is an automation engine that models and executes business processes declared in yaml."
+  },
+  {
+   "name": "MODX",
+   "slug": "modx",
+   "category": "Content Management Systems (CMS)",
+   "license": "GPL-2.0",
+   "repository": "https://github.com/modxcms/revolution",
+   "website": "https://modx.com/",
+   "alternative_to": [
+    "WordPress"
+   ],
+   "description": "MODX Revolution - Content Management Framework."
+  },
+  {
+   "name": "Gerbera",
+   "slug": "gerbera",
+   "category": "Media & Streaming",
+   "license": "GPL-2.0",
+   "repository": "https://github.com/gerbera/gerbera",
+   "website": "https://gerbera.io",
+   "alternative_to": [
+    "Plex",
+    "Netflix"
+   ],
+   "description": "UPnP Media Server for 2026: Stream your digital media through your home network and consume it on all kinds of UPnP supporting devices."
+  },
+  {
+   "name": "multi-scrobbler",
+   "slug": "multi-scrobbler",
+   "category": "Media & Streaming",
+   "license": "MIT",
+   "repository": "https://github.com/FoxxMD/multi-scrobbler",
+   "website": "https://docs.multi-scrobbler.app",
+   "alternative_to": [
+    "Spotify"
+   ],
+   "description": "Scrobble plays from multiple sources to multiple clients."
+  },
+  {
+   "name": "farmOS",
+   "slug": "farmos",
+   "category": "ERP & Operations",
+   "license": "GPL-2.0",
+   "repository": "https://github.com/farmOS/farmOS",
+   "website": "https://farmOS.org",
+   "alternative_to": [],
+   "description": "FarmOS: A web-based farm record keeping application."
+  },
+  {
+   "name": "IHateMoney",
+   "slug": "ihatemoney",
+   "category": "Finance & Accounting",
+   "license": "BSD-3-Clause",
+   "repository": "https://github.com/spiral-project/ihatemoney",
+   "website": "https://ihatemoney.org",
+   "alternative_to": [
+    "Mint",
+    "QuickBooks"
+   ],
+   "description": "A shared budget web application."
+  },
+  {
+   "name": "ioBroker",
+   "slug": "iobroker",
+   "category": "Infrastructure & Operations",
+   "license": "MIT",
+   "repository": "https://github.com/ioBroker/ioBroker",
+   "website": "http://iobroker.net",
+   "alternative_to": [],
+   "description": "Automate your life!"
+  },
+  {
+   "name": "HTMLy",
+   "slug": "htmly",
+   "category": "Content Management Systems (CMS)",
+   "license": "GPL-2.0",
+   "repository": "https://github.com/danpros/htmly",
+   "website": "https://www.htmly.com",
+   "alternative_to": [
+    "WordPress",
+    "Medium"
+   ],
+   "description": "Simple and fast databaseless PHP blogging platform, and Flat-File CMS."
+  },
+  {
+   "name": "InspIRCd",
+   "slug": "inspircd",
+   "category": "Collaboration & Communication",
+   "license": "GPL-2.0",
+   "repository": "https://github.com/inspircd/inspircd",
+   "website": "https://www.inspircd.org",
+   "alternative_to": [],
+   "description": "A high-performance Internet Relay Chat (IRCv3) server for UNIX-like and Windows systems."
+  },
+  {
+   "name": "Koillection",
+   "slug": "koillection",
+   "category": "Developer Tools",
+   "license": "MIT",
+   "repository": "https://github.com/benjaminjonard/koillection",
+   "website": "https://github.com/benjaminjonard/koillection",
+   "alternative_to": [],
+   "description": "Koillection is a self-hosted service allowing users to manage any kind of collections."
+  },
+  {
+   "name": "Sharry",
+   "slug": "sharry",
+   "category": "File Management & Sync",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/eikek/sharry",
+   "website": "https://eikek.github.io/sharry",
+   "alternative_to": [],
+   "description": "Sharry is a self-hosted file sharing web application."
+  },
+  {
+   "name": "nefarious",
+   "slug": "nefarious",
+   "category": "Media & Streaming",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/lardbit/nefarious",
+   "website": "https://lardbit.github.io/nefarious/",
+   "alternative_to": [],
+   "description": "Web application for automatically downloading TV & Movies (w/ VPN)."
+  },
+  {
+   "name": "Open Food Network",
+   "slug": "open-food-network",
+   "category": "ERP & Operations",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/openfoodfoundation/openfoodnetwork",
+   "website": "https://www.openfoodnetwork.org",
+   "alternative_to": [],
+   "description": "Connect suppliers, distributors and consumers to trade local produce."
+  },
+  {
+   "name": "Dovecot",
+   "slug": "dovecot",
+   "category": "Collaboration & Communication",
+   "license": "LGPL-2.1 / MIT",
+   "repository": "https://github.com/dovecot/core",
+   "website": "http://www.dovecot.org/",
+   "alternative_to": [],
+   "description": "Dovecot mail server."
+  },
+  {
+   "name": "LeafWiki",
+   "slug": "leafwiki",
+   "category": "Note Taking & Knowledge Management",
+   "license": "MIT",
+   "repository": "https://github.com/perber/leafwiki",
+   "website": "https://leafwiki.com",
+   "alternative_to": [
+    "Confluence"
+   ],
+   "description": "LeafWiki - Self-hosted wiki. Single Go binary, SQLite, Markdown on disk. No external database required."
+  },
+  {
+   "name": "bewCloud",
+   "slug": "bewcloud",
+   "category": "File Management & Sync",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/bewcloud/bewcloud",
+   "website": "https://bewcloud.com",
+   "alternative_to": [
+    "Dropbox",
+    "Google Drive"
+   ],
+   "description": "A simpler alternative to Nextcloud and ownCloud, built with TypeScript and Deno."
+  },
+  {
+   "name": "Uguu",
+   "slug": "uguu",
+   "category": "File Management & Sync",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/nokonoko/uguu",
+   "website": "https://uguu.se",
+   "alternative_to": [],
+   "description": "Uguu is a simple lightweight temporary file host with support for drop, paste, click and API uploading."
+  },
+  {
+   "name": "OSSN",
+   "slug": "ossn",
+   "category": "Community & Social",
+   "license": "Custom (OSSNL 4.0)",
+   "repository": "https://github.com/opensource-socialnetwork/opensource-socialnetwork",
+   "website": "https://www.opensource-socialnetwork.org",
+   "alternative_to": [
+    "Reddit",
+    "Discord"
+   ],
+   "description": "Open Source Social Network (OSSN) is a powerful open-source social networking software developed in PHP. It enables you to create a fully functional social networking website that fosters community engagement and\u2026"
+  },
+  {
+   "name": "Gerrit",
+   "slug": "gerrit",
+   "category": "Project & Work Management",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/GerritCodeReview/gerrit",
+   "website": "https://github.com/GerritCodeReview/gerrit",
+   "alternative_to": [
+    "Jira",
+    "GitHub"
+   ],
+   "description": "Gerrit Code Review - (mirror of https://gerrit.googlesource.com/gerrit)."
+  },
+  {
+   "name": "Tracks",
+   "slug": "tracks",
+   "category": "Project & Work Management",
+   "license": "GPL-2.0",
+   "repository": "https://github.com/TracksApp/tracks",
+   "website": "https://www.getontracks.org/",
+   "alternative_to": [
+    "Todoist",
+    "Trello"
+   ],
+   "description": "Tracks is a GTD\u2122 web application, built with Ruby on Rails."
+  },
+  {
+   "name": "Hyphanet",
+   "slug": "hyphanet",
+   "category": "Collaboration & Communication",
+   "license": "GPL-2.0",
+   "repository": "https://github.com/hyphanet/fred",
+   "website": "https://www.hyphanet.org/",
+   "alternative_to": [],
+   "description": "Freenet REference Daemon."
+  },
+  {
+   "name": "rustypaste",
+   "slug": "rustypaste",
+   "category": "Developer Tools",
+   "license": "MIT",
+   "repository": "https://github.com/orhun/rustypaste",
+   "website": "https://blog.orhun.dev/blazingly-fast-file-sharing",
+   "alternative_to": [],
+   "description": "A minimal file upload/pastebin service."
+  },
+  {
+   "name": "TYPO3",
+   "slug": "typo3",
+   "category": "Content Management Systems (CMS)",
+   "license": "GPL-2.0",
+   "repository": "https://github.com/TYPO3/typo3",
+   "website": "https://typo3.org",
+   "alternative_to": [
+    "WordPress"
+   ],
+   "description": "The TYPO3 Core - Enterprise Content Management System. Synchronized mirror of https://review.typo3.org/q/project:Packages/TYPO3.CMS."
+  },
+  {
+   "name": "WeeWX",
+   "slug": "weewx",
+   "category": "Developer Tools",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/weewx/weewx",
+   "website": "http://weewx.com",
+   "alternative_to": [],
+   "description": "WeeWX code repository."
+  },
+  {
+   "name": "HomeGallery",
+   "slug": "homegallery",
+   "category": "Photo & Video Editors",
+   "license": "MIT",
+   "repository": "https://github.com/xemle/home-gallery",
+   "website": "https://home-gallery.org",
+   "alternative_to": [
+    "Google Photos"
+   ],
+   "description": "Self-hosted open-source web gallery to view your photos and videos featuring mobile-friendly, tagging and AI powered image discovery."
+  },
+  {
+   "name": "FitTrackee",
+   "slug": "fittrackee",
+   "category": "Education & Learning",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/SamR1/FitTrackee",
+   "website": "https://docs.fittrackee.org",
+   "alternative_to": [],
+   "description": "Self-hosted outdoor activity tracker :bicyclist: [mirror of codeberg repository: https://codeberg.org/FitTrackee/FitTrackee]."
+  },
+  {
+   "name": "Gameyfin",
+   "slug": "gameyfin",
+   "category": "Gaming",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/gameyfin/gameyfin",
+   "website": "https://github.com/gameyfin/gameyfin",
+   "alternative_to": [],
+   "description": "Manage your video games."
+  },
+  {
+   "name": "Request Tracker",
+   "slug": "request-tracker",
+   "category": "Customer Support & Success",
+   "license": "GPL-2.0",
+   "repository": "https://github.com/bestpractical/rt",
+   "website": "https://bestpractical.com/rt",
+   "alternative_to": [
+    "Zendesk",
+    "Freshdesk"
+   ],
+   "description": "Request Tracker, an enterprise-grade issue tracking system."
+  },
+  {
+   "name": "XBackBone",
+   "slug": "xbackbone",
+   "category": "File Management & Sync",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/SergiX44/XBackBone",
+   "website": "http://xbackbone.app/",
+   "alternative_to": [],
+   "description": "A lightweight file manager with full ShareX support and more."
+  },
+  {
+   "name": "openHAB",
+   "slug": "openhab",
+   "category": "Infrastructure & Operations",
+   "license": "EPL-2.0",
+   "repository": "https://github.com/openhab/openhab-core",
+   "website": "https://www.openhab.org/",
+   "alternative_to": [],
+   "description": "Core framework of openHAB."
+  },
+  {
+   "name": "Fess",
+   "slug": "fess",
+   "category": "Search Engines",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/codelibs/fess",
+   "website": "https://fess.codelibs.org",
+   "alternative_to": [
+    "Google Search"
+   ],
+   "description": "Open-source, self-hosted enterprise & site search server built on OpenSearch. Crawls web / file / DB / cloud sources, 20+ languages, REST API, and AI/RAG & semantic search. Apache-2.0."
+  },
+  {
+   "name": "OFBiz",
+   "slug": "ofbiz",
+   "category": "ERP & Operations",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/apache/ofbiz-framework",
+   "website": "https://ofbiz.apache.org/",
+   "alternative_to": [],
+   "description": "Apache OFBiz is an open source ERP. It includes business applications for accounting, orders, purchasing, inventory and warehouse management, manufacturing and CRM, on a framework for building enterprise solutions."
+  },
+  {
+   "name": "Razzia",
+   "slug": "razzia",
+   "category": "Gaming",
+   "license": "MIT",
+   "repository": "https://github.com/Ralex91/Razzia",
+   "website": "https://razzia.app",
+   "alternative_to": [],
+   "description": "A self-hosted, open-source quiz platform for smaller events."
+  },
+  {
+   "name": "Kapowarr",
+   "slug": "kapowarr",
+   "category": "Document Management & E-Signatures",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/Casvt/Kapowarr",
+   "website": "https://casvt.github.io/Kapowarr/",
+   "alternative_to": [
+    "Kindle"
+   ],
+   "description": "Kapowarr is a software to build and manage a comic book library, fitting in the *arr suite of software."
+  },
+  {
+   "name": "Pinepods",
+   "slug": "pinepods",
+   "category": "Media & Streaming",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/madeofpendletonwool/PinePods",
+   "website": "https://pinepods.online",
+   "alternative_to": [
+    "Spotify"
+   ],
+   "description": "Pinepods is a complete podcast management system that allows you to play, download, and keep track of podcasts you enjoy. All self hosted and enjoyed on your own server!"
+  },
+  {
+   "name": "Known",
+   "slug": "known",
+   "category": "Content Management Systems (CMS)",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/idno/idno",
+   "website": "https://idno.co",
+   "alternative_to": [
+    "WordPress",
+    "Medium"
+   ],
+   "description": "A social publishing platform."
+  },
+  {
+   "name": "Bar Assistant",
+   "slug": "bar-assistant",
+   "category": "Note Taking & Knowledge Management",
+   "license": "MIT",
+   "repository": "https://github.com/karlomikus/bar-assistant",
+   "website": "https://barassistant.app",
+   "alternative_to": [],
+   "description": "Bar assistant is a all-in-one solution for managing your home bar."
+  },
+  {
+   "name": "DSpace",
+   "slug": "dspace",
+   "category": "Document Management & E-Signatures",
+   "license": "BSD-3-Clause",
+   "repository": "https://github.com/DSpace/DSpace",
+   "website": "https://wiki.lyrasis.org/spaces/DSDOC10x/",
+   "alternative_to": [],
+   "description": "(Official) The DSpace digital asset management system that powers your Institutional Repository."
+  },
+  {
+   "name": "Many Notes",
+   "slug": "many-notes",
+   "category": "Note Taking & Knowledge Management",
+   "license": "MIT",
+   "repository": "https://github.com/brufdev/many-notes",
+   "website": "https://github.com/brufdev/many-notes",
+   "alternative_to": [
+    "Notion",
+    "Evernote"
+   ],
+   "description": "Markdown note-taking web application designed for simplicity."
+  },
+  {
+   "name": "ITFlow",
+   "slug": "itflow",
+   "category": "Customer Support & Success",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/itflow-org/itflow",
+   "website": "https://itflow.org",
+   "alternative_to": [
+    "Zendesk",
+    "Freshdesk"
+   ],
+   "description": "All in One PSA for MSPs, which Unifies client, contact, vendor, asset, license, domain, ssl certificate, password, documentation, file, network and location management with ticketing and billing capabilities, with a\u2026"
+  },
+  {
+   "name": "Backdrop CMS",
+   "slug": "backdrop-cms",
+   "category": "Content Management Systems (CMS)",
+   "license": "GPL-2.0",
+   "repository": "https://github.com/backdrop/backdrop",
+   "website": "https://backdropcms.org",
+   "alternative_to": [
+    "WordPress"
+   ],
+   "description": "Backdrop core code repository."
+  },
+  {
+   "name": "Chhoto URL",
+   "slug": "chhoto-url",
+   "category": "Marketing & Customer Engagement",
+   "license": "MIT",
+   "repository": "https://github.com/SinTan1729/chhoto-url",
+   "website": "https://chhoto.link",
+   "alternative_to": [
+    "Bitly"
+   ],
+   "description": "A simple, blazingly fast, self-hosted URL shortener with no unnecessary features; written in Rust."
+  },
+  {
+   "name": "FileRise",
+   "slug": "filerise",
+   "category": "File Management & Sync",
+   "license": "MIT",
+   "repository": "https://github.com/error311/FileRise",
+   "website": "https://filerise.net",
+   "alternative_to": [],
+   "description": "FileRise \u2013 lightweight, self-hosted file manager & storage hub with granular ACLs, resumable uploads, encrypted folders, WebDAV & SSO. Fully Docker / Unraid compatible."
+  },
+  {
+   "name": "RecipeSage",
+   "slug": "recipesage",
+   "category": "Note Taking & Knowledge Management",
+   "license": "Custom (RecipeSage License)",
+   "repository": "https://github.com/julianpoy/recipesage",
+   "website": "https://recipesage.com",
+   "alternative_to": [],
+   "description": "A Collaborative Recipe Keeper, Meal Planner, and Shopping List Organizer in PWA form."
+  },
+  {
+   "name": "kiwix-serve",
+   "slug": "kiwix-serve",
+   "category": "Document Management & E-Signatures",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/kiwix/kiwix-tools",
+   "website": "https://download.kiwix.org/release/kiwix-tools/",
+   "alternative_to": [
+    "Kindle"
+   ],
+   "description": "Command line Kiwix tools: kiwix-serve, kiwix-manage, ..."
   }
  ]
 }

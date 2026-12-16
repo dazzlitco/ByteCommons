@@ -8135,5 +8135,255 @@
   "stars": 1495,
   "pushed_at": "2026-10-16T17:46:21.000Z",
   "icon_url": "https://github.com/mirego.png"
+ },
+ "gomodel": {
+  "stars": 1472,
+  "pushed_at": "2026-12-13T21:25:45.000Z",
+  "icon_url": "https://github.com/ENTERPILOT.png"
+ },
+ "cookcli": {
+  "stars": 1469,
+  "pushed_at": "2026-12-12T19:17:25.000Z",
+  "icon_url": "https://github.com/cooklang.png"
+ },
+ "galene": {
+  "stars": 1463,
+  "pushed_at": "2026-12-03T13:48:53.000Z",
+  "icon_url": "https://github.com/jech.png"
+ },
+ "meelo": {
+  "stars": 1454,
+  "pushed_at": "2026-12-15T11:41:31.000Z",
+  "icon_url": "https://github.com/Arthi-chaud.png"
+ },
+ "cronmaster": {
+  "stars": 1420,
+  "pushed_at": "2026-12-08T08:11:13.000Z",
+  "icon_url": "https://github.com/fccview.png"
+ },
+ "task": {
+  "stars": 1416,
+  "pushed_at": "2026-07-29T09:22:24.000Z",
+  "icon_url": "https://github.com/ovh.png"
+ },
+ "modx": {
+  "stars": 1415,
+  "pushed_at": "2026-12-11T16:55:37.000Z",
+  "icon_url": "https://github.com/modxcms.png"
+ },
+ "gerbera": {
+  "stars": 1411,
+  "pushed_at": "2026-12-06T23:22:52.000Z",
+  "icon_url": "https://github.com/gerbera.png"
+ },
+ "multi-scrobbler": {
+  "stars": 1409,
+  "pushed_at": "2026-11-30T16:27:00.000Z",
+  "icon_url": "https://github.com/FoxxMD.png"
+ },
+ "farmos": {
+  "stars": 1401,
+  "pushed_at": "2026-12-14T19:56:47.000Z",
+  "icon_url": "https://github.com/farmOS.png"
+ },
+ "ihatemoney": {
+  "stars": 1400,
+  "pushed_at": "2026-12-06T08:53:15.000Z",
+  "icon_url": "https://github.com/spiral-project.png"
+ },
+ "iobroker": {
+  "stars": 1395,
+  "pushed_at": "2026-12-06T12:54:19.000Z",
+  "icon_url": "https://github.com/ioBroker.png"
+ },
+ "htmly": {
+  "stars": 1370,
+  "pushed_at": "2026-01-25T01:00:57.000Z",
+  "icon_url": "https://github.com/danpros.png"
+ },
+ "inspircd": {
+  "stars": 1365,
+  "pushed_at": "2026-11-09T11:08:15.000Z",
+  "icon_url": "https://github.com/inspircd.png"
+ },
+ "koillection": {
+  "stars": 1365,
+  "pushed_at": "2026-12-06T19:53:16.000Z",
+  "icon_url": "https://github.com/benjaminjonard.png"
+ },
+ "sharry": {
+  "stars": 1358,
+  "pushed_at": "2026-11-21T02:58:34.000Z",
+  "icon_url": "https://github.com/eikek.png"
+ },
+ "nefarious": {
+  "stars": 1324,
+  "pushed_at": "2026-12-11T20:55:03.000Z",
+  "icon_url": "https://github.com/lardbit.png"
+ },
+ "open-food-network": {
+  "stars": 1312,
+  "pushed_at": "2026-12-15T23:39:36.000Z",
+  "icon_url": "https://github.com/openfoodfoundation.png"
+ },
+ "dovecot": {
+  "stars": 1305,
+  "pushed_at": "2026-12-11T13:00:08.000Z",
+  "icon_url": "https://github.com/dovecot.png"
+ },
+ "leafwiki": {
+  "stars": 1281,
+  "pushed_at": "2026-12-08T14:04:34.000Z",
+  "icon_url": "https://github.com/perber.png"
+ },
+ "bewcloud": {
+  "stars": 1265,
+  "pushed_at": "2026-12-09T19:50:12.000Z",
+  "icon_url": "https://github.com/bewcloud.png"
+ },
+ "uguu": {
+  "stars": 1264,
+  "pushed_at": "2026-11-05T11:22:10.000Z",
+  "icon_url": "https://github.com/nokonoko.png"
+ },
+ "ossn": {
+  "stars": 1261,
+  "pushed_at": "2026-12-02T17:27:37.000Z",
+  "icon_url": "https://github.com/opensource-socialnetwork.png"
+ },
+ "gerrit": {
+  "stars": 1246,
+  "pushed_at": "2026-12-09T23:29:45.000Z",
+  "icon_url": "https://github.com/GerritCodeReview.png"
+ },
+ "tracks": {
+  "stars": 1239,
+  "pushed_at": "2026-08-03T15:42:54.000Z",
+  "icon_url": "https://github.com/TracksApp.png"
+ },
+ "hyphanet": {
+  "stars": 1233,
+  "pushed_at": "2026-09-19T19:06:10.000Z",
+  "icon_url": "https://github.com/hyphanet.png"
+ },
+ "rustypaste": {
+  "stars": 1231,
+  "pushed_at": "2026-12-08T13:16:52.000Z",
+  "icon_url": "https://github.com/orhun.png"
+ },
+ "typo3": {
+  "stars": 1225,
+  "pushed_at": "2026-12-15T15:55:29.000Z",
+  "icon_url": "https://github.com/TYPO3.png"
+ },
+ "weewx": {
+  "stars": 1218,
+  "pushed_at": "2026-12-14T13:42:42.000Z",
+  "icon_url": "https://github.com/weewx.png"
+ },
+ "homegallery": {
+  "stars": 1214,
+  "pushed_at": "2026-11-07T10:51:53.000Z",
+  "icon_url": "https://github.com/xemle.png"
+ },
+ "fittrackee": {
+  "stars": 1181,
+  "pushed_at": "2026-12-09T09:26:16.000Z",
+  "icon_url": "https://github.com/SamR1.png"
+ },
+ "gameyfin": {
+  "stars": 1178,
+  "pushed_at": "2026-12-02T10:27:54.000Z",
+  "icon_url": "https://github.com/gameyfin.png"
+ },
+ "request-tracker": {
+  "stars": 1175,
+  "pushed_at": "2026-12-02T19:34:26.000Z",
+  "icon_url": "https://github.com/bestpractical.png"
+ },
+ "xbackbone": {
+  "stars": 1172,
+  "pushed_at": "2026-12-09T22:56:06.000Z",
+  "icon_url": "https://github.com/sergix44.png"
+ },
+ "openhab": {
+  "stars": 1171,
+  "pushed_at": "2026-12-11T08:14:29.000Z",
+  "icon_url": "https://github.com/openhab.png"
+ },
+ "fess": {
+  "stars": 1162,
+  "pushed_at": "2026-12-12T03:50:36.000Z",
+  "icon_url": "https://github.com/codelibs.png"
+ },
+ "ofbiz": {
+  "stars": 1155,
+  "pushed_at": "2026-12-02T15:47:26.000Z",
+  "icon_url": "https://github.com/apache.png"
+ },
+ "razzia": {
+  "stars": 1147,
+  "pushed_at": "2026-12-01T08:02:37.000Z",
+  "icon_url": "https://github.com/Ralex91.png"
+ },
+ "kapowarr": {
+  "stars": 1135,
+  "pushed_at": "2026-12-09T21:09:50.000Z",
+  "icon_url": "https://github.com/Casvt.png"
+ },
+ "pinepods": {
+  "stars": 1134,
+  "pushed_at": "2026-12-06T21:06:06.000Z",
+  "icon_url": "https://github.com/madeofpendletonwool.png"
+ },
+ "known": {
+  "stars": 1128,
+  "pushed_at": "2026-11-30T16:47:22.000Z",
+  "icon_url": "https://github.com/idno.png"
+ },
+ "bar-assistant": {
+  "stars": 1122,
+  "pushed_at": "2026-12-02T20:02:55.000Z",
+  "icon_url": "https://github.com/karlomikus.png"
+ },
+ "dspace": {
+  "stars": 1119,
+  "pushed_at": "2026-12-01T03:28:22.000Z",
+  "icon_url": "https://github.com/DSpace.png"
+ },
+ "many-notes": {
+  "stars": 1101,
+  "pushed_at": "2026-12-01T21:03:55.000Z",
+  "icon_url": "https://github.com/brufdev.png"
+ },
+ "itflow": {
+  "stars": 1088,
+  "pushed_at": "2026-12-10T02:44:21.000Z",
+  "icon_url": "https://github.com/itflow-org.png"
+ },
+ "backdrop-cms": {
+  "stars": 1054,
+  "pushed_at": "2026-10-22T12:54:37.000Z",
+  "icon_url": "https://github.com/backdrop.png"
+ },
+ "chhoto-url": {
+  "stars": 1042,
+  "pushed_at": "2026-12-09T05:47:00.000Z",
+  "icon_url": "https://github.com/SinTan1729.png"
+ },
+ "filerise": {
+  "stars": 1031,
+  "pushed_at": "2026-12-14T03:43:17.000Z",
+  "icon_url": "https://github.com/error311.png"
+ },
+ "recipesage": {
+  "stars": 1029,
+  "pushed_at": "2026-12-09T16:11:38.000Z",
+  "icon_url": "https://github.com/julianpoy.png"
+ },
+ "kiwix-serve": {
+  "stars": 1027,
+  "pushed_at": "2026-12-05T02:41:19.000Z",
+  "icon_url": "https://github.com/kiwix.png"
  }
 }
