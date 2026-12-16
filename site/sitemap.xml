@@ -36,6 +36,7 @@
 <url><loc>https://bytecommons.com/akaunting/</loc></url>
 <url><loc>https://bytecommons.com/alacritty/</loc></url>
 <url><loc>https://bytecommons.com/alarik/</loc></url>
+<url><loc>https://bytecommons.com/aleph/</loc></url>
 <url><loc>https://bytecommons.com/alexandrie/</loc></url>
 <url><loc>https://bytecommons.com/algernon/</loc></url>
 <url><loc>https://bytecommons.com/aliasvault/</loc></url>
@@ -1541,6 +1542,7 @@
 <url><loc>https://bytecommons.com/ant-media-server/</loc></url>
 <url><loc>https://bytecommons.com/anthias/</loc></url>
 <url><loc>https://bytecommons.com/anubis/</loc></url>
+<url><loc>https://bytecommons.com/anycable/</loc></url>
 <url><loc>https://bytecommons.com/anysub/</loc></url>
 <url><loc>https://bytecommons.com/anythingllm/</loc></url>
 <url><loc>https://bytecommons.com/anytype/</loc></url>
@@ -1572,6 +1574,8 @@
 <url><loc>https://bytecommons.com/argos/</loc></url>
 <url><loc>https://bytecommons.com/arize-phoenix/</loc></url>
 <url><loc>https://bytecommons.com/armorpaint/</loc></url>
+<url><loc>https://bytecommons.com/artalk/</loc></url>
+<url><loc>https://bytecommons.com/asciinema/</loc></url>
 <url><loc>https://bytecommons.com/asterisk/</loc></url>
 <url><loc>https://bytecommons.com/astro/</loc></url>
 <url><loc>https://bytecommons.com/athas/</loc></url>
@@ -1608,6 +1612,7 @@
 <url><loc>https://bytecommons.com/better-auth/</loc></url>
 <url><loc>https://bytecommons.com/betterbird/</loc></url>
 <url><loc>https://bytecommons.com/betterlytics/</loc></url>
+<url><loc>https://bytecommons.com/bichon/</loc></url>
 <url><loc>https://bytecommons.com/bifrost/</loc></url>
 <url><loc>https://bytecommons.com/bigbluebutton/</loc></url>
 <url><loc>https://bytecommons.com/bigcapital/</loc></url>
@@ -1748,8 +1753,10 @@
 <url><loc>https://bytecommons.com/checkmk/</loc></url>
 <url><loc>https://bytecommons.com/cherry-studio/</loc></url>
 <url><loc>https://bytecommons.com/chibisafe/</loc></url>
+<url><loc>https://bytecommons.com/chitchatter/</loc></url>
 <url><loc>https://bytecommons.com/chobble-tickets/</loc></url>
 <url><loc>https://bytecommons.com/chroma/</loc></url>
+<url><loc>https://bytecommons.com/chronoframe/</loc></url>
 <url><loc>https://bytecommons.com/cinny/</loc></url>
 <url><loc>https://bytecommons.com/civicrm/</loc></url>
 <url><loc>https://bytecommons.com/ckan/</loc></url>
@@ -1759,6 +1766,7 @@
 <url><loc>https://bytecommons.com/clearflask/</loc></url>
 <url><loc>https://bytecommons.com/clickhouse/</loc></url>
 <url><loc>https://bytecommons.com/cline/</loc></url>
+<url><loc>https://bytecommons.com/clipcascade/</loc></url>
 <url><loc>https://bytecommons.com/clipperz/</loc></url>
 <url><loc>https://bytecommons.com/cloudbeaver/</loc></url>
 <url><loc>https://bytecommons.com/cloudmark/</loc></url>
@@ -1790,6 +1798,7 @@
 <url><loc>https://bytecommons.com/coolify/</loc></url>
 <url><loc>https://bytecommons.com/copilotkit/</loc></url>
 <url><loc>https://bytecommons.com/copyparty/</loc></url>
+<url><loc>https://bytecommons.com/coral/</loc></url>
 <url><loc>https://bytecommons.com/coroot/</loc></url>
 <url><loc>https://bytecommons.com/corpus/</loc></url>
 <url><loc>https://bytecommons.com/corteza/</loc></url>
@@ -1845,11 +1854,14 @@
 <url><loc>https://bytecommons.com/directus/</loc></url>
 <url><loc>https://bytecommons.com/discourse/</loc></url>
 <url><loc>https://bytecommons.com/dittofeed/</loc></url>
+<url><loc>https://bytecommons.com/django-wiki/</loc></url>
 <url><loc>https://bytecommons.com/docker-mailserver/</loc></url>
 <url><loc>https://bytecommons.com/docker/</loc></url>
 <url><loc>https://bytecommons.com/docmost/</loc></url>
 <url><loc>https://bytecommons.com/docs/</loc></url>
+<url><loc>https://bytecommons.com/docspell/</loc></url>
 <url><loc>https://bytecommons.com/documenso/</loc></url>
+<url><loc>https://bytecommons.com/documize/</loc></url>
 <url><loc>https://bytecommons.com/docusaurus/</loc></url>
 <url><loc>https://bytecommons.com/docuseal/</loc></url>
 <url><loc>https://bytecommons.com/dograh/</loc></url>
@@ -1877,6 +1889,7 @@
 <url><loc>https://bytecommons.com/e2b/</loc></url>
 <url><loc>https://bytecommons.com/easy-appointments/</loc></url>
 <url><loc>https://bytecommons.com/easymonitor/</loc></url>
+<url><loc>https://bytecommons.com/ech0/</loc></url>
 <url><loc>https://bytecommons.com/eclipse-che/</loc></url>
 <url><loc>https://bytecommons.com/eclipse/</loc></url>
 <url><loc>https://bytecommons.com/ego-lite/</loc></url>
@@ -1925,6 +1938,7 @@
 <url><loc>https://bytecommons.com/featurevisor/</loc></url>
 <url><loc>https://bytecommons.com/ferdium/</loc></url>
 <url><loc>https://bytecommons.com/ferretdb/</loc></url>
+<url><loc>https://bytecommons.com/ferron/</loc></url>
 <url><loc>https://bytecommons.com/ffmpeg/</loc></url>
 <url><loc>https://bytecommons.com/fider/</loc></url>
 <url><loc>https://bytecommons.com/fief/</loc></url>
@@ -1998,6 +2012,7 @@
 <url><loc>https://bytecommons.com/fumadocs/</loc></url>
 <url><loc>https://bytecommons.com/funkwhale/</loc></url>
 <url><loc>https://bytecommons.com/fusio/</loc></url>
+<url><loc>https://bytecommons.com/fusion/</loc></url>
 <url><loc>https://bytecommons.com/garage/</loc></url>
 <url><loc>https://bytecommons.com/gatus/</loc></url>
 <url><loc>https://bytecommons.com/gdevelop/</loc></url>
@@ -2017,6 +2032,7 @@
 <url><loc>https://bytecommons.com/gitcomet/</loc></url>
 <url><loc>https://bytecommons.com/gitea/</loc></url>
 <url><loc>https://bytecommons.com/github-desktop/</loc></url>
+<url><loc>https://bytecommons.com/gitit/</loc></url>
 <url><loc>https://bytecommons.com/gitlab/</loc></url>
 <url><loc>https://bytecommons.com/gladys-assistant/</loc></url>
 <url><loc>https://bytecommons.com/glance/</loc></url>
@@ -2130,6 +2146,7 @@
 <url><loc>https://bytecommons.com/immich/</loc></url>
 <url><loc>https://bytecommons.com/impler/</loc></url>
 <url><loc>https://bytecommons.com/inbox-zero/</loc></url>
+<url><loc>https://bytecommons.com/indico/</loc></url>
 <url><loc>https://bytecommons.com/infisical/</loc></url>
 <url><loc>https://bytecommons.com/influxdb/</loc></url>
 <url><loc>https://bytecommons.com/inkscape/</loc></url>
@@ -2171,6 +2188,7 @@
 <url><loc>https://bytecommons.com/jitsu/</loc></url>
 <url><loc>https://bytecommons.com/joomla/</loc></url>
 <url><loc>https://bytecommons.com/joplin/</loc></url>
+<url><loc>https://bytecommons.com/jotty/</loc></url>
 <url><loc>https://bytecommons.com/jsreport/</loc></url>
 <url><loc>https://bytecommons.com/judge0-ce/</loc></url>
 <url><loc>https://bytecommons.com/juicefs/</loc></url>
@@ -2279,6 +2297,7 @@
 <url><loc>https://bytecommons.com/litellm/</loc></url>
 <url><loc>https://bytecommons.com/litlyx/</loc></url>
 <url><loc>https://bytecommons.com/littlelink/</loc></url>
+<url><loc>https://bytecommons.com/live-helper-chat/</loc></url>
 <url><loc>https://bytecommons.com/livebook/</loc></url>
 <url><loc>https://bytecommons.com/livekit/</loc></url>
 <url><loc>https://bytecommons.com/llama-cpp/</loc></url>
@@ -2321,16 +2340,19 @@
 <url><loc>https://bytecommons.com/mage/</loc></url>
 <url><loc>https://bytecommons.com/magento-open-source/</loc></url>
 <url><loc>https://bytecommons.com/maigret/</loc></url>
+<url><loc>https://bytecommons.com/mail-archiver/</loc></url>
 <url><loc>https://bytecommons.com/mail-in-a-box/</loc></url>
 <url><loc>https://bytecommons.com/mailcheap/</loc></url>
 <url><loc>https://bytecommons.com/mailcow/</loc></url>
 <url><loc>https://bytecommons.com/mailspring/</loc></url>
 <url><loc>https://bytecommons.com/mailu/</loc></url>
+<url><loc>https://bytecommons.com/maintainerr/</loc></url>
 <url><loc>https://bytecommons.com/manage/</loc></url>
 <url><loc>https://bytecommons.com/manifest/</loc></url>
 <url><loc>https://bytecommons.com/manim/</loc></url>
 <url><loc>https://bytecommons.com/manticore-search/</loc></url>
 <url><loc>https://bytecommons.com/manuskript/</loc></url>
+<url><loc>https://bytecommons.com/manyfold/</loc></url>
 <url><loc>https://bytecommons.com/maple/</loc></url>
 <url><loc>https://bytecommons.com/marble-cms/</loc></url>
 <url><loc>https://bytecommons.com/marble/</loc></url>
@@ -2414,6 +2436,7 @@
 <url><loc>https://bytecommons.com/mpd/</loc></url>
 <url><loc>https://bytecommons.com/mpv/</loc></url>
 <url><loc>https://bytecommons.com/mremoteng/</loc></url>
+<url><loc>https://bytecommons.com/mstream/</loc></url>
 <url><loc>https://bytecommons.com/mullvad-browser/</loc></url>
 <url><loc>https://bytecommons.com/mullvad-vpn/</loc></url>
 <url><loc>https://bytecommons.com/multica/</loc></url>
@@ -2475,6 +2498,7 @@
 <url><loc>https://bytecommons.com/ntfy/</loc></url>
 <url><loc>https://bytecommons.com/ntopng/</loc></url>
 <url><loc>https://bytecommons.com/nuclear/</loc></url>
+<url><loc>https://bytecommons.com/numa/</loc></url>
 <url><loc>https://bytecommons.com/nuphos/</loc></url>
 <url><loc>https://bytecommons.com/nymphcast/</loc></url>
 <url><loc>https://bytecommons.com/obs-studio/</loc></url>
@@ -2502,6 +2526,7 @@
 <url><loc>https://bytecommons.com/onlook/</loc></url>
 <url><loc>https://bytecommons.com/onlyoffice/</loc></url>
 <url><loc>https://bytecommons.com/onyx/</loc></url>
+<url><loc>https://bytecommons.com/open-archiver/</loc></url>
 <url><loc>https://bytecommons.com/open-interpreter/</loc></url>
 <url><loc>https://bytecommons.com/open-mercato/</loc></url>
 <url><loc>https://bytecommons.com/open-meteo/</loc></url>
@@ -2540,7 +2565,9 @@
 <url><loc>https://bytecommons.com/openpilot/</loc></url>
 <url><loc>https://bytecommons.com/openpolicy/</loc></url>
 <url><loc>https://bytecommons.com/openproject/</loc></url>
+<url><loc>https://bytecommons.com/openremote/</loc></url>
 <url><loc>https://bytecommons.com/openreplay/</loc></url>
+<url><loc>https://bytecommons.com/openrouteservice/</loc></url>
 <url><loc>https://bytecommons.com/openscad/</loc></url>
 <url><loc>https://bytecommons.com/openscan/</loc></url>
 <url><loc>https://bytecommons.com/opensearch/</loc></url>
@@ -2590,6 +2617,7 @@
 <url><loc>https://bytecommons.com/overleaf/</loc></url>
 <url><loc>https://bytecommons.com/owncast/</loc></url>
 <url><loc>https://bytecommons.com/owncloud/</loc></url>
+<url><loc>https://bytecommons.com/paca/</loc></url>
 <url><loc>https://bytecommons.com/padloc/</loc></url>
 <url><loc>https://bytecommons.com/pagecord/</loc></url>
 <url><loc>https://bytecommons.com/pagure/</loc></url>
@@ -2620,6 +2648,7 @@
 <url><loc>https://bytecommons.com/peekaping/</loc></url>
 <url><loc>https://bytecommons.com/peergos/</loc></url>
 <url><loc>https://bytecommons.com/peertube/</loc></url>
+<url><loc>https://bytecommons.com/pelican-panel/</loc></url>
 <url><loc>https://bytecommons.com/pencil-project/</loc></url>
 <url><loc>https://bytecommons.com/pencil2d-animation/</loc></url>
 <url><loc>https://bytecommons.com/penpot/</loc></url>
@@ -2636,6 +2665,7 @@
 <url><loc>https://bytecommons.com/pi-hole/</loc></url>
 <url><loc>https://bytecommons.com/pi/</loc></url>
 <url><loc>https://bytecommons.com/piefed/</loc></url>
+<url><loc>https://bytecommons.com/pigallery-2/</loc></url>
 <url><loc>https://bytecommons.com/pimcore/</loc></url>
 <url><loc>https://bytecommons.com/pinta/</loc></url>
 <url><loc>https://bytecommons.com/piped/</loc></url>
@@ -2685,6 +2715,7 @@
 <url><loc>https://bytecommons.com/procaptcha/</loc></url>
 <url><loc>https://bytecommons.com/processwire/</loc></url>
 <url><loc>https://bytecommons.com/projectdiscovery/</loc></url>
+<url><loc>https://bytecommons.com/projectsend/</loc></url>
 <url><loc>https://bytecommons.com/prometheus/</loc></url>
 <url><loc>https://bytecommons.com/proton-drive/</loc></url>
 <url><loc>https://bytecommons.com/proton-lumo/</loc></url>
@@ -2694,6 +2725,7 @@
 <url><loc>https://bytecommons.com/proxed-ai/</loc></url>
 <url><loc>https://bytecommons.com/proxmox-virtual-environment/</loc></url>
 <url><loc>https://bytecommons.com/psiphon/</loc></url>
+<url><loc>https://bytecommons.com/psitransfer/</loc></url>
 <url><loc>https://bytecommons.com/psono/</loc></url>
 <url><loc>https://bytecommons.com/pterodactyl/</loc></url>
 <url><loc>https://bytecommons.com/publii/</loc></url>
@@ -2702,6 +2734,7 @@
 <url><loc>https://bytecommons.com/pullfrog/</loc></url>
 <url><loc>https://bytecommons.com/pulumi/</loc></url>
 <url><loc>https://bytecommons.com/puter/</loc></url>
+<url><loc>https://bytecommons.com/pydio/</loc></url>
 <url><loc>https://bytecommons.com/pyload/</loc></url>
 <url><loc>https://bytecommons.com/pyroscope/</loc></url>
 <url><loc>https://bytecommons.com/qbittorrent/</loc></url>
@@ -2754,6 +2787,8 @@
 <url><loc>https://bytecommons.com/restreamer/</loc></url>
 <url><loc>https://bytecommons.com/rethinkdb/</loc></url>
 <url><loc>https://bytecommons.com/reticulum/</loc></url>
+<url><loc>https://bytecommons.com/retrom/</loc></url>
+<url><loc>https://bytecommons.com/retroshare/</loc></url>
 <url><loc>https://bytecommons.com/revealjs/</loc></url>
 <url><loc>https://bytecommons.com/rivet/</loc></url>
 <url><loc>https://bytecommons.com/rocketchat/</loc></url>
@@ -2767,6 +2802,7 @@
 <url><loc>https://bytecommons.com/rudderstack/</loc></url>
 <url><loc>https://bytecommons.com/rustdesk/</loc></url>
 <url><loc>https://bytecommons.com/rustfs/</loc></url>
+<url><loc>https://bytecommons.com/rustrak/</loc></url>
 <url><loc>https://bytecommons.com/rybbit/</loc></url>
 <url><loc>https://bytecommons.com/ryot/</loc></url>
 <url><loc>https://bytecommons.com/s-box/</loc></url>
@@ -2794,6 +2830,7 @@
 <url><loc>https://bytecommons.com/seekstorm/</loc></url>
 <url><loc>https://bytecommons.com/seerr/</loc></url>
 <url><loc>https://bytecommons.com/seleniumbase/</loc></url>
+<url><loc>https://bytecommons.com/selfoss/</loc></url>
 <url><loc>https://bytecommons.com/semaphore/</loc></url>
 <url><loc>https://bytecommons.com/semgrep/</loc></url>
 <url><loc>https://bytecommons.com/send/</loc></url>
@@ -2808,6 +2845,7 @@
 <url><loc>https://bytecommons.com/shaper/</loc></url>
 <url><loc>https://bytecommons.com/sharex/</loc></url>
 <url><loc>https://bytecommons.com/shelf/</loc></url>
+<url><loc>https://bytecommons.com/shellhub/</loc></url>
 <url><loc>https://bytecommons.com/shelve/</loc></url>
 <url><loc>https://bytecommons.com/shiori/</loc></url>
 <url><loc>https://bytecommons.com/shipshipship/</loc></url>
@@ -2827,6 +2865,7 @@
 <url><loc>https://bytecommons.com/simplenote/</loc></url>
 <url><loc>https://bytecommons.com/simplex-chat/</loc></url>
 <url><loc>https://bytecommons.com/sink/</loc></url>
+<url><loc>https://bytecommons.com/sipcapture-homer/</loc></url>
 <url><loc>https://bytecommons.com/sish/</loc></url>
 <url><loc>https://bytecommons.com/siyuan/</loc></url>
 <url><loc>https://bytecommons.com/skyvern/</loc></url>
@@ -2877,6 +2916,7 @@
 <url><loc>https://bytecommons.com/standard-notes/</loc></url>
 <url><loc>https://bytecommons.com/stash/</loc></url>
 <url><loc>https://bytecommons.com/statamic/</loc></url>
+<url><loc>https://bytecommons.com/static-web-server/</loc></url>
 <url><loc>https://bytecommons.com/statusnook/</loc></url>
 <url><loc>https://bytecommons.com/steel/</loc></url>
 <url><loc>https://bytecommons.com/stirling-pdf/</loc></url>
@@ -2886,6 +2926,7 @@
 <url><loc>https://bytecommons.com/storyden/</loc></url>
 <url><loc>https://bytecommons.com/strapi/</loc></url>
 <url><loc>https://bytecommons.com/strawberry/</loc></url>
+<url><loc>https://bytecommons.com/streamer/</loc></url>
 <url><loc>https://bytecommons.com/streetcomplete/</loc></url>
 <url><loc>https://bytecommons.com/stremio-web/</loc></url>
 <url><loc>https://bytecommons.com/stringer/</loc></url>
@@ -2908,6 +2949,7 @@
 <url><loc>https://bytecommons.com/swe-agent/</loc></url>
 <url><loc>https://bytecommons.com/sweet-home-3d/</loc></url>
 <url><loc>https://bytecommons.com/swetrix/</loc></url>
+<url><loc>https://bytecommons.com/swingmusic/</loc></url>
 <url><loc>https://bytecommons.com/swirl-search/</loc></url>
 <url><loc>https://bytecommons.com/sylius/</loc></url>
 <url><loc>https://bytecommons.com/synara/</loc></url>
@@ -2922,6 +2964,7 @@
 <url><loc>https://bytecommons.com/taiga/</loc></url>
 <url><loc>https://bytecommons.com/tailscale/</loc></url>
 <url><loc>https://bytecommons.com/talos/</loc></url>
+<url><loc>https://bytecommons.com/tasks-md/</loc></url>
 <url><loc>https://bytecommons.com/tasks-org/</loc></url>
 <url><loc>https://bytecommons.com/taskwarrior/</loc></url>
 <url><loc>https://bytecommons.com/tdengine/</loc></url>
@@ -2970,6 +3013,7 @@
 <url><loc>https://bytecommons.com/tox/</loc></url>
 <url><loc>https://bytecommons.com/traccar/</loc></url>
 <url><loc>https://bytecommons.com/tracecat/</loc></url>
+<url><loc>https://bytecommons.com/traduora/</loc></url>
 <url><loc>https://bytecommons.com/traefik/</loc></url>
 <url><loc>https://bytecommons.com/trailbase/</loc></url>
 <url><loc>https://bytecommons.com/transfer-sh/</loc></url>
@@ -2982,6 +3026,7 @@
 <url><loc>https://bytecommons.com/trigger-dev/</loc></url>
 <url><loc>https://bytecommons.com/trilium/</loc></url>
 <url><loc>https://bytecommons.com/trino/</loc></url>
+<url><loc>https://bytecommons.com/trip/</loc></url>
 <url><loc>https://bytecommons.com/trivy/</loc></url>
 <url><loc>https://bytecommons.com/truenas/</loc></url>
 <url><loc>https://bytecommons.com/trypost/</loc></url>
@@ -3064,6 +3109,7 @@
 <url><loc>https://bytecommons.com/warrant/</loc></url>
 <url><loc>https://bytecommons.com/waterfox/</loc></url>
 <url><loc>https://bytecommons.com/waveterm/</loc></url>
+<url><loc>https://bytecommons.com/wayback/</loc></url>
 <url><loc>https://bytecommons.com/wbo/</loc></url>
 <url><loc>https://bytecommons.com/wealthfolio/</loc></url>
 <url><loc>https://bytecommons.com/weaviate/</loc></url>
@@ -3081,6 +3127,7 @@
 <url><loc>https://bytecommons.com/wger/</loc></url>
 <url><loc>https://bytecommons.com/widgetizer/</loc></url>
 <url><loc>https://bytecommons.com/wiki-js/</loc></url>
+<url><loc>https://bytecommons.com/wildduck/</loc></url>
 <url><loc>https://bytecommons.com/windmill/</loc></url>
 <url><loc>https://bytecommons.com/windscribe/</loc></url>
 <url><loc>https://bytecommons.com/windshift/</loc></url>
@@ -3121,12 +3168,15 @@
 <url><loc>https://bytecommons.com/zen-browser/</loc></url>
 <url><loc>https://bytecommons.com/zen/</loc></url>
 <url><loc>https://bytecommons.com/zenblog/</loc></url>
+<url><loc>https://bytecommons.com/zenko-cloudserver/</loc></url>
 <url><loc>https://bytecommons.com/zero/</loc></url>
 <url><loc>https://bytecommons.com/zeroclaw/</loc></url>
 <url><loc>https://bytecommons.com/zettlr/</loc></url>
 <url><loc>https://bytecommons.com/ziit/</loc></url>
+<url><loc>https://bytecommons.com/zim/</loc></url>
 <url><loc>https://bytecommons.com/zipline/</loc></url>
 <url><loc>https://bytecommons.com/zitadel/</loc></url>
+<url><loc>https://bytecommons.com/znc/</loc></url>
 <url><loc>https://bytecommons.com/znuny/</loc></url>
 <url><loc>https://bytecommons.com/zola/</loc></url>
 <url><loc>https://bytecommons.com/zoneminder/</loc></url>
