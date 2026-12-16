@@ -24847,6 +24847,571 @@
     "Kindle"
    ],
    "description": "Command line Kiwix tools: kiwix-serve, kiwix-manage, ..."
+  },
+  {
+   "name": "Safebucket",
+   "slug": "safebucket",
+   "category": "File Management & Sync",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/safebucket/safebucket",
+   "website": "https://docs.safebucket.io",
+   "alternative_to": [],
+   "description": "On-prem file sharing made simple, fast and safe."
+  },
+  {
+   "name": "docassemble",
+   "slug": "docassemble",
+   "category": "Scheduling & Event Management",
+   "license": "MIT",
+   "repository": "https://github.com/jhpyle/docassemble",
+   "website": "https://docassemble.org",
+   "alternative_to": [],
+   "description": "A free, open-source expert system for guided interviews and document assembly, based on Python, YAML, and Markdown."
+  },
+  {
+   "name": "Chevereto",
+   "slug": "chevereto",
+   "category": "Photo & Video Editors",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/chevereto/chevereto",
+   "website": "https://chevereto.com",
+   "alternative_to": [
+    "Google Photos"
+   ],
+   "description": "The mature, battle-tested, high-end, OG self-hosted image and video hosting solution trusted since 2007. Build your own Flickr / Imgur media sharing platform with complete control over your content, data, and\u2026"
+  },
+  {
+   "name": "Bitcart",
+   "slug": "bitcart",
+   "category": "Finance & Accounting",
+   "license": "MIT",
+   "repository": "https://github.com/bitcart/bitcart",
+   "website": "https://bitcart.ai",
+   "alternative_to": [
+    "Mint",
+    "QuickBooks"
+   ],
+   "description": "Bitcart is a free and open-source self-hosted payment processor for BTC, LTC, BCH, XMR, ETH, TRX, USDT and more."
+  },
+  {
+   "name": "SolidInvoice",
+   "slug": "solidinvoice",
+   "category": "Finance & Accounting",
+   "license": "MIT",
+   "repository": "https://github.com/SolidInvoice/SolidInvoice",
+   "website": "http://solidinvoice.co",
+   "alternative_to": [
+    "Mint",
+    "QuickBooks"
+   ],
+   "description": "Simple and elegant invoicing solution."
+  },
+  {
+   "name": "Kiwi IRC",
+   "slug": "kiwi-irc",
+   "category": "Collaboration & Communication",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/kiwiirc/kiwiirc",
+   "website": "https://kiwiirc.com/",
+   "alternative_to": [],
+   "description": "Next generation of the Kiwi IRC web client."
+  },
+  {
+   "name": "Ownfoil",
+   "slug": "ownfoil",
+   "category": "Gaming",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/a1ex4/ownfoil",
+   "website": "https://github.com/a1ex4/ownfoil",
+   "alternative_to": [],
+   "description": "Nintendo Switch library manager, with automated management tasks, serving your library to multiple supported clients on your Switch, with shop customization and multi user authentication."
+  },
+  {
+   "name": "Glowing Bear",
+   "slug": "glowing-bear",
+   "category": "Collaboration & Communication",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/glowing-bear/glowing-bear",
+   "website": "https://www.glowing-bear.org",
+   "alternative_to": [],
+   "description": "A web client for WeeChat."
+  },
+  {
+   "name": "OpenBudgeteer",
+   "slug": "openbudgeteer",
+   "category": "Finance & Accounting",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/TheAxelander/OpenBudgeteer",
+   "website": "https://axelander.dev",
+   "alternative_to": [
+    "Mint",
+    "QuickBooks"
+   ],
+   "description": "OpenBudgeteer is a budgeting app based on the Bucket Budgeting Principle."
+  },
+  {
+   "name": "Automad",
+   "slug": "automad",
+   "category": "Content Management Systems (CMS)",
+   "license": "Custom (O'Saasy License)",
+   "repository": "https://github.com/marcantondahmen/automad",
+   "website": "https://automad.org",
+   "alternative_to": [
+    "WordPress"
+   ],
+   "description": "A flat-file content management system and template engine."
+  },
+  {
+   "name": "pretalx",
+   "slug": "pretalx",
+   "category": "Scheduling & Event Management",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/pretalx/pretalx",
+   "website": "https://pretalx.com",
+   "alternative_to": [
+    "Eventbrite"
+   ],
+   "description": "Conference planning tool: CfP, scheduling, speaker management."
+  },
+  {
+   "name": "Calagopus",
+   "slug": "calagopus",
+   "category": "Gaming",
+   "license": "MIT",
+   "repository": "https://github.com/calagopus/panel",
+   "website": "https://calagopus.com",
+   "alternative_to": [],
+   "description": "A modern game server management panel built in Rust. Deploy, monitor, and manage Minecraft, Rust, and other game servers with industry-leading performance."
+  },
+  {
+   "name": "Strix",
+   "slug": "strix",
+   "category": "Security & Privacy",
+   "license": "MIT",
+   "repository": "https://github.com/eduard256/Strix",
+   "website": "https://github.com/eduard256/Strix",
+   "alternative_to": [],
+   "description": "Smart IP camera stream finder. Tests 102K+ URL patterns in 30 seconds. Supports 67K camera models. Generates ready Frigate/go2rtc configs."
+  },
+  {
+   "name": "PictShare",
+   "slug": "pictshare",
+   "category": "File Management & Sync",
+   "license": "AGPL-3.0+",
+   "repository": "https://github.com/HaschekSolutions/pictshare",
+   "website": "https://www.pictshare.net",
+   "alternative_to": [],
+   "description": ":camera: PictShare is an open source image, mp4, pastebin hosting service with a simple resizing and upload API that you can host yourself. :rice_scene:."
+  },
+  {
+   "name": "ChiefOnboarding",
+   "slug": "chiefonboarding",
+   "category": "Automation",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/chiefonboarding/ChiefOnboarding",
+   "website": "https://chiefonboarding.com",
+   "alternative_to": [
+    "Zapier"
+   ],
+   "description": "Free and open-source employee onboarding platform. Onboard new hires through Slack or the web portal."
+  },
+  {
+   "name": "LibreTime",
+   "slug": "libretime",
+   "category": "Media & Streaming",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/LibreTime/libretime",
+   "website": "http://libretime.org",
+   "alternative_to": [
+    "Spotify"
+   ],
+   "description": "LibreTime: Radio Broadcast & Automation Platform."
+  },
+  {
+   "name": "Bencher",
+   "slug": "bencher",
+   "category": "Developer Tools",
+   "license": "MIT / Apache-2.0",
+   "repository": "https://github.com/bencherdev/bencher",
+   "website": "https://bencher.dev",
+   "alternative_to": [],
+   "description": "Bencher - Continuous Benchmarking."
+  },
+  {
+   "name": "Karaoke Eternal",
+   "slug": "karaoke-eternal",
+   "category": "Media & Streaming",
+   "license": "ISC",
+   "repository": "https://github.com/bhj/KaraokeEternal",
+   "website": "https://www.karaoke-eternal.com",
+   "alternative_to": [
+    "Plex",
+    "Netflix"
+   ],
+   "description": "Open karaoke party system."
+  },
+  {
+   "name": "Espial",
+   "slug": "espial",
+   "category": "Note Taking & Knowledge Management",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/jonschoning/espial",
+   "website": "https://github.com/jonschoning/espial",
+   "alternative_to": [
+    "Pocket",
+    "Raindrop"
+   ],
+   "description": "Espial is an open-source, web-based bookmarking server."
+  },
+  {
+   "name": "osem",
+   "slug": "osem",
+   "category": "Scheduling & Event Management",
+   "license": "MIT",
+   "repository": "https://github.com/openSUSE/osem",
+   "website": "http://osem.io",
+   "alternative_to": [
+    "Eventbrite"
+   ],
+   "description": "Open Source Event Manager. An event management tool tailored to Free and Open Source Software conferences."
+  },
+  {
+   "name": "DOMJudge",
+   "slug": "domjudge",
+   "category": "Developer Tools",
+   "license": "GPL-2.0",
+   "repository": "https://github.com/DOMjudge/domjudge",
+   "website": "https://www.domjudge.org",
+   "alternative_to": [],
+   "description": "DOMjudge programming contest jury system."
+  },
+  {
+   "name": "DOCAT",
+   "slug": "docat",
+   "category": "Developer Tools",
+   "license": "MIT",
+   "repository": "https://github.com/docat-org/docat",
+   "website": "https://github.com/docat-org/docat",
+   "alternative_to": [],
+   "description": "Host your docs. Simple. Versioned. Fancy."
+  },
+  {
+   "name": "WYGIWYH",
+   "slug": "wygiwyh",
+   "category": "Finance & Accounting",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/eitchtee/WYGIWYH",
+   "website": "https://wygiwyh.herculino.com",
+   "alternative_to": [
+    "Mint",
+    "QuickBooks"
+   ],
+   "description": "A simple but powerful self-hosted finance tracker."
+  },
+  {
+   "name": "Rapidbay",
+   "slug": "rapidbay",
+   "category": "Media & Streaming",
+   "license": "MIT",
+   "repository": "https://github.com/hauxir/rapidbay",
+   "website": "https://github.com/hauxir/rapidbay",
+   "alternative_to": [
+    "YouTube",
+    "Vimeo"
+   ],
+   "description": "Self-hosted torrent video streaming service compatible with Chromecast, AppleTV & Kodi deployable in the cloud."
+  },
+  {
+   "name": "Budget Board",
+   "slug": "budget-board",
+   "category": "Finance & Accounting",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/teelur/budget-board",
+   "website": "https://budgetboard.net",
+   "alternative_to": [
+    "Mint",
+    "QuickBooks"
+   ],
+   "description": "A simple app for tracking monthly spending and working towards financial goals."
+  },
+  {
+   "name": "g3proxy",
+   "slug": "g3proxy",
+   "category": "Security & Privacy",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/bytedance/g3",
+   "website": "https://github.com/bytedance/g3",
+   "alternative_to": [],
+   "description": "Enterprise-oriented Generic Proxy Solutions. Maintenance mode now, please switch to use [VEY](https://github.com/VEY-OSS/vey) for new development efforts."
+  },
+  {
+   "name": "Wastebin",
+   "slug": "wastebin",
+   "category": "Developer Tools",
+   "license": "MIT",
+   "repository": "https://github.com/matze/wastebin",
+   "website": "https://bin.bloerg.net",
+   "alternative_to": [],
+   "description": "Wastebin is a pastebin."
+  },
+  {
+   "name": "Zero-K",
+   "slug": "zero-k",
+   "category": "Gaming",
+   "license": "GPL-2.0",
+   "repository": "https://github.com/ZeroK-RTS/Zero-K",
+   "website": "https://zero-k.info",
+   "alternative_to": [],
+   "description": "Open source RTS game running on the Spring/Recoil engine."
+  },
+  {
+   "name": "Notifo",
+   "slug": "notifo",
+   "category": "Collaboration & Communication",
+   "license": "MIT",
+   "repository": "https://github.com/notifo-io/notifo",
+   "website": "https://github.com/notifo-io/notifo",
+   "alternative_to": [],
+   "description": "Multi channel notification service for collaboration tools, e-commerce, news service and more."
+  },
+  {
+   "name": "phpList",
+   "slug": "phplist",
+   "category": "Marketing & Customer Engagement",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/phpList/phplist3",
+   "website": "https://www.phplist.org",
+   "alternative_to": [],
+   "description": "Fully functional Open Source email marketing manager for creating, sending, integrating, and analysing email campaigns and newsletters."
+  },
+  {
+   "name": "Textpattern",
+   "slug": "textpattern",
+   "category": "Content Management Systems (CMS)",
+   "license": "GPL-2.0",
+   "repository": "https://github.com/textpattern/textpattern",
+   "website": "https://textpattern.com",
+   "alternative_to": [
+    "WordPress"
+   ],
+   "description": "A flexible, elegant, fast and easy-to-use content management system written in PHP."
+  },
+  {
+   "name": "DDraceNetwork",
+   "slug": "ddracenetwork",
+   "category": "Gaming",
+   "license": "zlib",
+   "repository": "https://github.com/ddnet/ddnet",
+   "website": "https://ddnet.org",
+   "alternative_to": [],
+   "description": "DDraceNetwork, a free cooperative platformer game."
+  },
+  {
+   "name": "Bugzilla",
+   "slug": "bugzilla",
+   "category": "Customer Support & Success",
+   "license": "MPL-2.0",
+   "repository": "https://github.com/bugzilla/bugzilla",
+   "website": "http://www.bugzilla.org",
+   "alternative_to": [
+    "Zendesk",
+    "Freshdesk"
+   ],
+   "description": "Official repository for the Bugzilla bug tracking system. Report bugs to https://bugzilla.mozilla.org/enter_bug.cgi?product=Bugzilla&format=__default__ . Main website:."
+  },
+  {
+   "name": "Audioserve",
+   "slug": "audioserve",
+   "category": "Media & Streaming",
+   "license": "MIT",
+   "repository": "https://github.com/izderadicka/audioserve",
+   "website": "https://github.com/izderadicka/audioserve",
+   "alternative_to": [
+    "Spotify"
+   ],
+   "description": "Simple personal server to serve audiofiles files from folders. Intended primarily for audio books, but anything with decent folder structure will do."
+  },
+  {
+   "name": "LibreBooking",
+   "slug": "librebooking",
+   "category": "Scheduling & Event Management",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/LibreBooking/librebooking",
+   "website": "https://librebooking.readthedocs.io/",
+   "alternative_to": [
+    "Calendly"
+   ],
+   "description": "LibreBooking is an open-source resource scheduling solution. It provides a flexible, mobile-friendly, and extensible interface for organizations to manage resource reservations. The \"main\" branch contains the latest\u2026"
+  },
+  {
+   "name": "Concrete 5 CMS",
+   "slug": "concrete-5-cms",
+   "category": "Content Management Systems (CMS)",
+   "license": "MIT",
+   "repository": "https://github.com/concretecms/concretecms",
+   "website": "https://www.concretecms.org",
+   "alternative_to": [
+    "WordPress"
+   ],
+   "description": "Official repository for Concrete CMS development."
+  },
+  {
+   "name": "webtrees",
+   "slug": "webtrees",
+   "category": "Community & Social",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/fisharebest/webtrees",
+   "website": "https://webtrees.net",
+   "alternative_to": [],
+   "description": "Online genealogy."
+  },
+  {
+   "name": "Servas",
+   "slug": "servas",
+   "category": "Note Taking & Knowledge Management",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/beromir/Servas",
+   "website": "https://servas.app",
+   "alternative_to": [
+    "Pocket",
+    "Raindrop"
+   ],
+   "description": "A self-hosted bookmark management tool."
+  },
+  {
+   "name": "Signature PDF",
+   "slug": "signature-pdf",
+   "category": "Document Management & E-Signatures",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/24eme/signaturepdf",
+   "website": "https://pdf.24eme.fr",
+   "alternative_to": [],
+   "description": "Free open-source web software for signing PDF (alone or with others) and also organize pages, edit metadata and compress pdf."
+  },
+  {
+   "name": "Claper",
+   "slug": "claper",
+   "category": "Scheduling & Event Management",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/ClaperCo/Claper",
+   "website": "https://claper.co",
+   "alternative_to": [],
+   "description": "The ultimate tool to interact with your audience."
+  },
+  {
+   "name": "Haven",
+   "slug": "haven",
+   "category": "Content Management Systems (CMS)",
+   "license": "MIT",
+   "repository": "https://github.com/havenweb/haven",
+   "website": "https://havenweb.org",
+   "alternative_to": [
+    "WordPress",
+    "Medium"
+   ],
+   "description": "Self-hostable private blogging."
+  },
+  {
+   "name": "OTS",
+   "slug": "ots",
+   "category": "Collaboration & Communication",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/Luzifer/ots",
+   "website": "https://ots.fyi",
+   "alternative_to": [],
+   "description": "One-Time-Secret sharing platform with a symmetric 256bit AES encryption in the browser."
+  },
+  {
+   "name": "HandBrake Web",
+   "slug": "handbrake-web",
+   "category": "Automation",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/TheNickOfTime/handbrake-web",
+   "website": "https://github.com/TheNickOfTime/handbrake-web",
+   "alternative_to": [
+    "Zapier"
+   ],
+   "description": "A self-hosted platform to use HandBrake on your headless devices via a bespoke web interface. Harness the processing power of multiple devices to work on a single queue."
+  },
+  {
+   "name": "Quassel IRC",
+   "slug": "quassel-irc",
+   "category": "Collaboration & Communication",
+   "license": "GPL-2.0+",
+   "repository": "https://github.com/quassel/quassel",
+   "website": "https://quassel-irc.org/",
+   "alternative_to": [],
+   "description": "Quassel IRC: Chat comfortably. Everywhere."
+  },
+  {
+   "name": "Note Mark",
+   "slug": "note-mark",
+   "category": "Note Taking & Knowledge Management",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/enchant97/note-mark",
+   "website": "https://notemark.docs.enchantedcode.co.uk/",
+   "alternative_to": [
+    "Notion",
+    "Evernote"
+   ],
+   "description": "Note Mark is a lighting fast, web-based Markdown notes app."
+  },
+  {
+   "name": "Meme Search",
+   "slug": "meme-search",
+   "category": "Search Engines",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/neonwatty/meme-search",
+   "website": "https://meme-search.neonwatty.com/",
+   "alternative_to": [
+    "Google Search"
+   ],
+   "description": "The open source Meme Search Engine and Finder. Free and built to self-host locally with Python, Ruby, and Docker."
+  },
+  {
+   "name": "Davis",
+   "slug": "davis",
+   "category": "Scheduling & Event Management",
+   "license": "MIT",
+   "repository": "https://github.com/tchapi/davis",
+   "website": "https://github.com/tchapi/davis",
+   "alternative_to": [],
+   "description": "A modern, simple, feature-packed, fully translatable admin interface for sabre/dav based on Symfony 7 and Bootstrap."
+  },
+  {
+   "name": "Cockpit",
+   "slug": "cockpit",
+   "category": "Content Management Systems (CMS)",
+   "license": "MIT",
+   "repository": "https://github.com/Cockpit-HQ/Cockpit",
+   "website": "https://getcockpit.com",
+   "alternative_to": [
+    "WordPress"
+   ],
+   "description": "Cockpit Core - Content Platform."
+  },
+  {
+   "name": "Simple Machines Forum",
+   "slug": "simple-machines-forum",
+   "category": "Community & Social",
+   "license": "Custom (SMF License)",
+   "repository": "https://github.com/SimpleMachines/SMF",
+   "website": "https://www.simplemachines.org/",
+   "alternative_to": [
+    "Reddit",
+    "Discord"
+   ],
+   "description": "Simple Machines Forum \u2014 SMF in short \u2014 is free and open-source community forum software, delivering professional grade features in a package that allows you to set up your own online community within minutes!"
+  },
+  {
+   "name": "Mafl",
+   "slug": "mafl",
+   "category": "Infrastructure & Operations",
+   "license": "MIT",
+   "repository": "https://github.com/hywax/mafl",
+   "website": "https://mafl.hywax.space",
+   "alternative_to": [],
+   "description": "Minimalistic flexible homepage."
   }
  ]
 }
