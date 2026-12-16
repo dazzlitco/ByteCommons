@@ -8970,5 +8970,35 @@
   "stars": 10987,
   "pushed_at": "2026-12-16T15:24:28.000Z",
   "icon_url": "https://github.com/superdesigndev.png"
+ },
+ "counter": {
+  "stars": 1012,
+  "pushed_at": "2026-09-04T11:51:48.000Z",
+  "icon_url": "https://github.com/ihucos.png"
+ },
+ "calligra-suite": {
+  "stars": 209,
+  "pushed_at": "2026-11-12T04:32:51.000Z",
+  "icon_url": "https://github.com/KDE.png"
+ },
+ "internxt": {
+  "stars": 159,
+  "pushed_at": "2026-10-31T21:01:34.000Z",
+  "icon_url": "https://github.com/internxt.png"
+ },
+ "xen-orchestra": {
+  "stars": 1012,
+  "pushed_at": "2026-12-10T10:12:59.000Z",
+  "icon_url": "https://github.com/vatesfr.png"
+ },
+ "google-webfonts-helper": {
+  "stars": 13091,
+  "pushed_at": "2026-10-01T16:51:27.000Z",
+  "icon_url": "https://github.com/majodev.png"
+ },
+ "xprivo": {
+  "stars": 138,
+  "pushed_at": "2026-05-06T08:34:47.000Z",
+  "icon_url": "https://github.com/xprivo.png"
  }
 }
