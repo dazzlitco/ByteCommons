@@ -23736,6 +23736,550 @@
     "Confluence"
    ],
    "description": "A wiki system with complex functionality for simple integration and a superb interface. Store your knowledge with style: Use django models."
+  },
+  {
+   "name": "bittorrent-tracker",
+   "slug": "bittorrent-tracker",
+   "category": "File Management & Sync",
+   "license": "MIT",
+   "repository": "https://github.com/webtorrent/bittorrent-tracker",
+   "website": "https://webtorrent.io",
+   "alternative_to": [],
+   "description": "Simple, robust, BitTorrent tracker (client & server) implementation."
+  },
+  {
+   "name": "Part-DB",
+   "slug": "part-db",
+   "category": "ERP & Operations",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/Part-DB/Part-DB-server",
+   "website": "https://docs.part-db.de/",
+   "alternative_to": [],
+   "description": "Part-DB is an Open source inventory management system for your electronic components."
+  },
+  {
+   "name": "Maza ad blocking",
+   "slug": "maza-ad-blocking",
+   "category": "Infrastructure & Operations",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/tanrax/maza-ad-blocking",
+   "website": "https://maza-ad-blocking.andros.dev/",
+   "alternative_to": [],
+   "description": "Simple, native and efficient local ad blocker. Only Bash."
+  },
+  {
+   "name": "Beaver Habit Tracker",
+   "slug": "beaver-habit-tracker",
+   "category": "Project & Work Management",
+   "license": "BSD-3-Clause",
+   "repository": "https://github.com/daya0576/beaverhabits",
+   "website": "https://beaverhabits.com/demo",
+   "alternative_to": [],
+   "description": "A self-hosted habit tracking app without \"Goals\"."
+  },
+  {
+   "name": "iRedMail",
+   "slug": "iredmail",
+   "category": "Collaboration & Communication",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/iredmail/iRedMail",
+   "website": "https://www.iredmail.org/",
+   "alternative_to": [
+    "Gmail",
+    "Microsoft Outlook"
+   ],
+   "description": "Full-featured, open source mail server solution for mainstream Linux/BSD distributions."
+  },
+  {
+   "name": "IT-Tools by sharevb",
+   "slug": "it-tools-by-sharevb",
+   "category": "Developer Tools",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/sharevb/it-tools",
+   "website": "https://sharevb-it-tools.vercel.app",
+   "alternative_to": [],
+   "description": "My additions (and of others) to it-tools! (Collection of handy online tools for developers, with great UX. )."
+  },
+  {
+   "name": "Plik",
+   "slug": "plik",
+   "category": "File Management & Sync",
+   "license": "MIT",
+   "repository": "https://github.com/root-gg/plik",
+   "website": "https://plik.root.gg",
+   "alternative_to": [],
+   "description": "Plik is a temporary file upload system (Wetransfer like) in Go."
+  },
+  {
+   "name": "Publify",
+   "slug": "publify",
+   "category": "Content Management Systems (CMS)",
+   "license": "MIT",
+   "repository": "https://github.com/publify/publify",
+   "website": "http://publify.github.io/",
+   "alternative_to": [
+    "WordPress"
+   ],
+   "description": "A self hosted Web publishing platform on Rails."
+  },
+  {
+   "name": "Cypht",
+   "slug": "cypht",
+   "category": "Collaboration & Communication",
+   "license": "LGPL-2.1",
+   "repository": "https://github.com/cypht-org/cypht",
+   "website": "http://cypht.org",
+   "alternative_to": [],
+   "description": "Cypht: Lightweight Open Source webmail aggregator [PHP, JS]. Supports IMAP/SMTP, JMAP and EWS (Exchange Web Services)."
+  },
+  {
+   "name": "TimeTagger",
+   "slug": "timetagger",
+   "category": "Project & Work Management",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/almarklein/timetagger",
+   "website": "https://timetagger.app",
+   "alternative_to": [],
+   "description": "Tag your time, get the insight."
+  },
+  {
+   "name": "MantisBT",
+   "slug": "mantisbt",
+   "category": "Customer Support & Success",
+   "license": "GPL-2.0",
+   "repository": "https://github.com/mantisbt/mantisbt",
+   "website": "https://mantisbt.org",
+   "alternative_to": [
+    "Zendesk",
+    "Freshdesk"
+   ],
+   "description": "Mantis Bug Tracker (MantisBT)."
+  },
+  {
+   "name": "CUPS",
+   "slug": "cups",
+   "category": "Developer Tools",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/OpenPrinting/cups",
+   "website": "https://openprinting.github.io/cups",
+   "alternative_to": [],
+   "description": "OpenPrinting CUPS Sources."
+  },
+  {
+   "name": "Talkyard",
+   "slug": "talkyard",
+   "category": "Community & Social",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/debiki/talkyard",
+   "website": "https://www.talkyard.io",
+   "alternative_to": [
+    "Reddit",
+    "Discord"
+   ],
+   "description": "A community discussion platform: Brings together the main features from StackOverflow, Slack, Discourse, Reddit, and Disqus blog comments."
+  },
+  {
+   "name": "Damselfly",
+   "slug": "damselfly",
+   "category": "Photo & Video Editors",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/webreaper/damselfly",
+   "website": "https://github.com/webreaper/damselfly",
+   "alternative_to": [
+    "Google Photos"
+   ],
+   "description": "Damselfly is a server-based Photograph Management app. The goal of Damselfly is to index an extremely large collection of images, and allow easy search and retrieval of those images, using metadata such as the IPTC\u2026"
+  },
+  {
+   "name": "DreamFactory",
+   "slug": "dreamfactory",
+   "category": "Developer Tools",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/dreamfactorysoftware/dreamfactory",
+   "website": "https://www.dreamfactory.com",
+   "alternative_to": [],
+   "description": "DreamFactory is a secure, self-hosted enterprise data access platform that provides governed API access to any data source, connecting enterprise applications and on-prem LLMs with role-based access and identity\u2026"
+  },
+  {
+   "name": "SnappyMail",
+   "slug": "snappymail",
+   "category": "Collaboration & Communication",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/the-djmaze/snappymail",
+   "website": "https://snappymail.eu",
+   "alternative_to": [],
+   "description": "Simple, modern & fast web-based email client."
+  },
+  {
+   "name": "PufferPanel",
+   "slug": "pufferpanel",
+   "category": "Gaming",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/pufferpanel/pufferpanel",
+   "website": "https://pufferpanel.com",
+   "alternative_to": [],
+   "description": "PufferPanel is an open source game server management panel, designed for both small networks and personal use."
+  },
+  {
+   "name": "AirTrail",
+   "slug": "airtrail",
+   "category": "Maps & Navigation",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/johanohly/AirTrail",
+   "website": "http://airtrail.johan.ohly.dk/",
+   "alternative_to": [
+    "Google Maps"
+   ],
+   "description": "A modern, open-source personal flight tracking system."
+  },
+  {
+   "name": "FOSSBilling",
+   "slug": "fossbilling",
+   "category": "Finance & Accounting",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/FOSSBilling/FOSSBilling",
+   "website": "https://fossbilling.org",
+   "alternative_to": [
+    "Mint",
+    "QuickBooks"
+   ],
+   "description": "Empower your hosting business with FOSSBilling, the free and open-source solution for efficient billing and client management."
+  },
+  {
+   "name": "Bracket",
+   "slug": "bracket",
+   "category": "Scheduling & Event Management",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/evroon/bracket",
+   "website": "https://docs.bracketapp.nl",
+   "alternative_to": [],
+   "description": "Selfhosted tournament system."
+  },
+  {
+   "name": "MongooseIM",
+   "slug": "mongooseim",
+   "category": "Collaboration & Communication",
+   "license": "GPL-2.0",
+   "repository": "https://github.com/esl/MongooseIM",
+   "website": "https://trymongoose.im",
+   "alternative_to": [],
+   "description": "MongooseIM is Erlang Solutions' robust, scalable and efficient XMPP server, aimed at large installations. Specifically designed for enterprise purposes, it is fault-tolerant and can utilise the resources of multiple\u2026"
+  },
+  {
+   "name": "Routr",
+   "slug": "routr",
+   "category": "Collaboration & Communication",
+   "license": "MIT",
+   "repository": "https://github.com/fonoster/routr",
+   "website": "https://routr.io",
+   "alternative_to": [],
+   "description": "The future of programmable SIP servers."
+  },
+  {
+   "name": "Hypersomnia",
+   "slug": "hypersomnia",
+   "category": "Gaming",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/TeamHypersomnia/Hypersomnia",
+   "website": "https://hypersomnia.io/",
+   "alternative_to": [],
+   "description": "Multiplayer top-down shooter made from scratch in C++. Web version: https://play.hypersomnia.io Made in \ud83c\uddf5\ud83c\uddf1."
+  },
+  {
+   "name": "Review Board",
+   "slug": "review-board",
+   "category": "Project & Work Management",
+   "license": "MIT",
+   "repository": "https://github.com/reviewboard/reviewboard",
+   "website": "https://www.reviewboard.org/",
+   "alternative_to": [
+    "Jira",
+    "GitHub"
+   ],
+   "description": "An extensible and friendly code review tool for projects and companies of all sizes."
+  },
+  {
+   "name": "ZenTao",
+   "slug": "zentao",
+   "category": "Project & Work Management",
+   "license": "ZPL-1.2 / AGPL-3.0",
+   "repository": "https://github.com/easysoft/zentaopms",
+   "website": "http://www.zentao.net",
+   "alternative_to": [
+    "Jira",
+    "GitHub"
+   ],
+   "description": "Zentao is an agile(scrum) project management system/tool, Free Upgrade Forever!\u200b."
+  },
+  {
+   "name": "SabreDAV",
+   "slug": "sabredav",
+   "category": "Scheduling & Event Management",
+   "license": "BSD-3-Clause",
+   "repository": "https://github.com/sabre-io/dav",
+   "website": "http://sabre.io",
+   "alternative_to": [],
+   "description": "Sabre/dav is a CalDAV, CardDAV and WebDAV framework for PHP."
+  },
+  {
+   "name": "UUSEC WAF",
+   "slug": "uusec-waf",
+   "category": "Infrastructure & Operations",
+   "license": "BSD-2-Clause",
+   "repository": "https://github.com/Safe3/uusec-waf",
+   "website": "https://waf.uusec.com",
+   "alternative_to": [],
+   "description": "Industry-leading free, high-performance, AI and semantic technology Web Application Firewall and API Security Gateway (WAAP) - UUSEC WAF."
+  },
+  {
+   "name": "Apache Solr",
+   "slug": "apache-solr",
+   "category": "Search Engines",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/apache/solr",
+   "website": "https://solr.apache.org/",
+   "alternative_to": [
+    "Google Search"
+   ],
+   "description": "Apache Solr open-source search software."
+  },
+  {
+   "name": "HortusFox",
+   "slug": "hortusfox",
+   "category": "Developer Tools",
+   "license": "MIT",
+   "repository": "https://github.com/danielbrendel/hortusfox-web",
+   "website": "https://www.hortusfox.com",
+   "alternative_to": [],
+   "description": "Self-hosted collaborative plant management and tracking system for plant enthusiasts."
+  },
+  {
+   "name": "LMS",
+   "slug": "lms",
+   "category": "Media & Streaming",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/epoupon/lms",
+   "website": "http://lms-demo.poupon.dev",
+   "alternative_to": [
+    "Spotify"
+   ],
+   "description": "Lightweight Music Server. Access your self-hosted music using a web interface."
+  },
+  {
+   "name": "Elgg",
+   "slug": "elgg",
+   "category": "Community & Social",
+   "license": "MIT / GPL-2.0",
+   "repository": "https://github.com/Elgg/Elgg",
+   "website": "https://elgg.org",
+   "alternative_to": [
+    "Reddit",
+    "Discord"
+   ],
+   "description": "A social networking engine in PHP/MySQL."
+  },
+  {
+   "name": "Atomic Server",
+   "slug": "atomic-server",
+   "category": "Note Taking & Knowledge Management",
+   "license": "MIT",
+   "repository": "https://github.com/ontola/atomic-server",
+   "website": "https://atomicserver.eu",
+   "alternative_to": [],
+   "description": "An open source headless CMS / real-time database. Powerful table editor, full-text search, and SDKs for JS / React / Svelte."
+  },
+  {
+   "name": "Slink",
+   "slug": "slink",
+   "category": "File Management & Sync",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/andrii-kryvoviaz/slink",
+   "website": "https://docs.slinkapp.io",
+   "alternative_to": [],
+   "description": "Self-hosted image hosting and sharing platform with private links, collections, S3/SMB storage, OIDC SSO and ShareX support."
+  },
+  {
+   "name": "Middleware",
+   "slug": "middleware",
+   "category": "Web & Product Analytics",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/middlewarehq/middleware",
+   "website": "https://middlewarehq.com",
+   "alternative_to": [
+    "Google Analytics"
+   ],
+   "description": "Open-source DORA metrics platform for engineering teams."
+  },
+  {
+   "name": "Alf.io",
+   "slug": "alf-io",
+   "category": "Scheduling & Event Management",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/alfio-event/alf.io",
+   "website": "https://alf.io",
+   "alternative_to": [
+    "Calendly"
+   ],
+   "description": "Alf.io - The open source ticket reservation system for conferences, trade shows, workshops, meetups."
+  },
+  {
+   "name": "Watcharr",
+   "slug": "watcharr",
+   "category": "Media & Streaming",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/sbondCo/Watcharr",
+   "website": "https://watcharr.app",
+   "alternative_to": [],
+   "description": "Open source, self-hostable watched list for all your content (movies, tv series, anime, games) with user authentication, modern and clean UI and a very simple setup."
+  },
+  {
+   "name": "Otter Wiki",
+   "slug": "otter-wiki",
+   "category": "Note Taking & Knowledge Management",
+   "license": "MIT",
+   "repository": "https://github.com/redimp/otterwiki",
+   "website": "https://otterwiki.com",
+   "alternative_to": [
+    "Confluence"
+   ],
+   "description": "A minimalistic wiki powered by python, markdown and git."
+  },
+  {
+   "name": "CyTube",
+   "slug": "cytube",
+   "category": "Media & Streaming",
+   "license": "MIT",
+   "repository": "https://github.com/calzoneman/sync",
+   "website": "https://github.com/calzoneman/sync",
+   "alternative_to": [
+    "YouTube",
+    "Vimeo"
+   ],
+   "description": "Node.JS Server and JavaScript/HTML Client for synchronizing online media."
+  },
+  {
+   "name": "Warracker",
+   "slug": "warracker",
+   "category": "Developer Tools",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/sassanix/Warracker",
+   "website": "https://warracker.com",
+   "alternative_to": [],
+   "description": "Warracker is an open source, self-hostable warranty tracker to monitor expirations, store receipts, files. You own the data, your rules!"
+  },
+  {
+   "name": "Domain Locker",
+   "slug": "domain-locker",
+   "category": "Developer Tools",
+   "license": "MIT",
+   "repository": "https://github.com/lissy93/domain-locker",
+   "website": "https://domain-locker.com",
+   "alternative_to": [],
+   "description": "The all-in-one tool, for keeping track of your domain name portfolio. Got domain names? Get Domain Locker!"
+  },
+  {
+   "name": "openSIPS",
+   "slug": "opensips",
+   "category": "Collaboration & Communication",
+   "license": "GPL-2.0",
+   "repository": "https://github.com/OpenSIPS/opensips",
+   "website": "https://opensips.org",
+   "alternative_to": [],
+   "description": "OpenSIPS is a GPL implementation of a multi-functionality SIP Server that targets to deliver a high-level technical solution (performance, security and quality) to be used in professional SIP server platforms."
+  },
+  {
+   "name": "GlobaLeaks",
+   "slug": "globaleaks",
+   "category": "Collaboration & Communication",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/globaleaks/globaleaks-whistleblowing-software",
+   "website": "https://globaleaks.org",
+   "alternative_to": [],
+   "description": "GlobaLeaks is a free and open-source whistleblowing software enabling anyone to easily set up and maintain a secure reporting platform."
+  },
+  {
+   "name": "Transmute",
+   "slug": "transmute",
+   "category": "Developer Tools",
+   "license": "MIT",
+   "repository": "https://github.com/transmute-app/transmute",
+   "website": "https://transmute.sh",
+   "alternative_to": [],
+   "description": "Self hosted file converter and compression tool for images, video, audio, json, excel and more. Supports over 3,000 conversions!"
+  },
+  {
+   "name": "Revive Adserver",
+   "slug": "revive-adserver",
+   "category": "Developer Tools",
+   "license": "GPL-2.0",
+   "repository": "https://github.com/revive-adserver/revive-adserver",
+   "website": "http://www.revive-adserver.com/download/",
+   "alternative_to": [],
+   "description": "The world's most popular free, open source ad serving system. You can download the latest release at:."
+  },
+  {
+   "name": "WinterCMS",
+   "slug": "wintercms",
+   "category": "Content Management Systems (CMS)",
+   "license": "MIT",
+   "repository": "https://github.com/wintercms/winter",
+   "website": "https://wintercms.com",
+   "alternative_to": [
+    "WordPress"
+   ],
+   "description": "Free, open-source, self-hosted CMS platform based on the Laravel PHP Framework."
+  },
+  {
+   "name": "Databag",
+   "slug": "databag",
+   "category": "Collaboration & Communication",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/balzack/databag",
+   "website": "https://github.com/balzack/databag",
+   "alternative_to": [],
+   "description": "Fast & lightweight self-hosted messenger."
+  },
+  {
+   "name": "eLabFTW",
+   "slug": "elabftw",
+   "category": "Content Management Systems (CMS)",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/elabftw/elabftw",
+   "website": "https://www.elabftw.net",
+   "alternative_to": [
+    "WordPress"
+   ],
+   "description": ":notebook: eLabFTW is the most popular open source electronic lab notebook for research labs."
+  },
+  {
+   "name": "Keeper.sh",
+   "slug": "keeper-sh",
+   "category": "Scheduling & Event Management",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/ridafkih/keeper.sh",
+   "website": "https://www.keeper.sh",
+   "alternative_to": [],
+   "description": "Calendar sync tool & universal calendar MCP server. Aggregate, sync and control calendars on Google, Outlook, Office 365, iCloud, CalDAV or ICS."
+  },
+  {
+   "name": "Databunker",
+   "slug": "databunker",
+   "category": "Databases",
+   "license": "MIT",
+   "repository": "https://github.com/securitybunker/databunker",
+   "website": "https://databunker.org/",
+   "alternative_to": [],
+   "description": "Secure Vault for Customer PII/PHI/PCI/KYC Records."
+  },
+  {
+   "name": "Accent",
+   "slug": "accent",
+   "category": "Developer Tools",
+   "license": "BSD-3-Clause",
+   "repository": "https://github.com/mirego/accent",
+   "website": "https://www.accent.reviews",
+   "alternative_to": [],
+   "description": "The first developer-oriented translation tool. True asynchronous flow between translators and your team."
   }
  ]
 }
