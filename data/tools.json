@@ -25412,6 +25412,562 @@
    "website": "https://mafl.hywax.space",
    "alternative_to": [],
    "description": "Minimalistic flexible homepage."
+  },
+  {
+   "name": "Jelu",
+   "slug": "jelu",
+   "category": "Developer Tools",
+   "license": "MIT",
+   "repository": "https://github.com/bayang/jelu",
+   "website": "https://github.com/bayang/jelu",
+   "alternative_to": [],
+   "description": "Self hosted read and to-read list book tracker."
+  },
+  {
+   "name": "WonderCMS",
+   "slug": "wondercms",
+   "category": "Content Management Systems (CMS)",
+   "license": "MIT",
+   "repository": "https://github.com/WonderCMS/wondercms",
+   "website": "https://wondercms.com",
+   "alternative_to": [
+    "WordPress"
+   ],
+   "description": "Fast and small flat file CMS (5 files). Built with PHP, JSON database."
+  },
+  {
+   "name": "Webtor",
+   "slug": "webtor",
+   "category": "File Management & Sync",
+   "license": "MIT",
+   "repository": "https://github.com/webtor-io/self-hosted",
+   "website": "https://webtor.io",
+   "alternative_to": [],
+   "description": "Self-hosted version of webtor.io implemented as an all-in-one Docker image."
+  },
+  {
+   "name": "4ga Boards",
+   "slug": "4ga-boards",
+   "category": "Project & Work Management",
+   "license": "MIT",
+   "repository": "https://github.com/RARgames/4gaBoards",
+   "website": "https://4gaboards.com",
+   "alternative_to": [
+    "Todoist",
+    "Trello"
+   ],
+   "description": "Straightforward realtime kanban boards management for intuitive task tracking. 4ga Boards features an elegant dark mode, collapsible todo lists, and multitasking tools to supercharge your team's productivity."
+  },
+  {
+   "name": "s-cart",
+   "slug": "s-cart",
+   "category": "E-commerce Platforms",
+   "license": "MIT",
+   "repository": "https://github.com/gp247-official/s-cart",
+   "website": "https://gp247.net/en/s-cart.html",
+   "alternative_to": [
+    "Shopify"
+   ],
+   "description": "S-Cart is free, open-source e-commerce software built on GP247 and Laravel. Multi-vendor, multi-store, MCP-ready."
+  },
+  {
+   "name": "Kibitzr",
+   "slug": "kibitzr",
+   "category": "Automation",
+   "license": "MIT",
+   "repository": "https://github.com/kibitzr/kibitzr",
+   "website": "https://kibitzr.github.io",
+   "alternative_to": [
+    "Zapier"
+   ],
+   "description": "Personal Web Assistant."
+  },
+  {
+   "name": "Wishlist",
+   "slug": "wishlist",
+   "category": "Developer Tools",
+   "license": "MIT",
+   "repository": "https://github.com/cmintey/wishlist",
+   "website": "https://github.com/cmintey/wishlist",
+   "alternative_to": [],
+   "description": "Wishlist is a self-hosted wishlist application that you can share with your friends and family. You no longer have to wonder what to get your family for the holidays, simply check their wishlist and claim any\u2026"
+  },
+  {
+   "name": "Ideon",
+   "slug": "ideon",
+   "category": "Project & Work Management",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/3xpyth0n/ideon",
+   "website": "https://www.theideon.com",
+   "alternative_to": [
+    "Jira",
+    "GitHub"
+   ],
+   "description": "Your project is scattered across too many tools. Map the chaos on an infinite canvas where notes, files, TO-DOs (and more!) finally live together."
+  },
+  {
+   "name": "Firefox Account Server",
+   "slug": "firefox-account-server",
+   "category": "Note Taking & Knowledge Management",
+   "license": "MPL-2.0",
+   "repository": "https://github.com/mozilla/fxa",
+   "website": "https://mozilla.github.io/ecosystem-platform/",
+   "alternative_to": [
+    "Pocket",
+    "Raindrop"
+   ],
+   "description": "Monorepo for Mozilla Accounts (formerly Firefox Accounts)."
+  },
+  {
+   "name": "Openmeetings",
+   "slug": "openmeetings",
+   "category": "Collaboration & Communication",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/apache/openmeetings",
+   "website": "https://github.com/apache/openmeetings",
+   "alternative_to": [],
+   "description": "Mirror of Apache Openmeetings."
+  },
+  {
+   "name": "Enigma 1/2 BBS",
+   "slug": "enigma-1-2-bbs",
+   "category": "Community & Social",
+   "license": "BSD-2-Clause",
+   "repository": "https://github.com/NuSkooler/enigma-bbs",
+   "website": "https://enigma-bbs.github.io",
+   "alternative_to": [
+    "Reddit",
+    "Discord"
+   ],
+   "description": "ENiGMA\u00bd BBS Software."
+  },
+  {
+   "name": "Atheos",
+   "slug": "atheos",
+   "category": "Developer Tools",
+   "license": "MIT",
+   "repository": "https://github.com/Atheos/Atheos",
+   "website": "https://www.atheos.io/",
+   "alternative_to": [],
+   "description": "A self-hosted browser-based cloud IDE, updated from Codiad IDE."
+  },
+  {
+   "name": "Scribble.rs",
+   "slug": "scribble-rs",
+   "category": "Gaming",
+   "license": "BSD-3-Clause",
+   "repository": "https://github.com/scribble-rs/scribble.rs",
+   "website": "https://github.com/scribble-rs/scribble.rs",
+   "alternative_to": [],
+   "description": "The free and privacy respecting pictionary game - Play at https://scribblers.bios-marcel.link."
+  },
+  {
+   "name": "OpenSlides",
+   "slug": "openslides",
+   "category": "Scheduling & Event Management",
+   "license": "MIT",
+   "repository": "https://github.com/OpenSlides/OpenSlides",
+   "website": "https://openslides.com",
+   "alternative_to": [
+    "Eventbrite"
+   ],
+   "description": "The digital motion and assembly system."
+  },
+  {
+   "name": "Django-CRM",
+   "slug": "django-crm",
+   "category": "CRM & Sales",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/DjangoCRM/django-crm",
+   "website": "https://DjangoCRM.github.io/info/",
+   "alternative_to": [
+    "Salesforce",
+    "HubSpot"
+   ],
+   "description": "CRM and Task management software, Email marketing and many more. Django CRM software app is built for individual use by businesses of any size or freelancers and is designed to provide easy customization and quick\u2026"
+  },
+  {
+   "name": "SHKeeper",
+   "slug": "shkeeper",
+   "category": "Finance & Accounting",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/vsys-host/shkeeper.io",
+   "website": "https://shkeeper.io/",
+   "alternative_to": [
+    "Mint",
+    "QuickBooks"
+   ],
+   "description": "SHKeeper is a self-hosted and open-source cryptocurrency gateway payment processor. It's integrate with popular CMS, any e-commerce, your own code or product."
+  },
+  {
+   "name": "Kept Notes",
+   "slug": "kept-notes",
+   "category": "Project & Work Management",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/ericerkz/kept",
+   "website": "https://keepitkept.xyz/",
+   "alternative_to": [
+    "Todoist",
+    "Trello"
+   ],
+   "description": "Google Keep-style notes for iOS, Android, and self-hosting. Offline-first, with optional sync."
+  },
+  {
+   "name": "Manage My Damn Life",
+   "slug": "manage-my-damn-life",
+   "category": "Scheduling & Event Management",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/intri-in/manage-my-damn-life-nextjs",
+   "website": "https://intri.in/manage-my-damn-life/",
+   "alternative_to": [],
+   "description": "Manage My Damn Life (MMDL) is a self-hosted frontend for managing your CalDAV tasks and calendars."
+  },
+  {
+   "name": "Cyrus IMAP",
+   "slug": "cyrus-imap",
+   "category": "Collaboration & Communication",
+   "license": "BSD-style (CMU)",
+   "repository": "https://github.com/cyrusimap/cyrus-imapd",
+   "website": "http://cyrusimap.org",
+   "alternative_to": [],
+   "description": "Cyrus IMAP is an email, contacts and calendar server."
+  },
+  {
+   "name": "Marmot",
+   "slug": "marmot",
+   "category": "Note Taking & Knowledge Management",
+   "license": "MIT",
+   "repository": "https://github.com/marmotdata/marmot",
+   "website": "https://marmotdata.io",
+   "alternative_to": [],
+   "description": "The open source knowledgehouse for your company. Marmot knows what your data means, governs who may use it and runs every query your people and agents make, checked and recorded. Catalog, lineage, governed SQL and an\u2026"
+  },
+  {
+   "name": "Gibbon",
+   "slug": "gibbon",
+   "category": "Education & Learning",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/GibbonEdu/core",
+   "website": "https://gibbonedu.org",
+   "alternative_to": [],
+   "description": "Gibbon is a flexible, open source school management platform designed to make life better for teachers, students, parents and leaders."
+  },
+  {
+   "name": "QuickShare",
+   "slug": "quickshare",
+   "category": "File Management & Sync",
+   "license": "LGPL-3.0",
+   "repository": "https://github.com/ihexxa/quickshare",
+   "website": "https://ihexxa.github.io/quickshare.site",
+   "alternative_to": [],
+   "description": "Quick and simple file sharing between different devices, built with Go, React and Typescript."
+  },
+  {
+   "name": "BookLogr",
+   "slug": "booklogr",
+   "category": "Document Management & E-Signatures",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/Mozzo1000/booklogr",
+   "website": "https://booklogr.app",
+   "alternative_to": [
+    "Kindle"
+   ],
+   "description": "A simple, self-hosted service to keep track of your personal library."
+  },
+  {
+   "name": "dpaste",
+   "slug": "dpaste",
+   "category": "Developer Tools",
+   "license": "MIT",
+   "repository": "https://github.com/DarrenOfficial/dpaste",
+   "website": "https://dpaste.org",
+   "alternative_to": [],
+   "description": "The Django project driving dpaste.org."
+  },
+  {
+   "name": "Wiki-Go",
+   "slug": "wiki-go",
+   "category": "Note Taking & Knowledge Management",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/leomoon-studios/wiki-go",
+   "website": "https://wikigo.leomoon.com",
+   "alternative_to": [
+    "Confluence"
+   ],
+   "description": "A modern, feature-rich, databaseless flat-file wiki platform built with Go."
+  },
+  {
+   "name": "gocron",
+   "slug": "gocron",
+   "category": "Automation",
+   "license": "MIT",
+   "repository": "https://github.com/flohoss/gocron",
+   "website": "https://github.com/flohoss/gocron",
+   "alternative_to": [
+    "Zapier"
+   ],
+   "description": "A task scheduler built with Go and Vue.js that allows users to specify recurring jobs via a simple YAML configuration file. The scheduler reads job definitions, executes commands at specified times using cron\u2026"
+  },
+  {
+   "name": "Pingvin Share X",
+   "slug": "pingvin-share-x",
+   "category": "File Management & Sync",
+   "license": "BSD-2-Clause",
+   "repository": "https://github.com/smp46/pingvin-share-x",
+   "website": "https://smp46.github.io/pingvin-share-x/",
+   "alternative_to": [],
+   "description": "Pingvin Share X is a secure and easy self-hosted file sharing platform."
+  },
+  {
+   "name": "Photofield",
+   "slug": "photofield",
+   "category": "Photo & Video Editors",
+   "license": "MIT",
+   "repository": "https://github.com/SmilyOrg/photofield",
+   "website": "https://photofield.dev/",
+   "alternative_to": [
+    "Google Photos"
+   ],
+   "description": "A self-hosted non-invasive single-binary photo gallery with a focus on speed and simplicity."
+  },
+  {
+   "name": "Wavelog",
+   "slug": "wavelog",
+   "category": "Developer Tools",
+   "license": "MIT",
+   "repository": "https://github.com/wavelog/wavelog",
+   "website": "https://www.wavelog.org",
+   "alternative_to": [],
+   "description": "Webbased Amateur Radio Logging Software - Log your contacts from everywhere!"
+  },
+  {
+   "name": "Xandikos",
+   "slug": "xandikos",
+   "category": "Scheduling & Event Management",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/jelmer/xandikos",
+   "website": "https://www.xandikos.org/",
+   "alternative_to": [],
+   "description": "A CalDAV/CardDAV server backed by Git."
+  },
+  {
+   "name": "OpenReader",
+   "slug": "openreader",
+   "category": "Developer Tools",
+   "license": "MIT",
+   "repository": "https://github.com/richardr1126/openreader",
+   "website": "https://openreader.richardr.dev",
+   "alternative_to": [],
+   "description": "An open-source read-along document reader server with high-quality TTS options, synchronized highlighting, and audiobook export for EPUB, PDF, DOCX, TXT, and MD."
+  },
+  {
+   "name": "Koha",
+   "slug": "koha",
+   "category": "Document Management & E-Signatures",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/Koha-Community/Koha",
+   "website": "https://koha-community.org/",
+   "alternative_to": [],
+   "description": "Koha is a free software integrated library system (ILS). Koha is distributed under the GNU GPL version 3 or later. ***Note: this is a synced mirror of the official Koha repo. Note: This project uses its own bug\u2026"
+  },
+  {
+   "name": "Bolt CMS",
+   "slug": "bolt-cms",
+   "category": "Content Management Systems (CMS)",
+   "license": "MIT",
+   "repository": "https://github.com/bolt/core",
+   "website": "https://boltcms.io",
+   "alternative_to": [
+    "WordPress"
+   ],
+   "description": "Bolt core."
+  },
+  {
+   "name": "OpenSMTPD",
+   "slug": "opensmtpd",
+   "category": "Collaboration & Communication",
+   "license": "BSD / ISC",
+   "repository": "https://github.com/OpenSMTPD/OpenSMTPD",
+   "website": "http://www.opensmtpd.org",
+   "alternative_to": [],
+   "description": "This is official OpenSMTPD Portable repository. Forks, pull requests and other contributions are welcome!"
+  },
+  {
+   "name": "ngircd",
+   "slug": "ngircd",
+   "category": "Collaboration & Communication",
+   "license": "GPL-2.0",
+   "repository": "https://github.com/ngircd/ngircd",
+   "website": "http://ngircd.barton.de/",
+   "alternative_to": [],
+   "description": "Free, portable and lightweight Internet Relay Chat server."
+  },
+  {
+   "name": "REI3",
+   "slug": "rei3",
+   "category": "Finance & Accounting",
+   "license": "MIT",
+   "repository": "https://github.com/r3-team/r3",
+   "website": "https://rei3.de",
+   "alternative_to": [
+    "Mint",
+    "QuickBooks"
+   ],
+   "description": "REI3 - Free and open low code."
+  },
+  {
+   "name": "Ocular",
+   "slug": "ocular",
+   "category": "Finance & Accounting",
+   "license": "MIT",
+   "repository": "https://github.com/simonwep/ocular",
+   "website": "https://simonwep.github.io/ocular",
+   "alternative_to": [
+    "Mint",
+    "QuickBooks"
+   ],
+   "description": "Ocular - A fancy, simplistic, beautiful and straight-forward, open-source budgeting tracking app to track your budget across the years. Easy to use, to get started and to set up. Zero AI."
+  },
+  {
+   "name": "plugNmeet",
+   "slug": "plugnmeet",
+   "category": "Collaboration & Communication",
+   "license": "MIT",
+   "repository": "https://github.com/mynaparrot/plugNmeet-server",
+   "website": "https://www.plugnmeet.org",
+   "alternative_to": [
+    "Zoom",
+    "Google Meet"
+   ],
+   "description": "The open-source, self-hosted video conferencing software. Scalable, customizable, and with a powerful AI Meeting Agent."
+  },
+  {
+   "name": "RSS Monster",
+   "slug": "rss-monster",
+   "category": "Note Taking & Knowledge Management",
+   "license": "MIT",
+   "repository": "https://github.com/pietheinstrengholt/rssmonster",
+   "website": "https://pietheinstrengholt.github.io/rssmonster/",
+   "alternative_to": [
+    "Feedly",
+    "Pocket"
+   ],
+   "description": "Modern, self-hosted RSS reader with smart folders, powerful search, and a clean three-pane reading experience. Built with Vue and Express."
+  },
+  {
+   "name": "LedgerSMB",
+   "slug": "ledgersmb",
+   "category": "ERP & Operations",
+   "license": "GPL-2.0",
+   "repository": "https://github.com/ledgersmb/LedgerSMB",
+   "website": "https://ledgersmb.org",
+   "alternative_to": [],
+   "description": "Double-entry accounting & ERP for the web."
+  },
+  {
+   "name": "Cloudlog",
+   "slug": "cloudlog",
+   "category": "Developer Tools",
+   "license": "MIT",
+   "repository": "https://github.com/magicbug/cloudlog",
+   "website": "https://cloudlog.org",
+   "alternative_to": [],
+   "description": "Cloudlog is a web-based amateur radio logging application built with PHP and MySQL. It supports a wide range of station logging activities, from HF to microwave, and integrates with companion tools for CAT control\u2026"
+  },
+  {
+   "name": "Para",
+   "slug": "para",
+   "category": "Developer Tools",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/erudika/para",
+   "website": "https://paraio.org",
+   "alternative_to": [],
+   "description": "Multitenant backend server for building web and mobile apps rapidly. The backend for busy developers. (self-hosted or hosted)."
+  },
+  {
+   "name": "paaster",
+   "slug": "paaster",
+   "category": "Developer Tools",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/WardPearce/paaster",
+   "website": "https://paaster.io",
+   "alternative_to": [],
+   "description": "Paaster is a secure and user-friendly pastebin application that prioritizes privacy and simplicity. With end-to-end encryption and paste history, Paaster ensures that your pasted code remains confidential and accessible."
+  },
+  {
+   "name": "Sup3rS3cretMes5age",
+   "slug": "sup3rs3cretmes5age",
+   "category": "Developer Tools",
+   "license": "MIT",
+   "repository": "https://github.com/algolia/sup3rS3cretMes5age",
+   "website": "https://github.com/algolia/sup3rS3cretMes5age",
+   "alternative_to": [],
+   "description": "Simple to use, simple to deploy, one time self destruct messaging service, with hashicorp vault as a backend."
+  },
+  {
+   "name": "Starbase 80",
+   "slug": "starbase-80",
+   "category": "Infrastructure & Operations",
+   "license": "MIT",
+   "repository": "https://github.com/notclickable-jordan/starbase-80",
+   "website": "https://notclickable-jordan.github.io/starbase-80/",
+   "alternative_to": [],
+   "description": "A nice Docker homepage."
+  },
+  {
+   "name": "Omeka",
+   "slug": "omeka",
+   "category": "Content Management Systems (CMS)",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/omeka/Omeka",
+   "website": "http://omeka.org",
+   "alternative_to": [
+    "WordPress"
+   ],
+   "description": "A flexible web publishing platform for the display of library, museum and scholarly collections, archives and exhibitions."
+  },
+  {
+   "name": "reader",
+   "slug": "reader",
+   "category": "Note Taking & Knowledge Management",
+   "license": "BSD-3-Clause",
+   "repository": "https://github.com/lemon24/reader",
+   "website": "https://reader.readthedocs.io",
+   "alternative_to": [
+    "Feedly",
+    "Pocket"
+   ],
+   "description": "A Python feed reader library."
+  },
+  {
+   "name": "WebHook Tester",
+   "slug": "webhook-tester",
+   "category": "Developer Tools",
+   "license": "MIT",
+   "repository": "https://github.com/tarampampam/webhook-tester",
+   "website": "https://wh.tarampamp.am#its-just-a-demo",
+   "alternative_to": [],
+   "description": "Powerful tool for testing WebHooks and more."
+  },
+  {
+   "name": "Papermerge",
+   "slug": "papermerge",
+   "category": "Document Management & E-Signatures",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/papermerge/papermerge-core",
+   "website": "https://papermerge.dev",
+   "alternative_to": [],
+   "description": "Papermerge OSS."
+  },
+  {
+   "name": "Graphweaver",
+   "slug": "graphweaver",
+   "category": "Developer Tools",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/exogee-technology/graphweaver",
+   "website": "https://graphweaver.com",
+   "alternative_to": [],
+   "description": "Turn multiple data sources into a single GraphQL API."
   }
  ]
 }
