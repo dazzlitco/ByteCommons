@@ -8950,5 +8950,25 @@
   "stars": 501,
   "pushed_at": "2026-12-06T17:09:46.000Z",
   "icon_url": "https://github.com/xenocrat.png"
+ },
+ "capjs": {
+  "stars": 8732,
+  "pushed_at": "2026-12-16T13:50:32.000Z",
+  "icon_url": "https://github.com/tiagozip.png"
+ },
+ "openpanel-co": {
+  "stars": 796,
+  "pushed_at": "2026-12-16T14:15:05.000Z",
+  "icon_url": "https://github.com/stefanpejcic.png"
+ },
+ "revel": {
+  "stars": 124,
+  "pushed_at": "2026-12-16T00:04:54.000Z",
+  "icon_url": "https://github.com/letsrevel.png"
+ },
+ "treg": {
+  "stars": 10987,
+  "pushed_at": "2026-12-16T15:24:28.000Z",
+  "icon_url": "https://github.com/superdesigndev.png"
  }
 }
