@@ -25968,6 +25968,153 @@
    "website": "https://graphweaver.com",
    "alternative_to": [],
    "description": "Turn multiple data sources into a single GraphQL API."
+  },
+  {
+   "name": "Omeka S",
+   "slug": "omeka-s",
+   "category": "Document Management & E-Signatures",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/omeka/omeka-s",
+   "website": "https://github.com/omeka/omeka-s",
+   "alternative_to": [],
+   "description": "Omeka S is a web publication system for universities, galleries, libraries, archives, and museums. It consists of a local network of independently curated exhibits sharing a collaboratively built pool of items,\u2026"
+  },
+  {
+   "name": "TeamMapper",
+   "slug": "teammapper",
+   "category": "Note Taking & Knowledge Management",
+   "license": "MIT",
+   "repository": "https://github.com/b310-digital/teammapper",
+   "website": "https://teammapper.org",
+   "alternative_to": [],
+   "description": "Mindmapping made simple: Host and create your own mindmaps. Share your mindmap sessions with your team and collaborate on mindmaps."
+  },
+  {
+   "name": "WikiDocs",
+   "slug": "wikidocs",
+   "category": "Note Taking & Knowledge Management",
+   "license": "MIT",
+   "repository": "https://github.com/Zavy86/WikiDocs",
+   "website": "https://www.wikidocs.app",
+   "alternative_to": [
+    "Confluence"
+   ],
+   "description": "Just a databaseless markdown flat-file wiki."
+  },
+  {
+   "name": "UnrealIRCd",
+   "slug": "unrealircd",
+   "category": "Collaboration & Communication",
+   "license": "GPL-2.0",
+   "repository": "https://github.com/unrealircd/unrealircd",
+   "website": "https://www.unrealircd.org",
+   "alternative_to": [],
+   "description": "Official UnrealIRCd repository. Downloads are available from our site."
+  },
+  {
+   "name": "PodFetch",
+   "slug": "podfetch",
+   "category": "Media & Streaming",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/SamTV12345/PodFetch",
+   "website": "https://podfetch-docs.samtv.fyi/",
+   "alternative_to": [],
+   "description": "A sleek and efficient podcast downloader."
+  },
+  {
+   "name": "MiroTalk C2C",
+   "slug": "mirotalk-c2c",
+   "category": "Collaboration & Communication",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/miroslavpejic85/mirotalkc2c",
+   "website": "https://c2c.mirotalk.com",
+   "alternative_to": [
+    "Zoom",
+    "Google Meet"
+   ],
+   "description": "Open-source, self-hosted WebRTC 1-to-1 video calling for private real-time communication. Build secure browser-based consultations, coaching, support, telehealth, and other video call experiences with peer-to-peer\u2026"
+  },
+  {
+   "name": "MistServer",
+   "slug": "mistserver",
+   "category": "Media & Streaming",
+   "license": "Unlicense",
+   "repository": "https://github.com/DDVTECH/mistserver",
+   "website": "https://github.com/DDVTECH/mistserver",
+   "alternative_to": [
+    "Plex",
+    "Netflix"
+   ],
+   "description": "The official mistserver source repository - www.mistserver.com."
+  },
+  {
+   "name": "Suroi",
+   "slug": "suroi",
+   "category": "Gaming",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/HasangerGames/suroi",
+   "website": "https://suroi.io",
+   "alternative_to": [],
+   "description": "An open-source 2D battle royale game inspired by surviv.io. Work in progress."
+  },
+  {
+   "name": "DailyTxT",
+   "slug": "dailytxt",
+   "category": "Note Taking & Knowledge Management",
+   "license": "MIT",
+   "repository": "https://github.com/PhiTux/DailyTxT",
+   "website": "https://hub.docker.com/r/phitux/dailytxt/",
+   "alternative_to": [
+    "Notion",
+    "Evernote"
+   ],
+   "description": "Encrypted Diary Web-App."
+  },
+  {
+   "name": "VoucherVault",
+   "slug": "vouchervault",
+   "category": "Finance & Accounting",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/l4rm4nd/VoucherVault",
+   "website": "https://github.com/l4rm4nd/VoucherVault",
+   "alternative_to": [
+    "Mint",
+    "QuickBooks"
+   ],
+   "description": "Django web application to store and manage vouchers, coupons, loyalty and gift cards digitally. Supports PWA, offline caching, expiry notifications, transaction histories, file uploads and OIDC SSO."
+  },
+  {
+   "name": "auto-mcs",
+   "slug": "auto-mcs",
+   "category": "Gaming",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/macarooni-man/auto-mcs",
+   "website": "https://www.auto-mcs.com",
+   "alternative_to": [],
+   "description": "Cross-platform Minecraft server manager."
+  },
+  {
+   "name": "ILIAS",
+   "slug": "ilias",
+   "category": "Education & Learning",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/ILIAS-eLearning/ILIAS",
+   "website": "http://www.ilias.de/docu/goto_docu_cat_582.html",
+   "alternative_to": [],
+   "description": "GitHub repository for official ILIAS release branches and development branches (trunk)."
+  },
+  {
+   "name": "Chyrp Lite",
+   "slug": "chyrp-lite",
+   "category": "Content Management Systems (CMS)",
+   "license": "BSD-3-Clause",
+   "repository": "https://github.com/xenocrat/chyrp-lite",
+   "website": "https://chyrplite.net/",
+   "alternative_to": [
+    "WordPress",
+    "Medium"
+   ],
+   "description": "An ultra-lightweight blogging engine, written in PHP."
   }
  ]
 }

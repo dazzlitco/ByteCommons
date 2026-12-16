@@ -8885,5 +8885,70 @@
   "stars": 556,
   "pushed_at": "2026-11-08T16:02:40.000Z",
   "icon_url": "https://github.com/exogee-technology.png"
+ },
+ "omeka-s": {
+  "stars": 539,
+  "pushed_at": "2026-12-11T19:21:21.000Z",
+  "icon_url": "https://github.com/omeka.png"
+ },
+ "teammapper": {
+  "stars": 536,
+  "pushed_at": "2026-12-14T12:36:10.000Z",
+  "icon_url": "https://github.com/b310-digital.png"
+ },
+ "wikidocs": {
+  "stars": 536,
+  "pushed_at": "2026-12-11T13:58:03.000Z",
+  "icon_url": "https://github.com/Zavy86.png"
+ },
+ "unrealircd": {
+  "stars": 533,
+  "pushed_at": "2026-12-02T08:18:15.000Z",
+  "icon_url": "https://github.com/unrealircd.png"
+ },
+ "podfetch": {
+  "stars": 527,
+  "pushed_at": "2026-12-01T07:58:16.000Z",
+  "icon_url": "https://github.com/SamTV12345.png"
+ },
+ "mirotalk-c2c": {
+  "stars": 523,
+  "pushed_at": "2026-12-15T09:08:58.000Z",
+  "icon_url": "https://github.com/miroslavpejic85.png"
+ },
+ "mistserver": {
+  "stars": 522,
+  "pushed_at": "2026-12-10T16:30:30.000Z",
+  "icon_url": "https://github.com/DDVTECH.png"
+ },
+ "suroi": {
+  "stars": 521,
+  "pushed_at": "2026-12-01T17:34:26.000Z",
+  "icon_url": "https://github.com/HasangerGames.png"
+ },
+ "dailytxt": {
+  "stars": 520,
+  "pushed_at": "2026-11-23T16:43:26.000Z",
+  "icon_url": "https://github.com/PhiTux.png"
+ },
+ "vouchervault": {
+  "stars": 518,
+  "pushed_at": "2026-11-19T08:31:46.000Z",
+  "icon_url": "https://github.com/l4rm4nd.png"
+ },
+ "auto-mcs": {
+  "stars": 513,
+  "pushed_at": "2026-11-20T04:54:02.000Z",
+  "icon_url": "https://github.com/macarooni-man.png"
+ },
+ "ilias": {
+  "stars": 513,
+  "pushed_at": "2026-12-03T06:58:28.000Z",
+  "icon_url": "https://github.com/ILIAS-eLearning.png"
+ },
+ "chyrp-lite": {
+  "stars": 501,
+  "pushed_at": "2026-12-06T17:09:46.000Z",
+  "icon_url": "https://github.com/xenocrat.png"
  }
 }
