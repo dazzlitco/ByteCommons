@@ -23173,6 +23173,569 @@
    "website": "https://squidex.io",
    "alternative_to": [],
    "description": "Headless CMS and Content Managment Hub."
+  },
+  {
+   "name": "Aleph",
+   "slug": "aleph",
+   "category": "Search Engines",
+   "license": "MIT",
+   "repository": "https://github.com/alephdata/aleph",
+   "website": "https://github.com/alephdata/aleph",
+   "alternative_to": [
+    "Google Search"
+   ],
+   "description": "Search and browse documents and data; find the people and companies you look for."
+  },
+  {
+   "name": "asciinema",
+   "slug": "asciinema",
+   "category": "Developer Tools",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/asciinema/asciinema-server",
+   "website": "https://docs.asciinema.org/manual/server/",
+   "alternative_to": [],
+   "description": "Platform for hosting and sharing terminal session recordings."
+  },
+  {
+   "name": "Open Archiver",
+   "slug": "open-archiver",
+   "category": "Document Management & E-Signatures",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/LogicLabs-OU/OpenArchiver",
+   "website": "https://openarchiver.com",
+   "alternative_to": [],
+   "description": "An open-source platform for legally compliant email archiving."
+  },
+  {
+   "name": "Selfoss",
+   "slug": "selfoss",
+   "category": "Note Taking & Knowledge Management",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/fossar/selfoss",
+   "website": "https://selfoss.aditu.de",
+   "alternative_to": [
+    "Feedly",
+    "Pocket"
+   ],
+   "description": "Multipurpose rss reader, live stream, mashup, aggregation web application."
+  },
+  {
+   "name": "Maintainerr",
+   "slug": "maintainerr",
+   "category": "Media & Streaming",
+   "license": "MIT",
+   "repository": "https://github.com/Maintainerr/Maintainerr",
+   "website": "https://maintainerr.info",
+   "alternative_to": [],
+   "description": "Looks and smells like Seerr, does the opposite. A library maintenance tool for Plex, Jellyfin and Emby."
+  },
+  {
+   "name": "Pelican Panel",
+   "slug": "pelican-panel",
+   "category": "Gaming",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/pelican/panel",
+   "website": "https://pelican.dev",
+   "alternative_to": [],
+   "description": "Free, open source game server management panel built on Laravel and Docker."
+  },
+  {
+   "name": "Fusion",
+   "slug": "fusion",
+   "category": "Note Taking & Knowledge Management",
+   "license": "MIT",
+   "repository": "https://github.com/0x2E/fusion",
+   "website": "https://github.com/0x2E/fusion",
+   "alternative_to": [
+    "Feedly",
+    "Pocket"
+   ],
+   "description": "A lightweight, self-hosted friendly RSS reader."
+  },
+  {
+   "name": "mStream",
+   "slug": "mstream",
+   "category": "Media & Streaming",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/IrosTheBeggar/mStream",
+   "website": "http://mstream.io",
+   "alternative_to": [
+    "Spotify"
+   ],
+   "description": "The easiest music streaming server available."
+  },
+  {
+   "name": "Static Web Server",
+   "slug": "static-web-server",
+   "category": "Infrastructure & Operations",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/static-web-server/static-web-server",
+   "website": "https://static-web-server.net",
+   "alternative_to": [],
+   "description": "A cross-platform, high-performance and asynchronous web server for static files-serving."
+  },
+  {
+   "name": "Documize",
+   "slug": "documize",
+   "category": "Note Taking & Knowledge Management",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/documize/community",
+   "website": "https://www.documize.com",
+   "alternative_to": [
+    "Confluence"
+   ],
+   "description": "Modern Confluence alternative designed for internal & external docs, built with Go + EmberJS."
+  },
+  {
+   "name": "AnyCable",
+   "slug": "anycable",
+   "category": "Collaboration & Communication",
+   "license": "MIT",
+   "repository": "https://github.com/anycable/anycable",
+   "website": "https://anycable.io",
+   "alternative_to": [],
+   "description": "Realtime server for reliable two-way communication to power-up any backend."
+  },
+  {
+   "name": "Artalk",
+   "slug": "artalk",
+   "category": "Community & Social",
+   "license": "MIT",
+   "repository": "https://github.com/ArtalkJS/Artalk",
+   "website": "https://artalk.js.org",
+   "alternative_to": [
+    "Reddit",
+    "Discord"
+   ],
+   "description": "Your Self-hosted Comment System. | \u81ea\u6258\u7ba1\u8bc4\u8bba\u7cfb\u7edf."
+  },
+  {
+   "name": "Docspell",
+   "slug": "docspell",
+   "category": "Document Management & E-Signatures",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/eikek/docspell",
+   "website": "https://docspell.org",
+   "alternative_to": [],
+   "description": "Assist in organizing your piles of documents, resulting from scanners, e-mails and other sources with miminal effort."
+  },
+  {
+   "name": "PiGallery 2",
+   "slug": "pigallery-2",
+   "category": "Photo & Video Editors",
+   "license": "MIT",
+   "repository": "https://github.com/bpatrik/pigallery2",
+   "website": "http://bpatrik.github.io/pigallery2/",
+   "alternative_to": [
+    "Google Photos"
+   ],
+   "description": "A fast directory-first photo gallery website, with rich UI, optimized for running on low resource servers (especially on raspberry pi)."
+  },
+  {
+   "name": "Chitchatter",
+   "slug": "chitchatter",
+   "category": "Collaboration & Communication",
+   "license": "GPL-2.0",
+   "repository": "https://github.com/jeremyckahn/chitchatter",
+   "website": "https://chitchatter.im/",
+   "alternative_to": [],
+   "description": "Secure peer-to-peer chat that is serverless, decentralized, and ephemeral."
+  },
+  {
+   "name": "mail-archiver",
+   "slug": "mail-archiver",
+   "category": "Document Management & E-Signatures",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/s1t5/mail-archiver",
+   "website": "https://github.com/s1t5/mail-archiver",
+   "alternative_to": [],
+   "description": "Mail-Archiver is a web application for archiving, searching, and exporting emails from multiple accounts. Featuring folder sync, attachment support, mailbox migration and a dashboard."
+  },
+  {
+   "name": "Manyfold",
+   "slug": "manyfold",
+   "category": "ERP & Operations",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/manyfold3d/manyfold",
+   "website": "https://manyfold.app",
+   "alternative_to": [],
+   "description": "A self-hosted digital asset manager for 3d print files."
+  },
+  {
+   "name": "Gitit",
+   "slug": "gitit",
+   "category": "Note Taking & Knowledge Management",
+   "license": "GPL-2.0",
+   "repository": "https://github.com/jgm/gitit",
+   "website": "https://github.com/jgm/gitit",
+   "alternative_to": [
+    "Confluence"
+   ],
+   "description": "A wiki using HAppS, pandoc, and git."
+  },
+  {
+   "name": "ShellHub",
+   "slug": "shellhub",
+   "category": "Infrastructure & Operations",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/shellhub-io/shellhub",
+   "website": "https://shellhub.io",
+   "alternative_to": [
+    "TeamViewer",
+    "AnyDesk"
+   ],
+   "description": ":computer: Get seamless remote access to any Linux device. Centralized SSH for the edge and cloud computing."
+  },
+  {
+   "name": "Wayback",
+   "slug": "wayback",
+   "category": "Document Management & E-Signatures",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/wabarc/wayback",
+   "website": "https://docs.wabarc.eu.org",
+   "alternative_to": [],
+   "description": "An archiving tool with an IM-style interface that prioritizes privacy and accessibility, integrated with various archival services including Internet Archive, archive.today, Ghostarchive, IPFS, Telegraph, and file\u2026"
+  },
+  {
+   "name": "Live Helper Chat",
+   "slug": "live-helper-chat",
+   "category": "Collaboration & Communication",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/LiveHelperChat/livehelperchat",
+   "website": "http://livehelperchat.com",
+   "alternative_to": [],
+   "description": "Live Helper Chat - live support for your website. Featuring web and mobile apps, Voice & Video & ScreenShare. Supports Telegram, Twilio (whatsapp), Facebook messenger including building a bot."
+  },
+  {
+   "name": "Pydio",
+   "slug": "pydio",
+   "category": "File Management & Sync",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/pydio/cells",
+   "website": "https://pydio.com",
+   "alternative_to": [
+    "Dropbox",
+    "Google Drive"
+   ],
+   "description": "Future-proof content collaboration platform."
+  },
+  {
+   "name": "Ferron",
+   "slug": "ferron",
+   "category": "Infrastructure & Operations",
+   "license": "MIT",
+   "repository": "https://github.com/ferronweb/ferron",
+   "website": "https://ferron.sh",
+   "alternative_to": [],
+   "description": "A fast, modern web server built for production debugging."
+  },
+  {
+   "name": "Tasks.md",
+   "slug": "tasks-md",
+   "category": "Project & Work Management",
+   "license": "MIT",
+   "repository": "https://github.com/BaldissaraMatheus/Tasks.md",
+   "website": "https://hub.docker.com/r/baldissaramatheus/tasks.md",
+   "alternative_to": [
+    "Todoist",
+    "Trello"
+   ],
+   "description": "A self-hosted, Markdown file based task management board."
+  },
+  {
+   "name": "OpenRemote",
+   "slug": "openremote",
+   "category": "Infrastructure & Operations",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/openremote/core",
+   "website": "https://openremote.io",
+   "alternative_to": [],
+   "description": "100% open-source IoT Platform - Integrate your devices, add intelligence, build custom apps."
+  },
+  {
+   "name": "Zim",
+   "slug": "zim",
+   "category": "Note Taking & Knowledge Management",
+   "license": "GPL-2.0",
+   "repository": "https://github.com/zim-desktop-wiki/zim-desktop-wiki",
+   "website": "http://zim-wiki.org",
+   "alternative_to": [
+    "Confluence"
+   ],
+   "description": "Main repository of the zim desktop wiki project."
+  },
+  {
+   "name": "Paca",
+   "slug": "paca",
+   "category": "Project & Work Management",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/Paca-AI/paca",
+   "website": "https://paca-ai.org",
+   "alternative_to": [
+    "Jira",
+    "GitHub"
+   ],
+   "description": "Non-profit, community-owned and free forever: an AI-native, open-source alternative to Jira, Trello, ClickUp & Monday, where humans and AI agents work as equals on the same Scrum board. Self-hosted, fully\u2026"
+  },
+  {
+   "name": "Ech0",
+   "slug": "ech0",
+   "category": "Content Management Systems (CMS)",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/lin-snow/Ech0",
+   "website": "https://Ech0.app",
+   "alternative_to": [
+    "WordPress",
+    "Medium"
+   ],
+   "description": "Ech0 \u2013 An open-source, self-hosted lightweight publishing platform for personal idea sharing."
+  },
+  {
+   "name": "Rustrak",
+   "slug": "rustrak",
+   "category": "Customer Support & Success",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/rustrak/rustrak",
+   "website": "https://rustrak.dev",
+   "alternative_to": [
+    "Zendesk",
+    "Freshdesk"
+   ],
+   "description": "Self-hosted, open-source Sentry alternative in Rust. Error tracking, performance, logs and AI agent traces in one small container that works with the Sentry SDKs. SQLite or PostgreSQL."
+  },
+  {
+   "name": "indico",
+   "slug": "indico",
+   "category": "Scheduling & Event Management",
+   "license": "MIT",
+   "repository": "https://github.com/indico/indico",
+   "website": "https://getindico.io",
+   "alternative_to": [
+    "Eventbrite"
+   ],
+   "description": "Indico - A feature-rich event management system, made @ CERN, the place where the Web was born."
+  },
+  {
+   "name": "Traduora",
+   "slug": "traduora",
+   "category": "Developer Tools",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/ever-co/traduora",
+   "website": "https://traduora.co",
+   "alternative_to": [],
+   "description": "Ever\u00ae Traduora\u2122 - Open Translation Management Platform - https://traduora.co."
+  },
+  {
+   "name": "ZNC",
+   "slug": "znc",
+   "category": "Collaboration & Communication",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/znc/znc",
+   "website": "https://znc.in/",
+   "alternative_to": [],
+   "description": "Official repository for the ZNC IRC bouncer."
+  },
+  {
+   "name": "Bichon",
+   "slug": "bichon",
+   "category": "Document Management & E-Signatures",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/rustmailer/bichon",
+   "website": "https://bichon.rustmailer.com",
+   "alternative_to": [],
+   "description": "Bichon \u2013 A lightweight, high-performance Rust email archiver with WebUI."
+  },
+  {
+   "name": "wildduck",
+   "slug": "wildduck",
+   "category": "Collaboration & Communication",
+   "license": "EUPL-1.2",
+   "repository": "https://github.com/zone-eu/wildduck",
+   "website": "https://wildduck.email/",
+   "alternative_to": [
+    "Gmail",
+    "Microsoft Outlook"
+   ],
+   "description": "Opinionated email server."
+  },
+  {
+   "name": "Retrom",
+   "slug": "retrom",
+   "category": "Gaming",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/JMBeresford/retrom",
+   "website": "https://github.com/JMBeresford/retrom",
+   "alternative_to": [],
+   "description": "A centralized game library/collection management service with a focus on emulation."
+  },
+  {
+   "name": "SwingMusic",
+   "slug": "swingmusic",
+   "category": "Media & Streaming",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/swingmx/swingmusic",
+   "website": "https://swingmx.com",
+   "alternative_to": [
+    "Spotify"
+   ],
+   "description": "Swing Music is a beautiful, self-hosted music player for your local audio files. Like a cooler Spotify ... but bring your own music."
+  },
+  {
+   "name": "ProjectSend",
+   "slug": "projectsend",
+   "category": "File Management & Sync",
+   "license": "GPL-2.0",
+   "repository": "https://github.com/projectsend/projectsend",
+   "website": "https://www.projectsend.org/",
+   "alternative_to": [],
+   "description": "Share files with your clients, from your own server. Free, open source (GPLv2), self-hosted \u2014 or use ProjectSend Cloud, the official hosted version run by the same team."
+  },
+  {
+   "name": "Jotty",
+   "slug": "jotty",
+   "category": "Note Taking & Knowledge Management",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/fccview/jotty",
+   "website": "https://jotty.page",
+   "alternative_to": [
+    "Notion",
+    "Evernote"
+   ],
+   "description": "Lightweight but powerful alternative for managing your personal, file based, notes and checklists."
+  },
+  {
+   "name": "\u00b5Streamer",
+   "slug": "streamer",
+   "category": "Media & Streaming",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/pikvm/ustreamer",
+   "website": "https://pikvm.org",
+   "alternative_to": [
+    "Plex",
+    "Netflix"
+   ],
+   "description": "\u039cStreamer - Lightweight and fast MJPEG-HTTP streamer."
+  },
+  {
+   "name": "Numa",
+   "slug": "numa",
+   "category": "Infrastructure & Operations",
+   "license": "MIT",
+   "repository": "https://github.com/razvandimescu/numa",
+   "website": "https://numa.rs",
+   "alternative_to": [],
+   "description": "Portable DNS resolver in Rust: .numa local domains, ad blocking, developer overrides, DoT/DoH/ODoH and DNSSEC."
+  },
+  {
+   "name": "SIPCAPTURE Homer",
+   "slug": "sipcapture-homer",
+   "category": "Collaboration & Communication",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/sipcapture/homer",
+   "website": "http://sipcapture.github.io/homer/",
+   "alternative_to": [],
+   "description": "HOMER - 100% Open-Source SIP, VoIP, RTC Packet Capture & Monitoring."
+  },
+  {
+   "name": "RetroShare",
+   "slug": "retroshare",
+   "category": "Collaboration & Communication",
+   "license": "Multi-licence (REUSE)",
+   "repository": "https://github.com/RetroShare/RetroShare",
+   "website": "https://retroshare.cc/",
+   "alternative_to": [],
+   "description": "RetroShare is a Free and Open Source cross-platform, Friend-2-Friend and secure decentralised communication platform."
+  },
+  {
+   "name": "Coral",
+   "slug": "coral",
+   "category": "Community & Social",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/coralproject/talk",
+   "website": "https://coralproject.net",
+   "alternative_to": [
+    "Reddit",
+    "Discord"
+   ],
+   "description": "A better commenting experience from Vox Media."
+  },
+  {
+   "name": "ClipCascade",
+   "slug": "clipcascade",
+   "category": "Developer Tools",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/Sathvik-Rao/ClipCascade",
+   "website": "https://clipcascade.sathvik.dev",
+   "alternative_to": [],
+   "description": "ClipCascade is a lightweight utility that automatically syncs the clipboard across devices, no key press required."
+  },
+  {
+   "name": "ChronoFrame",
+   "slug": "chronoframe",
+   "category": "Photo & Video Editors",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/HoshinoSuzumi/chronoframe",
+   "website": "https://docs.chronoframe.art/",
+   "alternative_to": [
+    "Google Photos"
+   ],
+   "description": "Self-hosted personal gallery application with online photo management and albums, supporting Live/Motion Photos, EXIF parsing, geolocation recognition, and an explore map."
+  },
+  {
+   "name": "OpenRouteService",
+   "slug": "openrouteservice",
+   "category": "Maps & Navigation",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/GIScience/openrouteservice",
+   "website": "https://openrouteservice.org",
+   "alternative_to": [
+    "Google Maps"
+   ],
+   "description": "The open source route planner api with plenty of features."
+  },
+  {
+   "name": "PsiTransfer",
+   "slug": "psitransfer",
+   "category": "File Management & Sync",
+   "license": "BSD-2-Clause",
+   "repository": "https://github.com/psi-4ward/psitransfer",
+   "website": "https://github.com/psi-4ward/psitransfer",
+   "alternative_to": [],
+   "description": "Simple open source self-hosted file sharing solution."
+  },
+  {
+   "name": "TRIP",
+   "slug": "trip",
+   "category": "Maps & Navigation",
+   "license": "MIT",
+   "repository": "https://github.com/itskovacs/trip",
+   "website": "https://itskovacs-trip.netlify.app/",
+   "alternative_to": [
+    "Google Maps"
+   ],
+   "description": "Minimalist POI Map Tracker and Trip Planner. Self-hosted."
+  },
+  {
+   "name": "Zenko CloudServer",
+   "slug": "zenko-cloudserver",
+   "category": "File Management & Sync",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/scality/cloudserver",
+   "website": "https://www.zenko.io/cloudserver",
+   "alternative_to": [],
+   "description": "Zenko CloudServer, an open-source Node.js implementation of the Amazon S3 protocol on the front-end and backend storage capabilities to multiple clouds, including Azure and Google."
+  },
+  {
+   "name": "django-wiki",
+   "slug": "django-wiki",
+   "category": "Note Taking & Knowledge Management",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/django-wiki/django-wiki",
+   "website": "https://demo.django-wiki.org",
+   "alternative_to": [
+    "Confluence"
+   ],
+   "description": "A wiki system with complex functionality for simple integration and a superb interface. Store your knowledge with style: Use django models."
   }
  ]
 }
