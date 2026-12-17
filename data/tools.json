@@ -26278,6 +26278,56 @@
     "Dragon"
    ],
    "description": "Free, fully offline voice dictation for Linux that types what you speak in any app."
+  },
+  {
+   "name": "OpenCTI",
+   "slug": "opencti",
+   "category": "Security & Privacy",
+   "license": "Apache-2.0 (EE separate)",
+   "repository": "https://github.com/OpenCTI-Platform/opencti",
+   "website": "https://opencti.io",
+   "alternative_to": [
+    "Splunk"
+   ],
+   "description": "Cyber threat intelligence platform by Filigran for structuring, storing and visualising threat data."
+  },
+  {
+   "name": "GroupOffice",
+   "slug": "groupoffice",
+   "category": "Collaboration & Communication",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/Intermesh/groupoffice",
+   "website": "https://www.group-office.com/",
+   "alternative_to": [
+    "Microsoft Office",
+    "Google Workspace"
+   ],
+   "description": "Groupware and CRM suite with email, calendar, contacts, files and project management."
+  },
+  {
+   "name": "Kaeso",
+   "slug": "kaeso",
+   "category": "AI & Machine Learning",
+   "license": "MIT",
+   "repository": "https://github.com/logicplanes/kaeso",
+   "website": "https://kaeso.app",
+   "alternative_to": [
+    "OpenRouter"
+   ],
+   "description": "Self-hosted AI gateway in Rust: one API for OpenAI, Anthropic, Gemini and local models, with budgets and fallbacks."
+  },
+  {
+   "name": "SolidPing",
+   "slug": "solidping",
+   "category": "Infrastructure & Operations",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/fclairamb/solidping",
+   "website": "https://www.solidping.io",
+   "alternative_to": [
+    "Pingdom",
+    "Better Stack"
+   ],
+   "description": "Self-hostable uptime monitoring with 47 check types, multi-location checks, SSO and a REST API in a single binary."
   }
  ]
 }

@@ -9010,5 +9010,25 @@
   "stars": 1082,
   "pushed_at": "2026-12-17T08:16:56.000Z",
   "icon_url": "https://github.com/vocahq.png"
+ },
+ "opencti": {
+  "stars": 10640,
+  "pushed_at": "2026-12-17T15:23:55.000Z",
+  "icon_url": "https://github.com/OpenCTI-Platform.png"
+ },
+ "groupoffice": {
+  "stars": 290,
+  "pushed_at": "2026-12-03T10:15:58.000Z",
+  "icon_url": "https://github.com/Intermesh.png"
+ },
+ "kaeso": {
+  "stars": 91,
+  "pushed_at": "2026-12-10T20:39:13.000Z",
+  "icon_url": "https://github.com/logicplanes.png"
+ },
+ "solidping": {
+  "stars": 83,
+  "pushed_at": "2026-12-12T01:45:59.000Z",
+  "icon_url": "https://github.com/fclairamb.png"
  }
 }
