@@ -608,6 +608,7 @@
 <url><loc>https://bytecommons.com/alternatives/google-bigquery/</loc></url>
 <url><loc>https://bytecommons.com/alternatives/google-chat/</loc></url>
 <url><loc>https://bytecommons.com/alternatives/google-chrome/</loc></url>
+<url><loc>https://bytecommons.com/alternatives/google-cloud-agent-runtime/</loc></url>
 <url><loc>https://bytecommons.com/alternatives/google-cloud-bigtable/</loc></url>
 <url><loc>https://bytecommons.com/alternatives/google-cloud-composer/</loc></url>
 <url><loc>https://bytecommons.com/alternatives/google-cloud-firestore/</loc></url>
@@ -778,6 +779,8 @@
 <url><loc>https://bytecommons.com/alternatives/lambdatest/</loc></url>
 <url><loc>https://bytecommons.com/alternatives/landbot/</loc></url>
 <url><loc>https://bytecommons.com/alternatives/langchain/</loc></url>
+<url><loc>https://bytecommons.com/alternatives/langsmith-agent-server/</loc></url>
+<url><loc>https://bytecommons.com/alternatives/langsmith-managed-agents/</loc></url>
 <url><loc>https://bytecommons.com/alternatives/langsmith/</loc></url>
 <url><loc>https://bytecommons.com/alternatives/lansweeper/</loc></url>
 <url><loc>https://bytecommons.com/alternatives/laravel-forge/</loc></url>
@@ -871,6 +874,7 @@
 <url><loc>https://bytecommons.com/alternatives/microsoft-edge/</loc></url>
 <url><loc>https://bytecommons.com/alternatives/microsoft-excel/</loc></url>
 <url><loc>https://bytecommons.com/alternatives/microsoft-exchange/</loc></url>
+<url><loc>https://bytecommons.com/alternatives/microsoft-foundry-agent-service/</loc></url>
 <url><loc>https://bytecommons.com/alternatives/microsoft-hyper-v/</loc></url>
 <url><loc>https://bytecommons.com/alternatives/microsoft-iis/</loc></url>
 <url><loc>https://bytecommons.com/alternatives/microsoft-lens/</loc></url>
@@ -975,6 +979,7 @@
 <url><loc>https://bytecommons.com/alternatives/onshape/</loc></url>
 <url><loc>https://bytecommons.com/alternatives/opal/</loc></url>
 <url><loc>https://bytecommons.com/alternatives/open/</loc></url>
+<url><loc>https://bytecommons.com/alternatives/openai-agents-api/</loc></url>
 <url><loc>https://bytecommons.com/alternatives/openai-api/</loc></url>
 <url><loc>https://bytecommons.com/alternatives/openai-dots/</loc></url>
 <url><loc>https://bytecommons.com/alternatives/opennode/</loc></url>
@@ -1765,6 +1770,7 @@
 <url><loc>https://bytecommons.com/categories/search-engines/</loc></url>
 <url><loc>https://bytecommons.com/categories/security-privacy/</loc></url>
 <url><loc>https://bytecommons.com/categories/web-product-analytics/</loc></url>
+<url><loc>https://bytecommons.com/cayu/</loc></url>
 <url><loc>https://bytecommons.com/centrifugo/</loc></url>
 <url><loc>https://bytecommons.com/ceph/</loc></url>
 <url><loc>https://bytecommons.com/cerbos/</loc></url>
@@ -3292,6 +3298,7 @@
 <url><loc>https://bytecommons.com/viseron/</loc></url>
 <url><loc>https://bytecommons.com/vlc-media-player/</loc></url>
 <url><loc>https://bytecommons.com/vllm/</loc></url>
+<url><loc>https://bytecommons.com/vocalinux/</loc></url>
 <url><loc>https://bytecommons.com/voiceink/</loc></url>
 <url><loc>https://bytecommons.com/voicestudio/</loc></url>
 <url><loc>https://bytecommons.com/voicetypr/</loc></url>
