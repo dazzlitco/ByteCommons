@@ -1,5 +1,5 @@
 {
- "data_date": "2026-12-16",
+ "data_date": "2026-12-17",
  "tools": [
   {
    "name": "Ollama",
@@ -26245,6 +26245,39 @@
     "ChatGPT"
    ],
    "description": "Privacy-first AI assistant you can self-host, with no accounts required."
+  },
+  {
+   "name": "Cayu",
+   "slug": "cayu",
+   "category": "AI & Machine Learning",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/cayu-dev/cayu",
+   "website": "https://cayu.ai",
+   "alternative_to": [
+    "Claude Managed Agents",
+    "Amazon Bedrock AgentCore",
+    "OpenAI Agents API",
+    "LangSmith Agent Server",
+    "Microsoft Foundry Agent Service",
+    "Google Cloud Agent Runtime",
+    "LangSmith Managed Agents",
+    "Lyzr"
+   ],
+   "description": "Python framework for building and running long-running, domain-specific AI agents with a durable runtime."
+  },
+  {
+   "name": "Vocalinux",
+   "slug": "vocalinux",
+   "category": "AI & Machine Learning",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/vocahq/vocalinux",
+   "website": "https://vocalinux.com",
+   "alternative_to": [
+    "Wispr Flow",
+    "Superwhisper",
+    "Dragon"
+   ],
+   "description": "Free, fully offline voice dictation for Linux that types what you speak in any app."
   }
  ]
 }
