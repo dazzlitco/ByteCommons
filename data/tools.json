@@ -1,5 +1,5 @@
 {
- "data_date": "2026-12-17",
+ "data_date": "2026-12-18",
  "tools": [
   {
    "name": "Ollama",
@@ -17090,7 +17090,7 @@
    "alternative_to": [
     "Atlassian Confluence"
    ],
-   "description": "Simple, versatile wiki that stores pages as plain text files \u2014 no database needed."
+   "description": "Simple, versatile wiki that stores pages as plain text files — no database needed."
   },
   {
    "name": "Dolibarr",
@@ -21067,7 +21067,7 @@
    "repository": "https://github.com/halo-dev/halo",
    "website": "https://www.halo.run",
    "alternative_to": [],
-   "description": "Halo \u662f\u4e00\u6b3e\u5f3a\u5927\u6613\u7528\u7684\u5f00\u6e90\u5efa\u7ad9\u5de5\u5177\uff0c\u4ece\u4e2a\u4eba\u535a\u5ba2\u3001\u77e5\u8bc6\u5e93\uff0c\u5230\u4f01\u4e1a\u5b98\u7f51\u3001\u5728\u7ebf\u5546\u57ce\uff0cHalo \u90fd\u80fd\u52a9\u60a8\u8f7b\u677e\u5b9e\u73b0\uff0c\u4e00\u7ad9\u5f0f\u6ee1\u8db3\u60a8\u7684\u591a\u6837\u5316\u5efa\u7ad9\u9700\u6c42\u3002."
+   "description": "Halo 是一款强大易用的开源建站工具，从个人博客、知识库，到企业官网、在线商城，Halo 都能助您轻松实现，一站式满足您的多样化建站需求。."
   },
   {
    "name": "AdGuard Home",
@@ -21427,7 +21427,7 @@
    "alternative_to": [
     "Calendly"
    ],
-   "description": "QloApps is a Free and Open-source hotel management and reservation system to take a hotel business online. QloApps offers a Property Management System (PMS), a Booking Engine, and an attractive Hotel Website. Elevate\u2026"
+   "description": "QloApps is a Free and Open-source hotel management and reservation system to take a hotel business online. QloApps offers a Property Management System (PMS), a Booking Engine, and an attractive Hotel Website. Elevate…"
   },
   {
    "name": "Gotenberg",
@@ -21485,7 +21485,7 @@
    "alternative_to": [
     "Shopify"
    ],
-   "description": "Prior to making any Submission(s), you must sign an Adobe Contributor License Agreement, available here at: https://opensource.adobe.com/cla.html. All Submissions you make to Adobe Inc. and its affiliates, assigns\u2026"
+   "description": "Prior to making any Submission(s), you must sign an Adobe Contributor License Agreement, available here at: https://opensource.adobe.com/cla.html. All Submissions you make to Adobe Inc. and its affiliates, assigns…"
   },
   {
    "name": "Kavita",
@@ -21497,7 +21497,7 @@
    "alternative_to": [
     "Kindle"
    ],
-   "description": "Kavita is a fast, feature rich, cross platform reading server. Built with the goal of being a full solution for all your reading needs. Setup your own server and share your reading collection with your friends and\u2026"
+   "description": "Kavita is a fast, feature rich, cross platform reading server. Built with the goal of being a full solution for all your reading needs. Setup your own server and share your reading collection with your friends and…"
   },
   {
    "name": "Shiori",
@@ -21647,7 +21647,7 @@
    "repository": "https://github.com/pterodactyl/panel",
    "website": "https://pterodactyl.io",
    "alternative_to": [],
-   "description": "Pterodactyl\u00ae is a free, open-source game server management panel built with PHP, React, and Go. Designed with security in mind, Pterodactyl runs all game servers in isolated Docker containers while exposing a\u2026"
+   "description": "Pterodactyl® is a free, open-source game server management panel built with PHP, React, and Go. Designed with security in mind, Pterodactyl runs all game servers in isolated Docker containers while exposing a…"
   },
   {
    "name": "Heimdall",
@@ -22005,7 +22005,7 @@
    "repository": "https://github.com/thelounge/thelounge",
    "website": "https://thelounge.chat",
    "alternative_to": [],
-   "description": "\u200e Modern, responsive, cross-platform, self-hosted web IRC client."
+   "description": "‎ Modern, responsive, cross-platform, self-hosted web IRC client."
   },
   {
    "name": "Outline Server",
@@ -22246,7 +22246,7 @@
     "YouTube",
     "Vimeo"
    ],
-   "description": "The Restreamer is a complete streaming server solution for self-hosting. It has a visually appealing user interface and no ongoing license costs. Upload your live stream to YouTube, Twitch, Facebook, Vimeo, or other\u2026"
+   "description": "The Restreamer is a complete streaming server solution for self-hosting. It has a visually appealing user interface and no ongoing license costs. Upload your live stream to YouTube, Twitch, Facebook, Vimeo, or other…"
   },
   {
    "name": "MediaCMS",
@@ -22379,7 +22379,7 @@
    "alternative_to": [
     "Shopify"
    ],
-   "description": "Open Source Point of Sale is a web based point of sale application written in PHP using CodeIgniter framework. It uses MySQL as the data back end and has a Bootstrap 3 based user interface. If you like this project,\u2026"
+   "description": "Open Source Point of Sale is a web based point of sale application written in PHP using CodeIgniter framework. It uses MySQL as the data back end and has a Bootstrap 3 based user interface. If you like this project,…"
   },
   {
    "name": "Judge0 CE",
@@ -22566,14 +22566,14 @@
    "description": "OliveTin gives safe and simple access to predefined shell commands from a web interface."
   },
   {
-   "name": "Speed Test by OpenSpeedTest\u2122",
+   "name": "Speed Test by OpenSpeedTest™",
    "slug": "speed-test-by-openspeedtest",
    "category": "Infrastructure & Operations",
    "license": "MIT",
    "repository": "https://github.com/openspeedtest/Speed-Test",
    "website": "https://openspeedtest.com",
    "alternative_to": [],
-   "description": "SpeedTest by OpenSpeedTest\u2122 is a Free and Open-Source HTML5 Network Performance Estimation Tool Written in Vanilla Javascript and only uses built-in Web APIs like XMLHttpRequest (XHR), HTML, CSS, JS, & SVG. No\u2026"
+   "description": "SpeedTest by OpenSpeedTest™ is a Free and Open-Source HTML5 Network Performance Estimation Tool Written in Vanilla Javascript and only uses built-in Web APIs like XMLHttpRequest (XHR), HTML, CSS, JS, & SVG. No…"
   },
   {
    "name": "Domoticz",
@@ -22615,7 +22615,7 @@
    "repository": "https://github.com/roflcoopter/viseron",
    "website": "https://github.com/roflcoopter/viseron",
    "alternative_to": [],
-   "description": "Self-hosted, local only NVR and AI Computer Vision software. With features such as object detection, motion detection, face recognition and more, it gives you the power to keep an eye on your home, office or any\u2026"
+   "description": "Self-hosted, local only NVR and AI Computer Vision software. With features such as object detection, motion detection, face recognition and more, it gives you the power to keep an eye on your home, office or any…"
   },
   {
    "name": "Asterisk",
@@ -22684,14 +22684,14 @@
    "description": "The extensible chat client."
   },
   {
-   "name": "Ba\u00efkal",
+   "name": "Baïkal",
    "slug": "ba-kal",
    "category": "Scheduling & Event Management",
    "license": "GPL-3.0",
    "repository": "https://github.com/sabre-io/Baikal",
    "website": "https://sabre.io/baikal/",
    "alternative_to": [],
-   "description": "Ba\u00efkal is a Calendar+Contacts server."
+   "description": "Baïkal is a Calendar+Contacts server."
   },
   {
    "name": "Ergo",
@@ -22838,7 +22838,7 @@
    "repository": "https://github.com/snapotter-hq/SnapOtter",
    "website": "https://snapotter.com",
    "alternative_to": [],
-   "description": "Free, open-source file toolkit for PDFs, images, video and audio. Compress, convert, OCR, remove backgrounds and transcribe on your own server with one Docker command. 200+ tools, local AI, REST API. An alternative\u2026"
+   "description": "Free, open-source file toolkit for PDFs, images, video and audio. Compress, convert, OCR, remove backgrounds and transcribe on your own server with one Docker command. 200+ tools, local AI, REST API. An alternative…"
   },
   {
    "name": "Openfire",
@@ -23307,7 +23307,7 @@
     "Reddit",
     "Discord"
    ],
-   "description": "Your Self-hosted Comment System. | \u81ea\u6258\u7ba1\u8bc4\u8bba\u7cfb\u7edf."
+   "description": "Your Self-hosted Comment System. | 自托管评论系统."
   },
   {
    "name": "Docspell",
@@ -23394,7 +23394,7 @@
    "repository": "https://github.com/wabarc/wayback",
    "website": "https://docs.wabarc.eu.org",
    "alternative_to": [],
-   "description": "An archiving tool with an IM-style interface that prioritizes privacy and accessibility, integrated with various archival services including Internet Archive, archive.today, Ghostarchive, IPFS, Telegraph, and file\u2026"
+   "description": "An archiving tool with an IM-style interface that prioritizes privacy and accessibility, integrated with various archival services including Internet Archive, archive.today, Ghostarchive, IPFS, Telegraph, and file…"
   },
   {
    "name": "Live Helper Chat",
@@ -23475,7 +23475,7 @@
     "Jira",
     "GitHub"
    ],
-   "description": "Non-profit, community-owned and free forever: an AI-native, open-source alternative to Jira, Trello, ClickUp & Monday, where humans and AI agents work as equals on the same Scrum board. Self-hosted, fully\u2026"
+   "description": "Non-profit, community-owned and free forever: an AI-native, open-source alternative to Jira, Trello, ClickUp & Monday, where humans and AI agents work as equals on the same Scrum board. Self-hosted, fully…"
   },
   {
    "name": "Ech0",
@@ -23488,7 +23488,7 @@
     "WordPress",
     "Medium"
    ],
-   "description": "Ech0 \u2013 An open-source, self-hosted lightweight publishing platform for personal idea sharing."
+   "description": "Ech0 – An open-source, self-hosted lightweight publishing platform for personal idea sharing."
   },
   {
    "name": "Rustrak",
@@ -23523,7 +23523,7 @@
    "repository": "https://github.com/ever-co/traduora",
    "website": "https://traduora.co",
    "alternative_to": [],
-   "description": "Ever\u00ae Traduora\u2122 - Open Translation Management Platform - https://traduora.co."
+   "description": "Ever® Traduora™ - Open Translation Management Platform - https://traduora.co."
   },
   {
    "name": "ZNC",
@@ -23543,7 +23543,7 @@
    "repository": "https://github.com/rustmailer/bichon",
    "website": "https://bichon.rustmailer.com",
    "alternative_to": [],
-   "description": "Bichon \u2013 A lightweight, high-performance Rust email archiver with WebUI."
+   "description": "Bichon – A lightweight, high-performance Rust email archiver with WebUI."
   },
   {
    "name": "wildduck",
@@ -23588,7 +23588,7 @@
    "repository": "https://github.com/projectsend/projectsend",
    "website": "https://www.projectsend.org/",
    "alternative_to": [],
-   "description": "Share files with your clients, from your own server. Free, open source (GPLv2), self-hosted \u2014 or use ProjectSend Cloud, the official hosted version run by the same team."
+   "description": "Share files with your clients, from your own server. Free, open source (GPLv2), self-hosted — or use ProjectSend Cloud, the official hosted version run by the same team."
   },
   {
    "name": "Jotty",
@@ -23604,7 +23604,7 @@
    "description": "Lightweight but powerful alternative for managing your personal, file based, notes and checklists."
   },
   {
-   "name": "\u00b5Streamer",
+   "name": "µStreamer",
    "slug": "streamer",
    "category": "Media & Streaming",
    "license": "GPL-3.0",
@@ -23614,7 +23614,7 @@
     "Plex",
     "Netflix"
    ],
-   "description": "\u039cStreamer - Lightweight and fast MJPEG-HTTP streamer."
+   "description": "ΜStreamer - Lightweight and fast MJPEG-HTTP streamer."
   },
   {
    "name": "Numa",
@@ -23888,7 +23888,7 @@
    "alternative_to": [
     "Google Photos"
    ],
-   "description": "Damselfly is a server-based Photograph Management app. The goal of Damselfly is to index an extremely large collection of images, and allow easy search and retrieval of those images, using metadata such as the IPTC\u2026"
+   "description": "Damselfly is a server-based Photograph Management app. The goal of Damselfly is to index an extremely large collection of images, and allow easy search and retrieval of those images, using metadata such as the IPTC…"
   },
   {
    "name": "DreamFactory",
@@ -23898,7 +23898,7 @@
    "repository": "https://github.com/dreamfactorysoftware/dreamfactory",
    "website": "https://www.dreamfactory.com",
    "alternative_to": [],
-   "description": "DreamFactory is a secure, self-hosted enterprise data access platform that provides governed API access to any data source, connecting enterprise applications and on-prem LLMs with role-based access and identity\u2026"
+   "description": "DreamFactory is a secure, self-hosted enterprise data access platform that provides governed API access to any data source, connecting enterprise applications and on-prem LLMs with role-based access and identity…"
   },
   {
    "name": "SnappyMail",
@@ -23963,7 +23963,7 @@
    "repository": "https://github.com/esl/MongooseIM",
    "website": "https://trymongoose.im",
    "alternative_to": [],
-   "description": "MongooseIM is Erlang Solutions' robust, scalable and efficient XMPP server, aimed at large installations. Specifically designed for enterprise purposes, it is fault-tolerant and can utilise the resources of multiple\u2026"
+   "description": "MongooseIM is Erlang Solutions' robust, scalable and efficient XMPP server, aimed at large installations. Specifically designed for enterprise purposes, it is fault-tolerant and can utilise the resources of multiple…"
   },
   {
    "name": "Routr",
@@ -23983,7 +23983,7 @@
    "repository": "https://github.com/TeamHypersomnia/Hypersomnia",
    "website": "https://hypersomnia.io/",
    "alternative_to": [],
-   "description": "Multiplayer top-down shooter made from scratch in C++. Web version: https://play.hypersomnia.io Made in \ud83c\uddf5\ud83c\uddf1."
+   "description": "Multiplayer top-down shooter made from scratch in C++. Web version: https://play.hypersomnia.io Made in 🇵🇱."
   },
   {
    "name": "Review Board",
@@ -24009,7 +24009,7 @@
     "Jira",
     "GitHub"
    ],
-   "description": "Zentao is an agile(scrum) project management system/tool, Free Upgrade Forever!\u200b."
+   "description": "Zentao is an agile(scrum) project management system/tool, Free Upgrade Forever!​."
   },
   {
    "name": "SabreDAV",
@@ -24291,7 +24291,7 @@
    "alternative_to": [
     "ChatGPT"
    ],
-   "description": "AI gateway / AI control plane / AI proxy written in Go. Unified OpenAI-compatible and Anthropic-compatible API for OpenAI, Anthropic, Gemini, Groq, xAI, Ollama, vLLM and more. A LiteLLM alternative with\u2026"
+   "description": "AI gateway / AI control plane / AI proxy written in Go. Unified OpenAI-compatible and Anthropic-compatible API for OpenAI, Anthropic, Gemini, Groq, xAI, Ollama, vLLM and more. A LiteLLM alternative with…"
   },
   {
    "name": "CookCLI",
@@ -24314,7 +24314,7 @@
     "Zoom",
     "Google Meet"
    ],
-   "description": "The Gal\u00e8ne videoconference server."
+   "description": "The Galène videoconference server."
   },
   {
    "name": "Meelo",
@@ -24342,7 +24342,7 @@
    "description": "Cronjob management UI with human readable syntax, live logging and log history for your cronjobs."
   },
   {
-   "name": "\u00b5Task",
+   "name": "µTask",
    "slug": "task",
    "category": "Automation",
    "license": "BSD-3-Clause",
@@ -24351,7 +24351,7 @@
    "alternative_to": [
     "Zapier"
    ],
-   "description": "\u039cTask is an automation engine that models and executes business processes declared in yaml."
+   "description": "ΜTask is an automation engine that models and executes business processes declared in yaml."
   },
   {
    "name": "MODX",
@@ -24542,7 +24542,7 @@
     "Reddit",
     "Discord"
    ],
-   "description": "Open Source Social Network (OSSN) is a powerful open-source social networking software developed in PHP. It enables you to create a fully functional social networking website that fosters community engagement and\u2026"
+   "description": "Open Source Social Network (OSSN) is a powerful open-source social networking software developed in PHP. It enables you to create a fully functional social networking website that fosters community engagement and…"
   },
   {
    "name": "Gerrit",
@@ -24568,7 +24568,7 @@
     "Todoist",
     "Trello"
    ],
-   "description": "Tracks is a GTD\u2122 web application, built with Ruby on Rails."
+   "description": "Tracks is a GTD™ web application, built with Ruby on Rails."
   },
   {
    "name": "Hyphanet",
@@ -24790,7 +24790,7 @@
     "Zendesk",
     "Freshdesk"
    ],
-   "description": "All in One PSA for MSPs, which Unifies client, contact, vendor, asset, license, domain, ssl certificate, password, documentation, file, network and location management with ticketing and billing capabilities, with a\u2026"
+   "description": "All in One PSA for MSPs, which Unifies client, contact, vendor, asset, license, domain, ssl certificate, password, documentation, file, network and location management with ticketing and billing capabilities, with a…"
   },
   {
    "name": "Backdrop CMS",
@@ -24824,7 +24824,7 @@
    "repository": "https://github.com/error311/FileRise",
    "website": "https://filerise.net",
    "alternative_to": [],
-   "description": "FileRise \u2013 lightweight, self-hosted file manager & storage hub with granular ACLs, resumable uploads, encrypted folders, WebDAV & SSO. Fully Docker / Unraid compatible."
+   "description": "FileRise – lightweight, self-hosted file manager & storage hub with granular ACLs, resumable uploads, encrypted folders, WebDAV & SSO. Fully Docker / Unraid compatible."
   },
   {
    "name": "RecipeSage",
@@ -24878,7 +24878,7 @@
    "alternative_to": [
     "Google Photos"
    ],
-   "description": "The mature, battle-tested, high-end, OG self-hosted image and video hosting solution trusted since 2007. Build your own Flickr / Imgur media sharing platform with complete control over your content, data, and\u2026"
+   "description": "The mature, battle-tested, high-end, OG self-hosted image and video hosting solution trusted since 2007. Build your own Flickr / Imgur media sharing platform with complete control over your content, data, and…"
   },
   {
    "name": "Bitcart",
@@ -25241,7 +25241,7 @@
    "alternative_to": [
     "Calendly"
    ],
-   "description": "LibreBooking is an open-source resource scheduling solution. It provides a flexible, mobile-friendly, and extensible interface for organizations to manage resource reservations. The \"main\" branch contains the latest\u2026"
+   "description": "LibreBooking is an open-source resource scheduling solution. It provides a flexible, mobile-friendly, and extensible interface for organizations to manage resource reservations. The \"main\" branch contains the latest…"
   },
   {
    "name": "Concrete 5 CMS",
@@ -25401,7 +25401,7 @@
     "Reddit",
     "Discord"
    ],
-   "description": "Simple Machines Forum \u2014 SMF in short \u2014 is free and open-source community forum software, delivering professional grade features in a package that allows you to set up your own online community within minutes!"
+   "description": "Simple Machines Forum — SMF in short — is free and open-source community forum software, delivering professional grade features in a package that allows you to set up your own online community within minutes!"
   },
   {
    "name": "Mafl",
@@ -25490,7 +25490,7 @@
    "repository": "https://github.com/cmintey/wishlist",
    "website": "https://github.com/cmintey/wishlist",
    "alternative_to": [],
-   "description": "Wishlist is a self-hosted wishlist application that you can share with your friends and family. You no longer have to wonder what to get your family for the holidays, simply check their wishlist and claim any\u2026"
+   "description": "Wishlist is a self-hosted wishlist application that you can share with your friends and family. You no longer have to wonder what to get your family for the holidays, simply check their wishlist and claim any…"
   },
   {
    "name": "Ideon",
@@ -25539,7 +25539,7 @@
     "Reddit",
     "Discord"
    ],
-   "description": "ENiGMA\u00bd BBS Software."
+   "description": "ENiGMA½ BBS Software."
   },
   {
    "name": "Atheos",
@@ -25584,7 +25584,7 @@
     "Salesforce",
     "HubSpot"
    ],
-   "description": "CRM and Task management software, Email marketing and many more. Django CRM software app is built for individual use by businesses of any size or freelancers and is designed to provide easy customization and quick\u2026"
+   "description": "CRM and Task management software, Email marketing and many more. Django CRM software app is built for individual use by businesses of any size or freelancers and is designed to provide easy customization and quick…"
   },
   {
    "name": "SHKeeper",
@@ -25640,7 +25640,7 @@
    "repository": "https://github.com/marmotdata/marmot",
    "website": "https://marmotdata.io",
    "alternative_to": [],
-   "description": "The open source knowledgehouse for your company. Marmot knows what your data means, governs who may use it and runs every query your people and agents make, checked and recorded. Catalog, lineage, governed SQL and an\u2026"
+   "description": "The open source knowledgehouse for your company. Marmot knows what your data means, governs who may use it and runs every query your people and agents make, checked and recorded. Catalog, lineage, governed SQL and an…"
   },
   {
    "name": "Gibbon",
@@ -25706,7 +25706,7 @@
    "alternative_to": [
     "Zapier"
    ],
-   "description": "A task scheduler built with Go and Vue.js that allows users to specify recurring jobs via a simple YAML configuration file. The scheduler reads job definitions, executes commands at specified times using cron\u2026"
+   "description": "A task scheduler built with Go and Vue.js that allows users to specify recurring jobs via a simple YAML configuration file. The scheduler reads job definitions, executes commands at specified times using cron…"
   },
   {
    "name": "Pingvin Share X",
@@ -25768,7 +25768,7 @@
    "repository": "https://github.com/Koha-Community/Koha",
    "website": "https://koha-community.org/",
    "alternative_to": [],
-   "description": "Koha is a free software integrated library system (ILS). Koha is distributed under the GNU GPL version 3 or later. ***Note: this is a synced mirror of the official Koha repo. Note: This project uses its own bug\u2026"
+   "description": "Koha is a free software integrated library system (ILS). Koha is distributed under the GNU GPL version 3 or later. ***Note: this is a synced mirror of the official Koha repo. Note: This project uses its own bug…"
   },
   {
    "name": "Bolt CMS",
@@ -25872,7 +25872,7 @@
    "repository": "https://github.com/magicbug/cloudlog",
    "website": "https://cloudlog.org",
    "alternative_to": [],
-   "description": "Cloudlog is a web-based amateur radio logging application built with PHP and MySQL. It supports a wide range of station logging activities, from HF to microwave, and integrates with companion tools for CAT control\u2026"
+   "description": "Cloudlog is a web-based amateur radio logging application built with PHP and MySQL. It supports a wide range of station logging activities, from HF to microwave, and integrates with companion tools for CAT control…"
   },
   {
    "name": "Para",
@@ -25977,7 +25977,7 @@
    "repository": "https://github.com/omeka/omeka-s",
    "website": "https://github.com/omeka/omeka-s",
    "alternative_to": [],
-   "description": "Omeka S is a web publication system for universities, galleries, libraries, archives, and museums. It consists of a local network of independently curated exhibits sharing a collaboratively built pool of items,\u2026"
+   "description": "Omeka S is a web publication system for universities, galleries, libraries, archives, and museums. It consists of a local network of independently curated exhibits sharing a collaboratively built pool of items,…"
   },
   {
    "name": "TeamMapper",
@@ -26032,7 +26032,7 @@
     "Zoom",
     "Google Meet"
    ],
-   "description": "Open-source, self-hosted WebRTC 1-to-1 video calling for private real-time communication. Build secure browser-based consultations, coaching, support, telehealth, and other video call experiences with peer-to-peer\u2026"
+   "description": "Open-source, self-hosted WebRTC 1-to-1 video calling for private real-time communication. Build secure browser-based consultations, coaching, support, telehealth, and other video call experiences with peer-to-peer…"
   },
   {
    "name": "MistServer",
@@ -26328,6 +26328,34 @@
     "Better Stack"
    ],
    "description": "Self-hostable uptime monitoring with 47 check types, multi-location checks, SSO and a REST API in a single binary."
+  },
+  {
+   "name": "RapidRAW",
+   "slug": "rapidraw",
+   "category": "Photo & Video Editors",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/CyberTimon/RapidRAW",
+   "website": "https://www.getrapidraw.com",
+   "alternative_to": [
+    "Adobe Lightroom",
+    "DxO PhotoLab",
+    "Capture One",
+    "Luminar Neo"
+   ],
+   "description": "Non-destructive, GPU-accelerated RAW photo editor built for speed."
+  },
+  {
+   "name": "Tesserae",
+   "slug": "tesserae",
+   "category": "Automation",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/dmellok/tesserae",
+   "website": "https://tesserae.ink",
+   "alternative_to": [
+    "DAKboard",
+    "TRMNL"
+   ],
+   "description": "Self-hosted dashboards for e-ink and LCD displays, composed in the browser and rendered on the server or device."
   }
  ]
 }
