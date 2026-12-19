@@ -26356,6 +26356,267 @@
     "TRMNL"
    ],
    "description": "Self-hosted dashboards for e-ink and LCD displays, composed in the browser and rendered on the server or device."
+  },
+  {
+   "name": "Apache Kafka",
+   "slug": "apache-kafka",
+   "category": "Infrastructure & Operations",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/apache/kafka",
+   "website": "https://kafka.apache.org/",
+   "alternative_to": [
+    "Amazon SQS"
+   ],
+   "description": "Distributed event streaming platform for high-throughput data pipelines and real-time applications."
+  },
+  {
+   "name": "BackstopJS",
+   "slug": "backstopjs",
+   "category": "Developer Tools",
+   "license": "MIT",
+   "repository": "https://github.com/garris/BackstopJS",
+   "website": "https://github.com/garris/BackstopJS",
+   "alternative_to": [
+    "Percy",
+    "BrowserStack"
+   ],
+   "description": "Visual regression testing tool that compares screenshots of web pages across viewports and scenarios."
+  },
+  {
+   "name": "Carbon",
+   "slug": "carbon",
+   "category": "Developer Tools",
+   "license": "MIT",
+   "repository": "https://github.com/carbon-app/carbon",
+   "website": "https://carbon.now.sh",
+   "alternative_to": [],
+   "description": "Create and share beautiful images of your source code."
+  },
+  {
+   "name": "Deepnote",
+   "slug": "deepnote",
+   "category": "Developer Tools",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/deepnote/deepnote",
+   "website": "https://deepnote.com",
+   "alternative_to": [],
+   "description": "Collaborative data notebook for analysis, visualisation and machine learning in the browser."
+  },
+  {
+   "name": "Great Expectations",
+   "slug": "great-expectations",
+   "category": "Developer Tools",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/fivetran/great_expectations",
+   "website": "https://docs.greatexpectations.io/docs/core/introduction/gx_overview",
+   "alternative_to": [],
+   "description": "Data quality framework for validating, documenting and profiling datasets with declarative expectations."
+  },
+  {
+   "name": "LobeHub",
+   "slug": "lobe-chat",
+   "category": "AI & Machine Learning",
+   "license": "Custom (LobeHub Community License)",
+   "repository": "https://github.com/lobehub/lobehub",
+   "website": "https://lobehub.com",
+   "alternative_to": [
+    "ChatGPT"
+   ],
+   "description": "Open-source AI agent workspace with multi-model chat, plugins and knowledge-base support."
+  },
+  {
+   "name": "Sendune",
+   "slug": "sendune",
+   "category": "Marketing & Customer Engagement",
+   "license": "MIT",
+   "repository": "https://github.com/SendWithSES/Drag-and-Drop-Email-Designer",
+   "website": "https://sendune.com",
+   "alternative_to": [
+    "SendGrid",
+    "Mailchimp"
+   ],
+   "description": "Self-hosted email marketing and transactional email platform with campaign management."
+  },
+  {
+   "name": "Suna",
+   "slug": "suna",
+   "category": "AI & Machine Learning",
+   "license": "Elastic-2.0",
+   "repository": "https://github.com/kortix-ai/CompanyOS",
+   "website": "https://kortix.com",
+   "alternative_to": [
+    "ChatGPT"
+   ],
+   "description": "Open-source generalist AI agent that can browse, research and complete tasks autonomously."
+  },
+  {
+   "name": "Valkey",
+   "slug": "valkey",
+   "category": "Databases",
+   "license": "BSD-3-Clause",
+   "repository": "https://github.com/valkey-io/valkey",
+   "website": "https://valkey.io/",
+   "alternative_to": [
+    "Redis"
+   ],
+   "description": "High-performance in-memory key-value datastore, community fork of Redis under the Linux Foundation."
+  },
+  {
+   "name": "whisper.cpp",
+   "slug": "whisper-cpp",
+   "category": "AI & Machine Learning",
+   "license": "MIT",
+   "repository": "https://github.com/ggml-org/whisper.cpp",
+   "website": "https://github.com/ggml-org/whisper.cpp",
+   "alternative_to": [
+    "Wispr Flow",
+    "Otter.ai"
+   ],
+   "description": "Port of OpenAI Whisper speech recognition in C/C++ for fast local transcription on consumer hardware."
+  },
+  {
+   "name": "Voicebox",
+   "slug": "voicebox",
+   "category": "AI & Machine Learning",
+   "license": "MIT",
+   "repository": "https://github.com/jamiepine/voicebox",
+   "website": "https://voicebox.sh",
+   "alternative_to": [
+    "ElevenLabs"
+   ],
+   "description": "AI voice studio for cloning voices, dictation and generating speech, as open-source software you control."
+  },
+  {
+   "name": "Airi",
+   "slug": "airi",
+   "category": "AI & Machine Learning",
+   "license": "MIT",
+   "repository": "https://github.com/moeru-ai/airi",
+   "website": "https://airi.moeru.ai/docs/",
+   "alternative_to": [
+    "Character.AI"
+   ],
+   "description": "Self-hosted AI companion with realtime voice chat that can join you in games like Minecraft and Factorio, on web, macOS and Windows."
+  },
+  {
+   "name": "Project N.O.M.A.D",
+   "slug": "project-nomad",
+   "category": "Education & Learning",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/Crosstalk-Solutions/project-nomad",
+   "website": "https://www.projectnomad.us",
+   "alternative_to": [
+    "Wikipedia"
+   ],
+   "description": "Offline-first knowledge and education server bundling Wikipedia, books, courses, maps and optional local AI on hardware you own."
+  },
+  {
+   "name": "OpenViking",
+   "slug": "openviking",
+   "category": "AI & Machine Learning",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/volcengine/OpenViking",
+   "website": "https://openviking.ai",
+   "alternative_to": [
+    "Pinecone"
+   ],
+   "description": "Context database for AI agents that unifies agent memory, knowledge retrieval and skills, and evolves with use."
+  },
+  {
+   "name": "Web-Check",
+   "slug": "web-check",
+   "category": "Security & Privacy",
+   "license": "MIT",
+   "repository": "https://github.com/Lissy93/web-check",
+   "website": "https://web-check.xyz",
+   "alternative_to": [],
+   "description": "All-in-one OSINT tool for analysing any website's infrastructure, security and configuration."
+  },
+  {
+   "name": "Archon",
+   "slug": "archon",
+   "category": "Developer Tools",
+   "license": "MIT",
+   "repository": "https://github.com/coleam00/Archon",
+   "website": "https://archon.diy",
+   "alternative_to": [
+    "Cursor",
+    "Devin"
+   ],
+   "description": "Harness builder for AI coding that makes agent workflows deterministic and repeatable."
+  },
+  {
+   "name": "Chandra",
+   "slug": "chandra",
+   "category": "Document Management & E-Signatures",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/datalab-to/chandra",
+   "website": "https://www.datalab.to",
+   "alternative_to": [
+    "Adobe Acrobat"
+   ],
+   "description": "OCR model that reads complex tables, forms and handwriting while preserving full document layout."
+  },
+  {
+   "name": "Databasus",
+   "slug": "databasus",
+   "category": "Infrastructure & Operations",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/databasus/databasus",
+   "website": "https://databasus.com",
+   "alternative_to": [],
+   "description": "PostgreSQL backup tool with point-in-time recovery and automatic restore verification."
+  },
+  {
+   "name": "IDURAR",
+   "slug": "idurar",
+   "category": "ERP & Operations",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/idurar/idurar-erp-crm",
+   "website": "https://www.idurarapp.com",
+   "alternative_to": [
+    "SAP",
+    "Salesforce"
+   ],
+   "description": "ERP and CRM with accounting and invoicing, built on Node.js and React for self-hosting."
+  },
+  {
+   "name": "TaxHacker",
+   "slug": "taxhacker",
+   "category": "Finance & Accounting",
+   "license": "MIT",
+   "repository": "https://github.com/vas3k/TaxHacker",
+   "website": "https://taxhacker.app",
+   "alternative_to": [
+    "QuickBooks",
+    "Dext"
+   ],
+   "description": "Self-hosted AI accounting app that analyses receipts, invoices and transactions with custom prompts and categories."
+  },
+  {
+   "name": "Yaade",
+   "slug": "yaade",
+   "category": "Developer Tools",
+   "license": "MIT",
+   "repository": "https://github.com/EsperoTech/yaade",
+   "website": "https://github.com/EsperoTech/yaade",
+   "alternative_to": [
+    "Postman"
+   ],
+   "description": "Self-hosted, collaborative API development environment for teams to build and test requests together."
+  },
+  {
+   "name": "Invoicerr",
+   "slug": "invoicerr",
+   "category": "Finance & Accounting",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/invoicerr-app/invoicerr",
+   "website": "https://invoicerr.app/",
+   "alternative_to": [
+    "FreshBooks",
+    "Zoho Invoice"
+   ],
+   "description": "Freelance invoicing app for creating quotes and invoices, tracking payments and collecting secure signatures."
   }
  ]
 }

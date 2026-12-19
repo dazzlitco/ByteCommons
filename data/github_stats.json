@@ -9040,5 +9040,115 @@
   "stars": 1396,
   "pushed_at": "2026-12-18T01:18:15.000Z",
   "icon_url": "https://github.com/dmellok.png"
+ },
+ "apache-kafka": {
+  "stars": 34466,
+  "pushed_at": "2026-12-11T23:44:05.000Z",
+  "icon_url": "https://github.com/apache.png"
+ },
+ "backstopjs": {
+  "stars": 7209,
+  "pushed_at": "2026-10-10T21:05:23.000Z",
+  "icon_url": "https://github.com/garris.png"
+ },
+ "carbon": {
+  "stars": 36161,
+  "pushed_at": "2026-12-06T19:54:17.000Z",
+  "icon_url": "https://github.com/carbon-app.png"
+ },
+ "deepnote": {
+  "stars": 3039,
+  "pushed_at": "2026-12-17T07:47:46.000Z",
+  "icon_url": "https://github.com/deepnote.png"
+ },
+ "great-expectations": {
+  "stars": 11989,
+  "pushed_at": "2026-12-09T14:50:21.000Z",
+  "icon_url": "https://github.com/fivetran.png"
+ },
+ "lobe-chat": {
+  "stars": 86687,
+  "pushed_at": "2026-12-15T07:02:04.000Z",
+  "icon_url": "https://github.com/lobehub.png"
+ },
+ "sendune": {
+  "stars": 2314,
+  "pushed_at": "2026-06-08T10:45:14.000Z",
+  "icon_url": "https://github.com/SendWithSES.png"
+ },
+ "suna": {
+  "stars": 20908,
+  "pushed_at": "2026-12-13T18:37:47.000Z",
+  "icon_url": "https://github.com/kortix-ai.png"
+ },
+ "valkey": {
+  "stars": 28065,
+  "pushed_at": "2026-12-15T02:21:30.000Z",
+  "icon_url": "https://github.com/valkey-io.png"
+ },
+ "whisper-cpp": {
+  "stars": 56120,
+  "pushed_at": "2026-12-11T11:43:49.000Z",
+  "icon_url": "https://github.com/ggml-org.png"
+ },
+ "voicebox": {
+  "stars": 62698,
+  "pushed_at": "2026-12-12T01:48:02.000Z",
+  "icon_url": "https://github.com/jamiepine.png"
+ },
+ "airi": {
+  "stars": 52329,
+  "pushed_at": "2026-12-13T15:54:37.000Z",
+  "icon_url": "https://github.com/moeru-ai.png"
+ },
+ "project-nomad": {
+  "stars": 45550,
+  "pushed_at": "2026-12-10T18:26:41.000Z",
+  "icon_url": "https://github.com/Crosstalk-Solutions.png"
+ },
+ "openviking": {
+  "stars": 43679,
+  "pushed_at": "2026-12-15T11:45:19.000Z",
+  "icon_url": "https://github.com/volcengine.png"
+ },
+ "web-check": {
+  "stars": 35798,
+  "pushed_at": "2026-12-13T13:04:26.000Z",
+  "icon_url": "https://github.com/lissy93.png"
+ },
+ "archon": {
+  "stars": 24117,
+  "pushed_at": "2026-12-14T19:08:04.000Z",
+  "icon_url": "https://github.com/coleam00.png"
+ },
+ "chandra": {
+  "stars": 12845,
+  "pushed_at": "2026-12-11T23:01:17.000Z",
+  "icon_url": "https://github.com/datalab-to.png"
+ },
+ "databasus": {
+  "stars": 9428,
+  "pushed_at": "2026-12-12T22:31:51.000Z",
+  "icon_url": "https://github.com/databasus.png"
+ },
+ "idurar": {
+  "stars": 9006,
+  "pushed_at": "2026-12-12T01:31:44.000Z",
+  "icon_url": "https://github.com/idurar.png"
+ },
+ "taxhacker": {
+  "stars": 6949,
+  "pushed_at": "2026-11-20T23:01:42.000Z",
+  "icon_url": "https://github.com/vas3k.png"
+ },
+ "yaade": {
+  "stars": 1991,
+  "pushed_at": "2025-09-08T11:57:37.000Z",
+  "icon_url": "https://github.com/EsperoTech.png"
+ },
+ "invoicerr": {
+  "stars": 736,
+  "pushed_at": "2026-12-18T08:23:38.000Z",
+  "icon_url": "https://github.com/invoicerr-app.png"
  }
 }
