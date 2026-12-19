@@ -26595,6 +26595,20 @@
     "Zoho Invoice"
    ],
    "description": "Freelance invoicing app for creating quotes and invoices, tracking payments and collecting secure signatures."
+  },
+  {
+   "name": "Mobilizon",
+   "slug": "mobilizon",
+   "category": "Scheduling & Event Management",
+   "license": "AGPL-3.0",
+   "repository": "https://framagit.org/kaihuri/mobilizon",
+   "website": "https://mobilizon.org",
+   "alternative_to": [
+    "Meetup",
+    "Eventbrite",
+    "Facebook"
+   ],
+   "description": "Federated platform for organising events and groups, with no ads or tracking and instances anyone can self-host."
   }
  ]
 }
