@@ -3,7 +3,7 @@ Updated 2026-12-19.
 
 ## Live state
 - https://bytecommons.com/ LIVE since 2026-12-12 (Cloudflare Pages, repo dazzlitco/ByteCommons, output `site`; pages.dev no-indexed).
-- Catalogue: **1,933 tools, 33 categories, 1,501 proprietary products, 3,498 pages** (sitemap = builder pages).
+- Catalogue: **1,940 tools, 33 categories, 1,501 proprietary products, 3,505 pages** (sitemap = builder pages).
 - Zero "License Unknown"; every licence verified from the tool's own repo; unverifiable held, never guessed.
 - GA4 G-4Z0V8WSFQ1 site-wide; GSC + Bing submitted (Ahrefs pending, owner's side).
 - Homepage: 240 cards inline + JSON shards (cards-N.json) streamed by JS — search/filter/sort over all tools.
@@ -19,7 +19,7 @@ Updated 2026-12-19.
 - Closed sources: openalternatives.online, alternative.me, selfh.st/apps.
 
 ## Records
-- RECORD_REGISTER.md entries R-001..R-098 (mirrored to repo root each push).
+- RECORD_REGISTER.md entries R-001..R-099 (mirrored to repo root each push).
 - Build: ~/workspace/openalternative-site/build.py; data data/tools.json + data/github_stats.json; blog blog_posts.py.
 
 ## Rules

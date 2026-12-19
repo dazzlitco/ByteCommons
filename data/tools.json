@@ -27148,6 +27148,90 @@
    "website": "https://www.atropim.com/en",
    "alternative_to": [],
    "description": "Product information management system."
+  },
+  {
+   "name": "TypeDB",
+   "slug": "typedb",
+   "category": "Databases",
+   "license": "MPL-2.0",
+   "repository": "https://github.com/typedb/typedb",
+   "website": "https://typedb.com",
+   "alternative_to": [
+    "Neo4j",
+    "MongoDB"
+   ],
+   "description": "Strongly-typed graph database with a rich type system and expressive query language for complex data models."
+  },
+  {
+   "name": "Soda",
+   "slug": "soda",
+   "category": "Developer Tools",
+   "license": "Elastic-2.0",
+   "repository": "https://github.com/sodadata/soda-core",
+   "website": "https://www.soda.io",
+   "alternative_to": [
+    "Fivetran"
+   ],
+   "description": "Data contracts and quality checks engine that tests datasets for freshness, completeness and schema issues in pipelines."
+  },
+  {
+   "name": "Mailvelope",
+   "slug": "mailvelope",
+   "category": "Security & Privacy",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/mailvelope/mailvelope",
+   "website": "https://mailvelope.com",
+   "alternative_to": [
+    "Proton Mail"
+   ],
+   "description": "Browser extension that adds OpenPGP end-to-end encryption to existing webmail providers like Gmail and Outlook."
+  },
+  {
+   "name": "Hopsworks",
+   "slug": "hopsworks",
+   "category": "AI & Machine Learning",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/logicalclocks/hopsworks",
+   "website": "https://www.hopsworks.ai",
+   "alternative_to": [
+    "Databricks",
+    "Amazon SageMaker"
+   ],
+   "description": "Data-intensive AI platform with a feature store for building, training and serving machine learning models."
+  },
+  {
+   "name": "Mergin Maps",
+   "slug": "mergin-maps",
+   "category": "Maps & Navigation",
+   "license": "GPL-2.0",
+   "repository": "https://github.com/merginmaps/mobile",
+   "website": "https://merginmaps.com",
+   "alternative_to": [
+    "ArcGIS"
+   ],
+   "description": "Mobile field-data collection app that opens QGIS projects on phones and tablets, online or offline, with team sync."
+  },
+  {
+   "name": "Cartes",
+   "slug": "cartes",
+   "category": "Maps & Navigation",
+   "license": "AGPL-3.0",
+   "repository": "https://codeberg.org/cartes/web",
+   "website": "https://cartes.app",
+   "alternative_to": [
+    "Google Maps"
+   ],
+   "description": "Free web mapping app based on OpenStreetMap with search, routing and public transport, no install needed."
+  },
+  {
+   "name": "DQOps",
+   "slug": "dqops",
+   "category": "Developer Tools",
+   "license": "BUSL-1.1",
+   "repository": "https://github.com/dqops/dqo",
+   "website": "https://dqops.com",
+   "alternative_to": [],
+   "description": "Data quality and observability platform that profiles sources and runs scheduled quality checks configured in UI or YAML."
   }
  ]
 }
