@@ -19,7 +19,7 @@ Updated 2026-12-19.
 - Closed sources: openalternatives.online, alternative.me, selfh.st/apps.
 
 ## Records
-- RECORD_REGISTER.md entries R-001..R-095 (mirrored to repo root each push).
+- RECORD_REGISTER.md entries R-001..R-096 (mirrored to repo root each push).
 - Build: ~/workspace/openalternative-site/build.py; data data/tools.json + data/github_stats.json; blog blog_posts.py.
 
 ## Rules
