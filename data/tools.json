@@ -26609,6 +26609,545 @@
     "Facebook"
    ],
    "description": "Federated platform for organising events and groups, with no ads or tracking and instances anyone can self-host."
+  },
+  {
+   "name": "Remotion",
+   "slug": "remotion",
+   "category": "Photo & Video Editors",
+   "license": "Remotion License (source-available)",
+   "repository": "https://github.com/remotion-dev/remotion",
+   "website": "https://remotion.dev",
+   "alternative_to": [
+    "Adobe Premiere Pro"
+   ],
+   "description": "Create videos programmatically with React components."
+  },
+  {
+   "name": "SurrealDB",
+   "slug": "surrealdb",
+   "category": "Databases",
+   "license": "BUSL-1.1",
+   "repository": "https://github.com/surrealdb/surrealdb",
+   "website": "https://surrealdb.com",
+   "alternative_to": [
+    "MongoDB",
+    "Firebase"
+   ],
+   "description": "Multi-model database for documents, graphs and relational data in one engine."
+  },
+  {
+   "name": "Eclipse Theia",
+   "slug": "theia",
+   "category": "Developer Tools",
+   "license": "EPL-2.0",
+   "repository": "https://github.com/eclipse-theia/theia",
+   "website": "https://theia-ide.org/",
+   "alternative_to": [
+    "Visual Studio Code"
+   ],
+   "description": "Platform for building custom cloud and desktop IDEs."
+  },
+  {
+   "name": "Rasa",
+   "slug": "rasa",
+   "category": "AI & Machine Learning",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/RasaHQ/rasa",
+   "website": "https://rasa.com/docs/rasa/",
+   "alternative_to": [
+    "ChatGPT"
+   ],
+   "description": "Framework for building conversational AI assistants."
+  },
+  {
+   "name": "Robot Framework",
+   "slug": "robot-framework",
+   "category": "Developer Tools",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/robotframework/robotframework",
+   "website": "http://robotframework.org",
+   "alternative_to": [
+    "Selenium"
+   ],
+   "description": "Generic automation framework for acceptance testing and RPA."
+  },
+  {
+   "name": "SonarQube",
+   "slug": "sonarqube",
+   "category": "Developer Tools",
+   "license": "LGPL-3.0",
+   "repository": "https://github.com/SonarSource/sonarqube",
+   "website": "http://www.sonarqube.org",
+   "alternative_to": [
+    "Snyk"
+   ],
+   "description": "Continuous code quality and security inspection platform."
+  },
+  {
+   "name": "PrusaSlicer",
+   "slug": "prusaslicer",
+   "category": "Design & Prototyping",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/prusa3d/PrusaSlicer",
+   "website": "https://www.prusa3d.com/prusaslicer/",
+   "alternative_to": [],
+   "description": "Slicer that prepares 3D models for FDM and resin printing."
+  },
+  {
+   "name": "OctoPrint",
+   "slug": "octoprint",
+   "category": "Design & Prototyping",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/OctoPrint/OctoPrint",
+   "website": "https://octoprint.org",
+   "alternative_to": [],
+   "description": "Web interface for controlling and monitoring 3D printers."
+  },
+  {
+   "name": "Electrum",
+   "slug": "electrum",
+   "category": "Finance & Accounting",
+   "license": "MIT",
+   "repository": "https://github.com/spesmilo/electrum",
+   "website": "https://electrum.org",
+   "alternative_to": [],
+   "description": "Lightweight Bitcoin wallet with hardware-wallet support."
+  },
+  {
+   "name": "Flower",
+   "slug": "flower",
+   "category": "AI & Machine Learning",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/flwrlabs/flower",
+   "website": "https://flower.ai",
+   "alternative_to": [],
+   "description": "Federated learning framework for distributed model training."
+  },
+  {
+   "name": "UltiMaker Cura",
+   "slug": "ultimaker-cura",
+   "category": "Design & Prototyping",
+   "license": "LGPL-3.0",
+   "repository": "https://github.com/Ultimaker/Cura",
+   "website": "https://github.com/Ultimaker/Cura",
+   "alternative_to": [],
+   "description": "3D printing slicer with profiles for many printers."
+  },
+  {
+   "name": "Cppcheck",
+   "slug": "cppcheck",
+   "category": "Developer Tools",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/cppcheck-opensource/cppcheck",
+   "website": "https://cppcheck.sourceforge.io/",
+   "alternative_to": [],
+   "description": "Static analysis tool for C and C++ code."
+  },
+  {
+   "name": "Defold",
+   "slug": "defold",
+   "category": "Gaming",
+   "license": "Defold License (source-available)",
+   "repository": "https://github.com/defold/defold",
+   "website": "https://www.defold.com",
+   "alternative_to": [
+    "Unity"
+   ],
+   "description": "Cross-platform game engine for 2D and 3D games."
+  },
+  {
+   "name": "dlt",
+   "slug": "dlt",
+   "category": "Developer Tools",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/dlt-hub/dlt",
+   "website": "https://dlthub.com/docs",
+   "alternative_to": [],
+   "description": "Python library for building data loading pipelines."
+  },
+  {
+   "name": "ZenML",
+   "slug": "zenml",
+   "category": "AI & Machine Learning",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/zenml-io/zenml",
+   "website": "https://zenml.io",
+   "alternative_to": [],
+   "description": "MLOps framework for reproducible ML pipelines."
+  },
+  {
+   "name": "rotki",
+   "slug": "rotki",
+   "category": "Finance & Accounting",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/rotki/rotki",
+   "website": "https://rotki.com",
+   "alternative_to": [],
+   "description": "Crypto portfolio tracking, analytics and tax reporting."
+  },
+  {
+   "name": "Terramate",
+   "slug": "terramate",
+   "category": "Infrastructure & Operations",
+   "license": "MPL-2.0",
+   "repository": "https://github.com/terramate-io/terramate",
+   "website": "https://terramate.io",
+   "alternative_to": [
+    "Terraform"
+   ],
+   "description": "Orchestration and code generation for Terraform stacks."
+  },
+  {
+   "name": "OpenRPA",
+   "slug": "openrpa",
+   "category": "Automation",
+   "license": "MPL-2.0",
+   "repository": "https://github.com/open-rpa/openrpa",
+   "website": "https://app.openiap.io",
+   "alternative_to": [],
+   "description": "Robotic process automation for Windows workflows."
+  },
+  {
+   "name": "Shuffle",
+   "slug": "shuffle",
+   "category": "Security & Privacy",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/Shuffle/Shuffle",
+   "website": "https://shuffler.io",
+   "alternative_to": [],
+   "description": "Security automation and SOAR platform."
+  },
+  {
+   "name": "Carbone",
+   "slug": "carbone",
+   "category": "Document Management & E-Signatures",
+   "license": "Carbone Community License (source-available)",
+   "repository": "https://github.com/carboneio/carbone",
+   "website": "https://carbone.io",
+   "alternative_to": [],
+   "description": "Document generator from templates and JSON data."
+  },
+  {
+   "name": "JPlag",
+   "slug": "jplag",
+   "category": "Education & Learning",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/jplag/JPlag",
+   "website": "https://jplag.de",
+   "alternative_to": [],
+   "description": "Source code plagiarism detection for many languages."
+  },
+  {
+   "name": "QCAD",
+   "slug": "qcad",
+   "category": "Design & Prototyping",
+   "license": "GPL-3.0 / commercial (dual)",
+   "repository": "https://github.com/qcad/qcad",
+   "website": "https://qcad.org",
+   "alternative_to": [
+    "AutoCAD"
+   ],
+   "description": "2D CAD drafting application."
+  },
+  {
+   "name": "Decidim",
+   "slug": "decidim",
+   "category": "Community & Social",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/decidim/decidim",
+   "website": "https://decidim.org/",
+   "alternative_to": [],
+   "description": "Participatory democracy platform for cities and organisations."
+  },
+  {
+   "name": "OpenNebula",
+   "slug": "opennebula",
+   "category": "Infrastructure & Operations",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/OpenNebula/one",
+   "website": "http://opennebula.io",
+   "alternative_to": [
+    "VMware"
+   ],
+   "description": "Cloud and virtualisation management platform."
+  },
+  {
+   "name": "AI Horde",
+   "slug": "ai-horde",
+   "category": "AI & Machine Learning",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/Haidra-Org/AI-Horde",
+   "website": "https://github.com/Haidra-Org/AI-Horde",
+   "alternative_to": [],
+   "description": "Crowdsourced distributed cluster for AI image and text generation."
+  },
+  {
+   "name": "XCP-ng",
+   "slug": "xcp-ng",
+   "category": "Infrastructure & Operations",
+   "license": "GPL-2.0",
+   "repository": "https://github.com/xcp-ng/xcp",
+   "website": "https://xcp-ng.org",
+   "alternative_to": [
+    "VMware"
+   ],
+   "description": "Turnkey virtualisation platform based on Xen."
+  },
+  {
+   "name": "Klaro",
+   "slug": "klaro",
+   "category": "Security & Privacy",
+   "license": "BSD-3-Clause",
+   "repository": "https://github.com/kiprotect/klaro",
+   "website": "https://klaro.org",
+   "alternative_to": [],
+   "description": "Consent manager for websites and web applications."
+  },
+  {
+   "name": "QField",
+   "slug": "qfield",
+   "category": "Maps & Navigation",
+   "license": "GPL-2.0",
+   "repository": "https://github.com/opengisch/QField",
+   "website": "http://www.qfield.org",
+   "alternative_to": [
+    "ArcGIS"
+   ],
+   "description": "Mobile field data collection for QGIS projects."
+  },
+  {
+   "name": "ArcadeDB",
+   "slug": "arcadedb",
+   "category": "Databases",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/ArcadeData/arcadedb",
+   "website": "https://arcadedb.com",
+   "alternative_to": [
+    "MongoDB"
+   ],
+   "description": "Multi-model graph, document and key-value database."
+  },
+  {
+   "name": "Mender",
+   "slug": "mender",
+   "category": "Infrastructure & Operations",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/mendersoftware/mender",
+   "website": "https://mender.io",
+   "alternative_to": [],
+   "description": "Over-the-air software updates for embedded Linux devices."
+  },
+  {
+   "name": "Modelio",
+   "slug": "modelio",
+   "category": "Design & Prototyping",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/ModelioOpenSource/Modelio",
+   "website": "https://www.modelio.org",
+   "alternative_to": [],
+   "description": "UML and BPMN modelling tool."
+  },
+  {
+   "name": "Wolvic",
+   "slug": "wolvic",
+   "category": "Browsers & Extensions",
+   "license": "MPL-2.0",
+   "repository": "https://github.com/Igalia/wolvic",
+   "website": "https://wolvic.org",
+   "alternative_to": [
+    "Firefox",
+    "Brave"
+   ],
+   "description": "Web browser built for XR headsets."
+  },
+  {
+   "name": "Mostly AI",
+   "slug": "mostly-ai",
+   "category": "AI & Machine Learning",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/mostly-ai/mostlyai",
+   "website": "https://mostly-ai.github.io/mostlyai/",
+   "alternative_to": [],
+   "description": "Synthetic data generation SDK."
+  },
+  {
+   "name": "frePPLe",
+   "slug": "frepple",
+   "category": "ERP & Operations",
+   "license": "AGPL-3.0 / commercial (dual)",
+   "repository": "https://github.com/frePPLe/frepple",
+   "website": "https://frepple.com",
+   "alternative_to": [],
+   "description": "Production planning and scheduling for manufacturing."
+  },
+  {
+   "name": "Xibo",
+   "slug": "xibo",
+   "category": "Media & Streaming",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/xibosignage/xibo",
+   "website": "https://xibosignage.com",
+   "alternative_to": [],
+   "description": "Digital signage content management system."
+  },
+  {
+   "name": "Nussknacker",
+   "slug": "nussknacker",
+   "category": "Automation",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/TouK/nussknacker",
+   "website": "https://nussknacker.io",
+   "alternative_to": [],
+   "description": "Low-code streaming data processing and decisioning."
+  },
+  {
+   "name": "Supervisely",
+   "slug": "supervisely",
+   "category": "AI & Machine Learning",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/supervisely/supervisely",
+   "website": "https://supervisely.com",
+   "alternative_to": [
+    "Labelbox"
+   ],
+   "description": "Computer vision data labelling and model platform."
+  },
+  {
+   "name": "MateCat",
+   "slug": "matecat",
+   "category": "Office Suites",
+   "license": "LGPL-3.0",
+   "repository": "https://github.com/matecat/MateCat",
+   "website": "http://www.matecat.com",
+   "alternative_to": [
+    "Google Translate"
+   ],
+   "description": "Web-based computer-assisted translation tool."
+  },
+  {
+   "name": "Axelor",
+   "slug": "axelor",
+   "category": "ERP & Operations",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/axelor/axelor-open-platform",
+   "website": "http://axelor.com",
+   "alternative_to": [
+    "Salesforce"
+   ],
+   "description": "Modular ERP and business application platform."
+  },
+  {
+   "name": "OpenOLAT",
+   "slug": "openolat",
+   "category": "Education & Learning",
+   "license": "Apache-2.0",
+   "repository": "https://github.com/OpenOLAT/OpenOLAT",
+   "website": "https://www.openolat.org",
+   "alternative_to": [],
+   "description": "Learning management system for courses and assessments."
+  },
+  {
+   "name": "Contao",
+   "slug": "contao",
+   "category": "Content Management Systems (CMS)",
+   "license": "LGPL-3.0",
+   "repository": "https://github.com/contao/contao",
+   "website": "https://contao.org",
+   "alternative_to": [
+    "WordPress"
+   ],
+   "description": "Content management system built on Symfony."
+  },
+  {
+   "name": "NetXMS",
+   "slug": "netxms",
+   "category": "Infrastructure & Operations",
+   "license": "GPL-2.0 / commercial (dual)",
+   "repository": "https://github.com/netxms/netxms",
+   "website": "https://www.netxms.org",
+   "alternative_to": [
+    "Zabbix"
+   ],
+   "description": "Network and infrastructure monitoring system."
+  },
+  {
+   "name": "Imixs-Workflow",
+   "slug": "imixs-workflow",
+   "category": "Automation",
+   "license": "GPL-2.0",
+   "repository": "https://github.com/imixs/imixs-workflow",
+   "website": "http://www.imixs.org/",
+   "alternative_to": [],
+   "description": "BPMN workflow engine for Java applications."
+  },
+  {
+   "name": "openITCOCKPIT",
+   "slug": "openitcockpit",
+   "category": "Infrastructure & Operations",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/openITCOCKPIT/openITCOCKPIT",
+   "website": "https://openitcockpit.io/",
+   "alternative_to": [
+    "Zabbix",
+    "Datadog"
+   ],
+   "description": "Monitoring frontend for Nagios and Prometheus."
+  },
+  {
+   "name": "Koko Analytics",
+   "slug": "koko-analytics",
+   "category": "Web & Product Analytics",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/ibericode/koko-analytics",
+   "website": "https://www.kokoanalytics.com/",
+   "alternative_to": [
+    "Google Analytics"
+   ],
+   "description": "Privacy-friendly analytics plugin for WordPress."
+  },
+  {
+   "name": "Tymeslot",
+   "slug": "tymeslot",
+   "category": "Scheduling & Event Management",
+   "license": "AGPL-3.0",
+   "repository": "https://github.com/Tymeslot/tymeslot",
+   "website": "https://tymeslot.app",
+   "alternative_to": [
+    "Calendly"
+   ],
+   "description": "Self-hosted appointment scheduling pages."
+  },
+  {
+   "name": "Sympa",
+   "slug": "sympa",
+   "category": "Collaboration & Communication",
+   "license": "GPL-2.0",
+   "repository": "https://github.com/sympa-community/sympa",
+   "website": "https://www.sympa.community/sympa",
+   "alternative_to": [
+    "Mailchimp"
+   ],
+   "description": "Mailing list management software."
+  },
+  {
+   "name": "verinice",
+   "slug": "verinice",
+   "category": "Security & Privacy",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/SerNet/verinice",
+   "website": "https://verinice.com",
+   "alternative_to": [],
+   "description": "Information security and compliance management tool."
+  },
+  {
+   "name": "AtroPIM",
+   "slug": "atropim",
+   "category": "E-commerce Platforms",
+   "license": "GPL-3.0",
+   "repository": "https://github.com/atrocore/atropim",
+   "website": "https://www.atropim.com/en",
+   "alternative_to": [],
+   "description": "Product information management system."
   }
  ]
 }

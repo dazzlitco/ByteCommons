@@ -9150,5 +9150,250 @@
   "stars": 736,
   "pushed_at": "2026-12-18T08:23:38.000Z",
   "icon_url": "https://github.com/invoicerr-app.png"
+ },
+ "remotion": {
+  "stars": 79760,
+  "pushed_at": "2026-12-16T09:07:40.000Z",
+  "icon_url": "https://github.com/remotion-dev.png"
+ },
+ "surrealdb": {
+  "stars": 33446,
+  "pushed_at": "2026-12-06T00:34:26.000Z",
+  "icon_url": "https://github.com/surrealdb.png"
+ },
+ "theia": {
+  "stars": 21834,
+  "pushed_at": "2026-12-16T00:36:40.000Z",
+  "icon_url": "https://github.com/eclipse-theia.png"
+ },
+ "rasa": {
+  "stars": 21420,
+  "pushed_at": "2026-12-13T19:38:21.000Z",
+  "icon_url": "https://github.com/RasaHQ.png"
+ },
+ "robot-framework": {
+  "stars": 12021,
+  "pushed_at": "2026-12-14T23:30:38.000Z",
+  "icon_url": "https://github.com/robotframework.png"
+ },
+ "sonarqube": {
+  "stars": 11274,
+  "pushed_at": "2026-12-17T20:06:12.000Z",
+  "icon_url": "https://github.com/SonarSource.png"
+ },
+ "prusaslicer": {
+  "stars": 9565,
+  "pushed_at": "2026-12-10T15:09:40.000Z",
+  "icon_url": "https://github.com/prusa3d.png"
+ },
+ "octoprint": {
+  "stars": 9263,
+  "pushed_at": "2026-12-16T12:22:30.000Z",
+  "icon_url": "https://github.com/OctoPrint.png"
+ },
+ "electrum": {
+  "stars": 8724,
+  "pushed_at": "2026-12-17T11:33:15.000Z",
+  "icon_url": "https://github.com/spesmilo.png"
+ },
+ "flower": {
+  "stars": 7244,
+  "pushed_at": "2026-12-15T18:53:35.000Z",
+  "icon_url": "https://github.com/flwrlabs.png"
+ },
+ "ultimaker-cura": {
+  "stars": 7100,
+  "pushed_at": "2026-12-10T09:46:04.000Z",
+  "icon_url": "https://github.com/Ultimaker.png"
+ },
+ "cppcheck": {
+  "stars": 6821,
+  "pushed_at": "2026-12-13T21:38:26.000Z",
+  "icon_url": "https://github.com/cppcheck-opensource.png"
+ },
+ "defold": {
+  "stars": 6522,
+  "pushed_at": "2026-12-14T22:23:36.000Z",
+  "icon_url": "https://github.com/defold.png"
+ },
+ "dlt": {
+  "stars": 6228,
+  "pushed_at": "2026-12-18T20:39:34.000Z",
+  "icon_url": "https://github.com/dlt-hub.png"
+ },
+ "zenml": {
+  "stars": 5666,
+  "pushed_at": "2026-12-13T12:15:46.000Z",
+  "icon_url": "https://github.com/zenml-io.png"
+ },
+ "rotki": {
+  "stars": 4110,
+  "pushed_at": "2026-12-14T17:06:44.000Z",
+  "icon_url": "https://github.com/rotki.png"
+ },
+ "terramate": {
+  "stars": 3655,
+  "pushed_at": "2026-12-14T15:59:23.000Z",
+  "icon_url": "https://github.com/terramate-io.png"
+ },
+ "openrpa": {
+  "stars": 3119,
+  "pushed_at": "2026-11-09T10:51:58.000Z",
+  "icon_url": "https://github.com/open-rpa.png"
+ },
+ "shuffle": {
+  "stars": 2519,
+  "pushed_at": "2026-12-09T19:56:12.000Z",
+  "icon_url": "https://github.com/Shuffle.png"
+ },
+ "carbone": {
+  "stars": 2158,
+  "pushed_at": "2026-11-12T11:42:16.000Z",
+  "icon_url": "https://github.com/carboneio.png"
+ },
+ "jplag": {
+  "stars": 2049,
+  "pushed_at": "2026-12-17T18:09:48.000Z",
+  "icon_url": "https://github.com/jplag.png"
+ },
+ "qcad": {
+  "stars": 1955,
+  "pushed_at": "2026-12-16T16:54:04.000Z",
+  "icon_url": "https://github.com/qcad.png"
+ },
+ "decidim": {
+  "stars": 1872,
+  "pushed_at": "2026-12-17T08:55:06.000Z",
+  "icon_url": "https://github.com/decidim.png"
+ },
+ "opennebula": {
+  "stars": 1781,
+  "pushed_at": "2026-12-15T16:15:31.000Z",
+  "icon_url": "https://github.com/OpenNebula.png"
+ },
+ "ai-horde": {
+  "stars": 1757,
+  "pushed_at": "2026-12-07T12:17:20.000Z",
+  "icon_url": "https://github.com/Haidra-Org.png"
+ },
+ "xcp-ng": {
+  "stars": 1634,
+  "pushed_at": "2026-12-07T10:45:20.000Z",
+  "icon_url": "https://github.com/xcp-ng.png"
+ },
+ "klaro": {
+  "stars": 1534,
+  "pushed_at": "2025-03-27T13:59:10.000Z",
+  "icon_url": "https://github.com/kiprotect.png"
+ },
+ "qfield": {
+  "stars": 1423,
+  "pushed_at": "2026-11-30T19:38:47.000Z",
+  "icon_url": "https://github.com/opengisch.png"
+ },
+ "arcadedb": {
+  "stars": 1295,
+  "pushed_at": "2026-12-12T17:42:35.000Z",
+  "icon_url": "https://github.com/ArcadeData.png"
+ },
+ "mender": {
+  "stars": 1268,
+  "pushed_at": "2026-12-13T20:09:39.000Z",
+  "icon_url": "https://github.com/mendersoftware.png"
+ },
+ "modelio": {
+  "stars": 1093,
+  "pushed_at": "2026-08-26T09:56:07.000Z",
+  "icon_url": "https://github.com/ModelioOpenSource.png"
+ },
+ "wolvic": {
+  "stars": 988,
+  "pushed_at": "2026-12-18T09:40:58.000Z",
+  "icon_url": "https://github.com/Igalia.png"
+ },
+ "mostly-ai": {
+  "stars": 806,
+  "pushed_at": "2026-12-03T22:40:47.000Z",
+  "icon_url": "https://github.com/mostly-ai.png"
+ },
+ "frepple": {
+  "stars": 792,
+  "pushed_at": "2026-12-08T14:28:59.000Z",
+  "icon_url": "https://github.com/frePPLe.png"
+ },
+ "xibo": {
+  "stars": 753,
+  "pushed_at": "2026-12-08T10:44:54.000Z",
+  "icon_url": "https://github.com/xibosignage.png"
+ },
+ "nussknacker": {
+  "stars": 748,
+  "pushed_at": "2026-09-30T22:05:10.000Z",
+  "icon_url": "https://github.com/TouK.png"
+ },
+ "supervisely": {
+  "stars": 551,
+  "pushed_at": "2026-12-17T01:28:22.000Z",
+  "icon_url": "https://github.com/supervisely.png"
+ },
+ "matecat": {
+  "stars": 520,
+  "pushed_at": "2026-12-03T12:25:06.000Z",
+  "icon_url": "https://github.com/matecat.png"
+ },
+ "axelor": {
+  "stars": 469,
+  "pushed_at": "2026-11-02T12:15:24.000Z",
+  "icon_url": "https://github.com/axelor.png"
+ },
+ "openolat": {
+  "stars": 455,
+  "pushed_at": "2026-12-11T15:48:35.000Z",
+  "icon_url": "https://github.com/OpenOLAT.png"
+ },
+ "contao": {
+  "stars": 453,
+  "pushed_at": "2026-12-11T07:58:55.000Z",
+  "icon_url": "https://github.com/contao.png"
+ },
+ "netxms": {
+  "stars": 441,
+  "pushed_at": "2026-12-18T22:04:55.000Z",
+  "icon_url": "https://github.com/netxms.png"
+ },
+ "imixs-workflow": {
+  "stars": 420,
+  "pushed_at": "2026-11-12T09:33:59.000Z",
+  "icon_url": "https://github.com/imixs.png"
+ },
+ "openitcockpit": {
+  "stars": 408,
+  "pushed_at": "2026-11-12T17:33:16.000Z",
+  "icon_url": "https://github.com/openITCOCKPIT.png"
+ },
+ "koko-analytics": {
+  "stars": 406,
+  "pushed_at": "2026-12-07T10:45:07.000Z",
+  "icon_url": "https://github.com/ibericode.png"
+ },
+ "tymeslot": {
+  "stars": 347,
+  "pushed_at": "2026-12-18T16:21:59.000Z",
+  "icon_url": "https://github.com/Tymeslot.png"
+ },
+ "sympa": {
+  "stars": 320,
+  "pushed_at": "2026-12-12T14:38:03.000Z",
+  "icon_url": "https://github.com/sympa-community.png"
+ },
+ "verinice": {
+  "stars": 228,
+  "pushed_at": "2026-10-06T12:32:53.000Z",
+  "icon_url": "https://github.com/SerNet.png"
+ },
+ "atropim": {
+  "stars": 215,
+  "pushed_at": "2026-12-11T10:06:04.000Z",
+  "icon_url": "https://github.com/atrocore.png"
  }
 }
