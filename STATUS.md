@@ -3,7 +3,7 @@ Updated 2026-12-19.
 
 ## Live state
 - https://bytecommons.com/ LIVE since 2026-12-12 (Cloudflare Pages, repo dazzlitco/ByteCommons, output `site`; pages.dev no-indexed).
-- Catalogue: **1,885 tools, 33 categories, 1,501 proprietary products, 3,450 pages** (sitemap = builder pages).
+- Catalogue: **1,883 tools, 33 categories, 1,501 proprietary products, 3,448 pages** (sitemap = builder pages).
 - Zero "License Unknown"; every licence verified from the tool's own repo; unverifiable held, never guessed.
 - GA4 G-4Z0V8WSFQ1 site-wide; GSC + Bing submitted (Ahrefs pending, owner's side).
 - Homepage: 240 cards inline + JSON shards (cards-N.json) streamed by JS — search/filter/sort over all tools.
@@ -11,7 +11,7 @@ Updated 2026-12-19.
 - Daily listing sync cron ~07:17 PT (openalternative.co diff, auto-import worthy new, report here).
 
 ## Source imports (tracker: SOURCE_IMPORT_TRACKER.md)
-- Done: openalternative.co base+top-ups+daily sync; AlternativeTo pilot 173; opensourcealternative.to 158; opensourcealternatives.to 160; ossalt.com 5; awesome-selfhosted 463 (Wave 1 200 + Wave 2 263, parked 0, reconciled 276=263+8+5); european-alternatives.eu 6 (R-089); europealternative.com 4 (R-091, verified live 2026-12-18); opensourcealternatives.fyi 10 + Vendrato 12 (R-093).
+- Done: openalternative.co base+top-ups+daily sync; AlternativeTo pilot 173; opensourcealternative.to 158; opensourcealternatives.to 160; ossalt.com 5; awesome-selfhosted 463 (Wave 1 200 + Wave 2 263, parked 0, reconciled 276=263+8+5); european-alternatives.eu 6 (R-089); europealternative.com 4 (R-091, verified live 2026-12-18); opensourcealternatives.fyi 8 net + Vendrato 12 (R-093 + fix).
 - Held (licence unverifiable): Adminer, FreeSWITCH, Lyrion, DebOps, FusionPBX, Drop, Red Eclipse 2.
 - Parking: AlternativeTo deep screening (ranks 1,001+).
 - Queue: Open Source Builders, selfhost.directory, talos.tools, opensaas.directory, btw.so/Runa, LibHunt/SaaSHub.

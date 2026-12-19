@@ -519,7 +519,8 @@ Promise.all(SHARDS.map(u=>fetch(u).then(r=>r.json()))).then(parts=>{const html=p
     # canonical page instead of a duplicate listing. Not in sitemap.
     for old, new in [("rocket-chat", "rocketchat"), ("jitsi", "jitsi-meet"),
                      ("actual", "actual-budget"), ("onlyoffice-docs", "onlyoffice"),
-                     ("trigger", "trigger-dev")]:
+                     ("trigger", "trigger-dev"), ("lobe-chat", "lobehub"),
+                     ("suna", "kortix")]:
         write(f"{old}/index.html",
               f'<!DOCTYPE html><html><head><meta charset="utf-8">'
               f'<link rel="canonical" href="{URL}/{new}/">'

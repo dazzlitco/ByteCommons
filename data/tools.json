@@ -1837,7 +1837,8 @@
     "Dust",
     "Relevance AI",
     "Lindy",
-    "Tasklet"
+    "Tasklet",
+    "ChatGPT"
    ],
    "description": "AI workforce platform where agents, skills, and memory live in your repo."
   },
@@ -1909,7 +1910,7 @@
    "name": "LobeHub",
    "slug": "lobehub",
    "category": "AI & Machine Learning",
-   "license": "Other",
+   "license": "Custom (LobeHub Community License)",
    "repository": "https://github.com/lobehub/lobehub",
    "website": "https://lobehub.com",
    "alternative_to": [
@@ -1922,7 +1923,8 @@
     "Relevance AI",
     "Lindy",
     "Tasklet",
-    "Viktor"
+    "Viktor",
+    "ChatGPT"
    ],
    "description": "AI agents that work inside your team chats and learn over time."
   },
@@ -26413,18 +26415,6 @@
    "description": "Data quality framework for validating, documenting and profiling datasets with declarative expectations."
   },
   {
-   "name": "LobeHub",
-   "slug": "lobe-chat",
-   "category": "AI & Machine Learning",
-   "license": "Custom (LobeHub Community License)",
-   "repository": "https://github.com/lobehub/lobehub",
-   "website": "https://lobehub.com",
-   "alternative_to": [
-    "ChatGPT"
-   ],
-   "description": "Open-source AI agent workspace with multi-model chat, plugins and knowledge-base support."
-  },
-  {
    "name": "Sendune",
    "slug": "sendune",
    "category": "Marketing & Customer Engagement",
@@ -26436,18 +26426,6 @@
     "Mailchimp"
    ],
    "description": "Self-hosted email marketing and transactional email platform with campaign management."
-  },
-  {
-   "name": "Suna",
-   "slug": "suna",
-   "category": "AI & Machine Learning",
-   "license": "Elastic-2.0",
-   "repository": "https://github.com/kortix-ai/CompanyOS",
-   "website": "https://kortix.com",
-   "alternative_to": [
-    "ChatGPT"
-   ],
-   "description": "Open-source generalist AI agent that can browse, research and complete tasks autonomously."
   },
   {
    "name": "Valkey",
